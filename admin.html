@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- FILL: the date in the title -->
+<title>Behind the report · Admin</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@500&family=Source+Sans+3:wght@400;600;700&display=swap">
+<!--
+  BOURBON REPORT TEMPLATE  v1.0
+  ==============================
+  LAYOUT IS FIXED. Do not edit anything inside <style> or <script>.
+  Do not rename, add or remove class names or section ids.
+  Only replace the example content, guided by two kinds of marker comments:
+    REPEAT: name ... /REPEAT   copy the block between them once per item
+    FILL: what                 replace the text that follows
+  Everything you see below the <body> tag is EXAMPLE content from Nov 29, 2026.
+  Full rules: GROK_INSTRUCTIONS.md in this folder.
+-->
+<style>
+/* Layout: phone = one column with a sticky label band on top.
+   Computer (1000px+) = label band becomes a left sidebar, cards spread into 2–3 columns. */
+:root{
+  --bg:#f3f3ef; --surface:#ffffff; --ink:#1e1a15; --muted:#675f55; --line:#e1ddd5;
+  --amber:#9c540a; --amber-soft:#f5e6d1;
+  --head-bg:#241911; --head-ink:#f3e8d8; --head-muted:#c4ad90; --head-line:#ffffff2e; --head-hover:#ffffff14;
+  --new:#1d7346; --new-soft:#dcefe3; --old:#6f675d; --old-soft:#ecebe7;
+  --warn:#a13626; --warn-soft:#f8e1dc;
+  --display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#14100c; --surface:#1e1813; --ink:#f0e8dc; --muted:#a99c8b; --line:#342b23;
+  --amber:#eaa44e; --amber-soft:#3a2814;
+  --head-bg:#0c0907; --head-ink:#f3e8d8; --head-muted:#b29b80;
+  --new:#62c993; --new-soft:#15301f; --old:#b3a795; --old-soft:#2a231d;
+  --warn:#f2907f; --warn-soft:#3a1d18; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#14100c; --surface:#1e1813; --ink:#f0e8dc; --muted:#a99c8b; --line:#342b23;
+  --amber:#eaa44e; --amber-soft:#3a2814;
+  --head-bg:#0c0907; --head-ink:#f3e8d8; --head-muted:#b29b80;
+  --new:#62c993; --new-soft:#15301f; --old:#b3a795; --old-soft:#2a231d;
+  --warn:#f2907f; --warn-soft:#3a1d18; color-scheme:dark}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--body)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--head-bg)}
+a{color:var(--amber);overflow-wrap:anywhere}
+.wrap{width:100%;max-width:720px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* Header band (phone) */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--head-bg);color:var(--head-ink)}
+header .wrap{padding-block:10px 0}
+.brand{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.brand h1{font:700 1.6rem/1 var(--display);letter-spacing:.04em;text-transform:uppercase;margin:0}
+.brand .date{font:500 .78rem var(--mono);color:var(--head-muted);white-space:nowrap;text-transform:uppercase}
+nav{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;font:600 .85rem var(--body);color:var(--head-ink);text-decoration:none;border:1px solid var(--head-line);border-radius:999px;padding:5px 12px}
+nav a:hover{background:var(--head-hover)}
+.side-extra{display:none}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+
+main .wrap{padding-block:16px 40px;display:flex;flex-direction:column;gap:30px}
+.meta{font-size:.85rem;color:var(--muted);margin:0}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+.tools button{font:600 .8rem var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer}
+
+/* Today card */
+.today{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
+.today h2{margin:0 0 12px}
+.today ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.today li{display:grid;grid-template-columns:66px minmax(0,1fr);gap:10px;align-items:start}
+.when{font:500 .72rem/1.3 var(--mono);text-transform:uppercase;background:var(--amber-soft);color:var(--amber);border-radius:6px;padding:4px 6px;text-align:center}
+.when.urgent{background:var(--warn-soft);color:var(--warn)}
+.counts{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+.counts b{color:var(--ink);font-variant-numeric:tabular-nums}
+
+/* Sections */
+section{scroll-margin-top:112px;display:flex;flex-direction:column;gap:10px;min-width:0}
+h2{font:700 1.35rem/1.1 var(--display);letter-spacing:.03em;text-transform:uppercase;margin:0;text-wrap:balance}
+h3{font:700 .95rem var(--display);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:8px 0 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sec-head span{font-size:.8rem;color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted);font-style:italic;margin:0}
+
+/* Pills & chips */
+.pill{display:inline-block;font:700 .64rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;border-radius:4px;padding:4px 6px;vertical-align:2px;white-space:nowrap}
+.pill.new{background:var(--new-soft);color:var(--new)}
+.pill.old{background:var(--old-soft);color:var(--old)}
+.pill.rumor{background:var(--warn-soft);color:var(--warn)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:.82rem;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+.spec{font:500 .74rem var(--mono);color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:2px 6px;text-transform:uppercase}
+.spec.proof{color:var(--amber);border-color:var(--amber)}
+
+/* Lists & grids */
+.list{display:flex;flex-direction:column;gap:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px;align-items:start}
+.regions{display:flex;flex-direction:column;gap:12px}
+
+/* Collapsible cards */
+details.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;min-width:0}
+details.card>summary{list-style:none;cursor:pointer;padding:12px 40px 12px 14px;position:relative}
+details.card>summary::-webkit-details-marker{display:none}
+details.card>summary::after{content:"";position:absolute;right:16px;top:20px;width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .15s}
+details.card[open]>summary::after{transform:rotate(-135deg);top:24px}
+.card .title{font-weight:700;line-height:1.3}
+.card .sub{font-size:.88rem;color:var(--muted);margin-top:3px}
+.card .body{padding:0 14px 14px;display:flex;flex-direction:column;gap:10px;font-size:.95rem}
+.card .body p{margin:0}
+.card .body ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.why{background:var(--amber-soft);border-radius:8px;padding:10px 12px}
+.why b{color:var(--amber)}
+.src{font-size:.8rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px}
+.src::before{content:"Sources";font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:.7rem;align-self:center}
+
+/* Release cards */
+.rel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.rel-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.rel-top>div:first-child{min-width:0}
+.rel .maker{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.rel .name{font-weight:700;line-height:1.25}
+.price{text-align:right;flex:none}
+.price .amt{font:700 1.15rem/1 var(--display);font-variant-numeric:tabular-nums}
+.price .lbl{font-size:.66rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-top:2px}
+.rel .desc{font-size:.88rem;margin:0}
+.rel-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;font-size:.84rem;color:var(--muted);border-top:1px solid var(--line);padding-top:8px}
+.oh-yes{color:var(--new);font-weight:600}
+.oh-no,.oh-unk{color:var(--muted)}
+.rel .src{border:0}
+
+/* Sightings */
+.region{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.region-h{display:flex;justify-content:space-between;align-items:baseline;padding:10px 14px;background:var(--amber-soft)}
+.region-h b{font:700 1rem var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--amber)}
+.region-h span{font-size:.8rem;color:var(--muted)}
+.stop{padding:10px 14px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.region-h+.stop{border-top:0}
+.stop-h{display:flex;justify-content:space-between;gap:10px}
+.stop-h b{line-height:1.3}
+.stop-h time{font:500 .72rem var(--mono);color:var(--muted);white-space:nowrap;text-transform:uppercase}
+.stop .by{font-size:.78rem;color:var(--muted)}
+.stop.empty{color:var(--muted);font-size:.9rem}
+
+/* Calendar */
+.cal{background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.day{display:grid;grid-template-columns:58px minmax(0,1fr);border-top:1px solid var(--line)}
+.day:first-child{border-top:0}
+.day .d{padding:12px 0 12px 12px;font-family:var(--display);line-height:1;text-transform:uppercase}
+.day .d small{display:block;font-size:.75rem;letter-spacing:.08em;color:var(--muted)}
+.day .d strong{font-size:1.5rem;font-variant-numeric:tabular-nums}
+.day .d em{display:block;font-style:normal;font-size:.7rem;letter-spacing:.08em;color:var(--muted);margin-top:2px}
+.day.is-today .d strong{color:var(--amber)}
+.day ul{list-style:none;margin:0;padding:10px 14px 10px 4px;display:flex;flex-direction:column;gap:8px;font-size:.92rem}
+.day li .w{display:block;font-size:.8rem;color:var(--muted)}
+
+/* Lotteries */
+.lot{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.lot-h{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.ohio{flex:none;font:700 .68rem var(--body);letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:4px 9px;white-space:nowrap}
+.ohio.y{background:var(--new-soft);color:var(--new)}
+.ohio.n{background:var(--old-soft);color:var(--old)}
+.ohio.u{background:var(--amber-soft);color:var(--amber)}
+.lot .bot{font-size:.9rem;margin:0}
+.lot .dl{font-size:.85rem;color:var(--muted);margin:0}
+.lot .dl b{color:var(--ink)}
+
+/* Behind the report */
+.kv{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;padding-block:8px;border-top:1px solid var(--line)}
+.kv:first-child{border-top:0;padding-top:0}
+.kv b{font-size:.9rem}
+.kv span{font-size:.88rem;color:var(--muted)}
+
+footer{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+footer p{margin:0 0 6px}
+
+/* Tablet */
+@media (min-width:700px){
+  .regions{display:block;columns:2;column-gap:12px}
+  .region{break-inside:avoid;margin-bottom:12px}
+}
+
+/* Computer: sidebar + wide content */
+@media (min-width:1000px){
+  body::before{display:none}
+  .shell{display:grid;grid-template-columns:230px minmax(0,1fr);min-height:100vh}
+  header{top:0;height:100vh;overflow-y:auto}
+  header .wrap{padding:28px 20px;max-width:none;display:flex;flex-direction:column;gap:18px}
+  .brand{flex-direction:column;align-items:flex-start;gap:6px}
+  .brand h1{font-size:2rem;line-height:.95}
+  nav{flex-direction:column;overflow:visible;padding:0;gap:2px}
+  nav a{border:0;border-radius:6px;padding:7px 10px;font-size:.92rem}
+  .side-extra{display:block;font-size:.8rem;color:var(--head-muted);line-height:1.45;border-top:1px solid var(--head-line);padding-top:14px}
+  main .wrap{max-width:1180px;margin:0;padding:28px 40px 60px;gap:38px}
+  section{scroll-margin-top:24px}
+  h2{font-size:1.6rem}
+  .today{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:0 28px;padding:20px 22px}
+  .today h2{grid-column:1/-1}
+  .counts{flex-direction:column;margin:0;padding:0 0 0 22px;border-top:0;border-left:1px solid var(--line);gap:10px}
+  .counts span{display:flex;flex-direction:column;line-height:1.2}
+  .counts b{font:700 1.7rem/1 var(--display)}
+  .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+  .regions{columns:3}
+  .cal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cal .day{border-top:1px solid var(--line)}
+  .cal .day:nth-child(-n+2){border-top:0}
+  .cal .day:nth-child(odd){border-right:1px solid var(--line)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<main style="max-width:1100px;margin:0 auto;padding:24px"><div>
+<p class="note">Owner admin page. Not linked from the public report. Snapshot of the report published Sat Dec 5, 2026.</p>
+<section id="behind">
+  <div class="sec-head"><h2>Behind the report</h2><span>11 sources checked · 8 need a login</span></div>
+  <div class="list two">
+    <details class="card">
+      <summary><div class="title">Sources checked</div><div class="sub">What was read today and what was blocked</div></summary>
+      <div class="body">
+        <div class="kv"><b>Web &amp; news search</b><span>Ohio drop, lottery, release and industry searches; found Bourbon Obsessed's Dec 5 newsletter, the Warehouse L press release, HOPE for Youth and Randall's raffles, the Kentucky Standard KDA story and the FT coopers story.</span></div>
+        <div class="kv"><b>OHLQ.com (direct fetch tool)</b><span>Coming Soon (no new whiskey), Single Barrel Saturday (Nov 21 lineup), Exclusives, News (newest exclusive Horse Soldier), Events (5 events). Curl gets 403; the r.jina.ai mirror now refuses anonymous requests.</span></div>
+        <div class="kv"><b>OHLQ Product Pulse emails</b><span>Only the OHLQ Insider welcome and verification emails so far; no drop, SBS or lottery email.</span></div>
+        <div class="kv"><b>Bottle Hunt Ohio</b><span>Sightings read 8:07 AM: 50 recent in-stock flags; 18 stores flagged Friday morning, the rest two days old. Calendar no longer tracks releases.</span></div>
+        <div class="kv"><b>Reddit r/OhioLiquor</b><span>Friday thread (71 comments), "Monday drop at 6pm" post (26 comments), Saturday thread (no comments yet), via Arctic Shift.</span></div>
+        <div class="kv"><b>Other subreddits</b><span>r/bourbon, r/whiskey, r/BourbonHunt via Arctic Shift: reviews, a Costco Stagg find (not Ohio), a Hi Proof complaint.</span></div>
+        <div class="kv"><b>X (public posts)</b><span>@ohiowhiskey: Saturday release report (7:20 AM), Marysville and North Royalton store posts Friday morning.</span></div>
+        <div class="kv"><b>Facebook (separate read-only agent)</b><span>OHLQ page: holiday gifting posts only. Ohio bourbon hunters, Ohio Allocated Bourbon Hunters, Ohio Bourbon Club: no store sightings (trade/wanted posts and a St. Romuald raffle share only).</span></div>
+        <div class="kv"><b>Release calendars &amp; trackers</b><span>Chasing The Unicorn (38 open windows, updated Dec 5), Breaking Bourbon December list, BarrelDex alerts (checked Dec 5), Where's My Juice BTAC (refreshed Dec 5), Bourbon Daybook lotteries.</span></div>
+        <div class="kv"><b>TTB label watch</b><span>Spiritus filings blog (Dec 5 roundup) and CTU Label Room feed (Nov 30–Dec 1 approvals).</span></div>
+        <div class="kv"><b>Bourbon news sites &amp; podcasts</b><span>Fred Minnick feed, Whiskey Wash feed, Bourbon Flight feed, Bourbon Obsessed, Daily Ovation, Bourbon Pursuit TWiB (Dec 4), BevNET PR, KDA news, Lexington Herald-Leader.</span></div>
+        <div class="kv"><b>Blocked</b><span>OHLQ.com curl 403; r.jina.ai mirror HTTP 401 (anonymous requests now blocked); CTU AWIB page empty; Bourbon &amp; Banter, Whisky Advocate and Spirits Business feeds returned no items.</span></div>
+      </div>
+    </details>
+    <details class="card">
+      <summary><div class="title">Sources still needing a login</div><div class="sub">8 sources</div></summary>
+      <div class="body"><ul>
+        <li><a href="https://www.instagram.com/ohioliquor/">OHLQ Instagram</a> · Official Stories and SBS reveals</li>
+        <li><a href="https://www.facebook.com/ColumbusBourbon/">ColumbusBourbon (Facebook)</a> · Columbus drop talk</li>
+        <li><a href="https://www.facebook.com/groups/1705682063391164/">Central Ohio Bourbon Enthusiasts (FB group)</a> · Central Ohio chatter; not joined</li>
+        <li><a href="https://www.facebook.com/groups/392504833556464/">Northeast Ohio Bourbon / Ohio Bourbon Pursuit / NEO Bourbon Community (FB groups)</a> · NE Ohio sightings; not joined</li>
+        <li><a href="https://www.facebook.com/groups/thecincinnatibourbonsociety/">Greater Cincinnati Bourbon (FB group)</a> · Southwest Ohio chatter; join questions pending</li>
+        <li><a href="https://r.jina.ai/">r.jina.ai text mirror</a> · Now needs an API key; was our OHLQ.com reader</li>
+        <li><a href="https://old.reddit.com/r/OhioLiquor/new/.rss">Reddit official RSS (old.reddit)</a> · Redirects to login; Arctic Shift used instead</li>
+        <li><a href="https://bottlehuntohio.com/">Bottle Hunt Ohio alerts</a> · Text alerts need a free account; public sightings readable</li>
+      </ul></div>
+    </details>
+  </div>
+  <p class="note">No sign-ins anywhere by this compiler. Nothing is invented; anything not published reads "unknown".</p>
+</section>
+</div></main>
+</body>
+</html>
