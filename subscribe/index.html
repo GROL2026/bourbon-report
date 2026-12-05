@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subscribe – Bourbon Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/list.css">
+</head>
+<body>
+  <header class="band">
+    <p class="kicker"><a href="/">bourbon.fairclouds.com</a></p>
+    <h1>Subscribe</h1>
+  </header>
+  <main class="wrap">
+    <div class="card">
+      <div id="status" hidden class="status"></div>
+      <div id="form-block">
+        <h2>Get the daily 8 AM bourbon report</h2>
+        <p>Enter your email and we’ll send you a confirmation link. You are added to the list only after you click that link. It’s free, and you can unsubscribe any time.</p>
+        <form id="signup" method="post" action="#">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="you@example.com">
+          <div class="hp" aria-hidden="true">
+            <label for="website">Company website</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <input type="hidden" name="action" value="subscribe">
+          <button class="btn" type="submit">Subscribe</button>
+        </form>
+        <p class="muted" style="margin-top:16px;">Already subscribed? <a href="/unsubscribe/">Unsubscribe</a>. Questions: <a href="mailto:wayne.a.harris@gmail.com">wayne.a.harris@gmail.com</a>.</p>
+      </div>
+    </div>
+    <footer>
+      <p>These reports are hand-crafted every day by Wayne Harris with the help of Grok Bot.</p>
+      <p><a href="/">Back to today’s report</a></p>
+    </footer>
+  </main>
+  <script src="/signup-config.js"></script>
+  <script>
+  (function () {
+    var endpoint = window.BOURBON_SIGNUP_ENDPOINT || "";
+    var form = document.getElementById("signup");
+    var formBlock = document.getElementById("form-block");
+    var status = document.getElementById("status");
+    var params = new URLSearchParams(location.search);
+    var code = params.get("status") || "";
+    var messages = {
+      "check-email": "Check your inbox for a confirmation email from Bourbon Report. Click the link in that email to finish signing up. If you don’t see it, look in spam. The link expires in 48 hours.",
+      "confirmed": "You’re on the list. The daily report goes out around 8:00 AM Eastern.",
+      "already": "This address is already on the list. The daily report goes out around 8:00 AM Eastern.",
+      "expired": "That confirmation link has expired. Please subscribe again and click the new link within 48 hours.",
+      "invalid": "That link isn’t valid, or the email address didn’t look right. Please try again.",
+      "error": "Something went wrong. You can try again, or email wayne.a.harris@gmail.com and we’ll add you."
+    };
+    if (messages[code]) {
+      status.hidden = false;
+      status.textContent = messages[code];
+      if (code === "confirmed" || code === "already" || code === "check-email") {
+        /* Keep the form for expired/invalid; hide it after success or “check email.” */
+        if (code === "confirmed" || code === "already") formBlock.style.display = "none";
+      }
+    }
+    if (!endpoint) {
+      if (!messages[code]) {
+        status.hidden = false;
+        status.textContent = "Online signup is being connected. To join the list today, email wayne.a.harris@gmail.com.";
+      }
+      form.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        status.hidden = false;
+        status.textContent = "Online signup is being connected. Please email wayne.a.harris@gmail.com to join the list.";
+      });
+      return;
+    }
+    form.action = endpoint;
+  })();
+  </script>
+</body>
+</html>

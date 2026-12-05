@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unsubscribe – Bourbon Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/list.css">
+</head>
+<body>
+  <header class="band">
+    <p class="kicker"><a href="/">bourbon.fairclouds.com</a></p>
+    <h1>Unsubscribe</h1>
+  </header>
+  <main class="wrap">
+    <div class="card">
+      <div id="status" hidden class="status"></div>
+      <div id="form-block">
+        <h2>Stop the daily email</h2>
+        <p id="lead">Enter the email address that receives the report. We’ll send a confirmation link so no one else can unsubscribe you by mistake.</p>
+        <p id="oneclick" hidden>Click the button below to be removed from the list immediately.</p>
+        <form id="unsub" method="post" action="#">
+          <label for="email" id="email-label">Email address</label>
+          <input id="email" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="you@example.com">
+          <div class="hp" aria-hidden="true">
+            <label for="website">Company website</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <input type="hidden" name="action" value="unsub-request">
+          <button class="btn" type="submit" id="submit-btn">Send unsubscribe email</button>
+        </form>
+        <p class="muted" style="margin-top:16px;">Want to stay on the list? <a href="/subscribe/">Subscribe</a>. Questions: <a href="mailto:wayne.a.harris@gmail.com">wayne.a.harris@gmail.com</a>.</p>
+      </div>
+    </div>
+    <footer>
+      <p>These reports are hand-crafted every day by Wayne Harris with the help of Grok Bot.</p>
+      <p><a href="/">Back to today’s report</a></p>
+    </footer>
+  </main>
+  <script src="/signup-config.js"></script>
+  <script>
+  (function () {
+    var endpoint = window.BOURBON_SIGNUP_ENDPOINT || "";
+    var form = document.getElementById("unsub");
+    var formBlock = document.getElementById("form-block");
+    var status = document.getElementById("status");
+    var params = new URLSearchParams(location.search);
+    var code = params.get("status") || "";
+    var token = params.get("token") || "";
+    var messages = {
+      "check-email": "If this address is on the list, you’ll get an email with a link to finish unsubscribing. If you don’t see it, look in spam.",
+      "done": "You’re unsubscribed. You will not get the next 8 AM report. You can subscribe again later if you change your mind.",
+      "already": "This address is already unsubscribed.",
+      "invalid": "That link isn’t valid, or the email address didn’t look right. You can enter your email below.",
+      "error": "Something went wrong. You can try again, or email wayne.a.harris@gmail.com and we’ll take you off the list."
+    };
+    if (messages[code]) {
+      status.hidden = false;
+      status.textContent = messages[code];
+      if (code === "done" || code === "already") formBlock.style.display = "none";
+    }
+    if (token && endpoint && !code) {
+      // One-click path from a personalized daily-email link.
+      document.getElementById("lead").hidden = true;
+      document.getElementById("oneclick").hidden = false;
+      document.getElementById("email").required = false;
+      document.getElementById("email").hidden = true;
+      document.getElementById("email-label").hidden = true;
+      document.getElementById("submit-btn").textContent = "Unsubscribe me";
+      form.method = "get";
+      form.action = endpoint;
+      form.querySelector("input[name=action]").value = "unsubscribe";
+      var tok = document.createElement("input");
+      tok.type = "hidden";
+      tok.name = "token";
+      tok.value = token;
+      form.appendChild(tok);
+      // Auto-submit so the emailed link is truly one click.
+      form.submit();
+      return;
+    }
+    if (!endpoint) {
+      if (!messages[code]) {
+        status.hidden = false;
+        status.textContent = "Online unsubscribe is being connected. To leave the list today, email wayne.a.harris@gmail.com.";
+      }
+      form.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        status.hidden = false;
+        status.textContent = "Online unsubscribe is being connected. Please email wayne.a.harris@gmail.com to leave the list.";
+      });
+      return;
+    }
+    form.action = endpoint;
+  })();
+  </script>
+</body>
+</html>
