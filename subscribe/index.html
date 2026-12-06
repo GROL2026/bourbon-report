@@ -30,7 +30,7 @@
           <input type="hidden" name="action" value="subscribe">
           <button class="btn" type="submit">Subscribe</button>
         </form>
-        <p class="muted" style="margin-top:16px;">Already subscribed? <a href="/unsubscribe/">Unsubscribe</a>. Questions: <a href="mailto:3527@live.com">3527@live.com</a>.</p>
+        <p class="muted" style="margin-top:16px;">Already subscribed? <a href="/unsubscribe/">Unsubscribe</a>. Questions: <a href="mailto:webmaster@fairclouds.com">webmaster@fairclouds.com</a>.</p>
       </div>
     </div>
     <footer>
@@ -53,7 +53,7 @@
       "already": "This address is already on the list. The daily report goes out around 8:00 AM Eastern.",
       "expired": "That confirmation link has expired. Please subscribe again and click the new link within 48 hours.",
       "invalid": "That link isn’t valid, or the email address didn’t look right. Please try again.",
-      "error": "Something went wrong. You can try again, or email 3527@live.com and we’ll add you."
+      "error": "Something went wrong. You can try again, or email webmaster@fairclouds.com and we’ll add you."
     };
     if (messages[code]) {
       status.hidden = false;
@@ -66,12 +66,12 @@
     if (!endpoint) {
       if (!messages[code]) {
         status.hidden = false;
-        status.textContent = "Online signup is being connected. To join the list today, email 3527@live.com.";
+        status.textContent = "Online signup is being connected. To join the list today, email webmaster@fairclouds.com.";
       }
       form.addEventListener("submit", function (ev) {
         ev.preventDefault();
         status.hidden = false;
-        status.textContent = "Online signup is being connected. Please email 3527@live.com to join the list.";
+        status.textContent = "Online signup is being connected. Please email webmaster@fairclouds.com to join the list.";
       });
       return;
     }

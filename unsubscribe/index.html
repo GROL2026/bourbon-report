@@ -31,7 +31,7 @@
           <input type="hidden" name="action" value="unsub-request">
           <button class="btn" type="submit" id="submit-btn">Send unsubscribe email</button>
         </form>
-        <p class="muted" style="margin-top:16px;">Want to stay on the list? <a href="/subscribe/">Subscribe</a>. Questions: <a href="mailto:3527@live.com">3527@live.com</a>.</p>
+        <p class="muted" style="margin-top:16px;">Want to stay on the list? <a href="/subscribe/">Subscribe</a>. Questions: <a href="mailto:webmaster@fairclouds.com">webmaster@fairclouds.com</a>.</p>
       </div>
     </div>
     <footer>
@@ -54,7 +54,7 @@
       "done": "You’re unsubscribed. You will not get the next 8 AM report. You can subscribe again later if you change your mind.",
       "already": "This address is already unsubscribed.",
       "invalid": "That link isn’t valid, or the email address didn’t look right. You can enter your email below.",
-      "error": "Something went wrong. You can try again, or email 3527@live.com and we’ll take you off the list."
+      "error": "Something went wrong. You can try again, or email webmaster@fairclouds.com and we’ll take you off the list."
     };
     if (messages[code]) {
       status.hidden = false;
@@ -84,12 +84,12 @@
     if (!endpoint) {
       if (!messages[code]) {
         status.hidden = false;
-        status.textContent = "Online unsubscribe is being connected. To leave the list today, email 3527@live.com.";
+        status.textContent = "Online unsubscribe is being connected. To leave the list today, email webmaster@fairclouds.com.";
       }
       form.addEventListener("submit", function (ev) {
         ev.preventDefault();
         status.hidden = false;
-        status.textContent = "Online unsubscribe is being connected. Please email 3527@live.com to leave the list.";
+        status.textContent = "Online unsubscribe is being connected. Please email webmaster@fairclouds.com to leave the list.";
       });
       return;
     }
