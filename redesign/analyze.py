@@ -197,18 +197,22 @@ def main(argv):
             problems = fact_check(facts, out) + restating(facts, out)
             if problems:
                 print("fact-check found:", json.dumps(problems), file=sys.stderr)
-                raw = call_claude(system, user + "\n\nYour draft:\n" + json.dumps(out, ensure_ascii=False) +
-                                  "\n\nA fact-checker found these unsupported statements: " + json.dumps(problems) +
-                                  "\nFix each one (remove the claim or state only what the facts say) and return the full corrected JSON.")
-                fixed = extract_json(raw)
-                e2, w2 = validate(fixed, facts)
-                if not e2:
-                    out, warns = fixed, w2
-                    left = fact_check(facts, out)
-                    for q in left:
-                        warns.append("UNRESOLVED fact-check: " + json.dumps(q))
+                fix = (user + "\n\nYour draft:\n" + json.dumps(out, ensure_ascii=False) +
+                       "\n\nA fact-checker found these unsupported statements: " + json.dumps(problems) +
+                       "\nFix each one (remove the claim or state only what the facts say). Keep every word limit." +
+                       " Return the full corrected JSON.")
+                for rev in (1, 2):                   # revision gets one retry, with the reason it failed
+                    fixed = extract_json(call_claude(system, fix))
+                    e2, w2 = validate(fixed, facts)
+                    if not e2:
+                        out, warns = fixed, w2
+                        for q in fact_check(facts, out):
+                            warns.append("UNRESOLVED fact-check: " + json.dumps(q))
+                        break
+                    print(f"revision {rev} rejected: {e2}", file=sys.stderr)
+                    fix += "\n\nYour last revision was rejected for: " + "; ".join(e2) + ". Fix and return the full JSON again."
                 else:
-                    warns.append("revision rejected, using first draft; unresolved: " + json.dumps(problems))
+                    warns.append("revision rejected twice, using first draft; unresolved: " + json.dumps(problems))
         except Exception as e:                       # a failed check never blocks the report
             warns.append(f"fact-check skipped: {e}")
         for w in warns:
