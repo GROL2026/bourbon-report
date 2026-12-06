@@ -151,9 +151,9 @@ def _in(v, ok):
 def text_fields(out):
     """(where, container, key) for every piece of Claude text that can be trimmed or checked."""
     f = []
-    f += [("lead", out["lead"], "text")]
+    f += [("lead", out["lead"], k) for k in ("text", "do", "watch", "ignore")]
     for i, it in out["items"].items():
-        f += [(i, it, "read"), (i, it, "flip")]
+        f += [(i, it, k) for k in ("bottom_line", "evidence", "confidence", "read", "flip")]
     if out.get("market_read"):
         f += [("market_read", out, "market_read")]
     for u in out.get("ledger_updates", []):
@@ -187,6 +187,10 @@ def number_problems(facts, out):
 def _tok(t):
     return set(re.findall(r"[a-z0-9$.%]+", t.lower()))
 
+FALLBACK = {"read": "No further analysis today.", "bottom_line": "See the details below.", "evidence": "Not stated.",
+            "confidence": "Unknown", "flip": "Not stated.", "do": "See the headlines below.",
+            "watch": "See the headlines below.", "ignore": "See the headlines below.", "text": "See the headlines below."}
+
 def drop_flagged(out, problems):
     """Final gate: delete the sentence each remaining problem points at. Never ship a flagged claim."""
     removed = []
@@ -205,8 +209,8 @@ def drop_flagged(out, problems):
         if best:
             _, c, k, sent = best
             c[k] = " ".join(x for x in SENT.split(str(c[k])) if x != sent).strip()
-            if not c[k] and k == "read":
-                c[k] = "No further analysis today."
+            if not c[k] and k in FALLBACK and where != "market_read":
+                c[k] = FALLBACK[k]
             removed.append(sent)
     return removed
 
@@ -281,7 +285,7 @@ def cmd_apply(analysis_p, verdicts_p):
                 removed.append({"sentence": sent, "reason": bad[cid]})
             else:
                 keep.append(sent)
-        c[k] = " ".join(keep).strip() or ("No further analysis today." if k == "read" else "")
+        c[k] = " ".join(keep).strip() or ("" if where in ("market_read", "ledger_updates") else FALLBACK.get(k, ""))
     out.setdefault("removed_claims", [])
     out["removed_claims"] += [r["sentence"] for r in removed]
     Path(analysis_p).write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
