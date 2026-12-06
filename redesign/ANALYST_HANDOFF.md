@@ -30,7 +30,7 @@ Claude never adds a fact Grok didn't supply. If the analysis needs a number, it 
 ---|---|
 | `section#read.lead` | "Today in brief": 3 to 5 sentences + one Do / Watch / Ignore line each |
 | `.vd.act / .watch / .skip / .know` | Verdict chip, placed before every headline title |
-| `.read` block | Inside each headline card: evidence, confidence, the analysis, "Watch this" |
+| `.read` block | Inside each headline card: evidence, confidence, the analysis, "This changes if" |
 | `section#ledger`, `.lrow`, `.pill.miss/.open/.hit` | Rumor ledger |
 | `.read` at top of `#prices` | "Price outlook": one short essay before the price cards |
 
@@ -147,7 +147,8 @@ PER ITEM
 - bottom_line: one sentence, 20 words max. The decision, not the news.
 - read: 50 to 80 words. Reasoning: what supports it, what cuts against it,
   how it compares with earlier items (use prior_mentions), what is unknown.
-- flip: 25 words max. The specific new fact that would change the verdict.
+- flip: 25 words max. It completes the sentence "This changes if ...": write it as a clause with a subject and verb
+  ("OHLQ publishes bottle counts or an entry fee."), never starting with "if" or "This changes if". Name the specific new fact.
 
 LEAD (3 to 5 sentences, 80 words max)
 The one story of the day. Official things first, rumors second. Say plainly
