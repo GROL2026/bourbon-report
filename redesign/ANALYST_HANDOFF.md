@@ -30,7 +30,7 @@ Claude never adds a fact Grok didn't supply. If the analysis needs a number, it 
 ---|---|
 | `section#read.lead` | "Today in brief": 3 to 5 sentences + one Do / Watch / Ignore line each |
 | `.vd.act / .watch / .skip / .know` | Verdict chip, placed before every headline title |
-| `.read` block | Inside each headline card: evidence, confidence, the analysis, "Would change this" |
+| `.read` block | Inside each headline card: evidence, confidence, the analysis, "Watch this" |
 | `section#ledger`, `.lrow`, `.pill.miss/.open/.hit` | Rumor ledger |
 | `.read` at top of `#prices` | "Price outlook": one short essay before the price cards |
 
