@@ -1,93 +1,93 @@
 {
   "lead": {
-    "text": "OHLQ's Winter Bottle Lottery is the day's only official, usable item. It opens at 12:01 AM Monday and closes 11:59 PM Dec 14. The prices are mostly higher than the Autumn 2025 lottery, and Pappy 23 is the one line that did not move. Bottle counts and the drawing date are not published, so nobody can state real odds. The Monday 6 PM bonus-drop talk is still unconfirmed, and two specific drop times have already missed.",
-    "do": "Do enter the lottery for any bottle you would actually pay for, and pick your pickup store carefully, since you buy at that store.",
-    "watch": "Watch for an OHLQ email Monday afternoon; hunters say it usually lands about two hours before a 6 PM drop.",
-    "ignore": "Ignore the bottle lists and drop times traded in Reddit comments until OHLQ itself announces something."
+    "text": "The only confirmed event is OHLQ's Winter Bottle Lottery, open 12:01 AM Monday, Dec 7 through 11:59 PM Dec 14. My read: six of seven prices rose against Autumn 2025, so check the price before entering. Bottle counts, entry cost and drawing date are not published. The Monday 6 PM bonus-drop talk is unconfirmed, and two earlier drop times already missed.",
+    "do": "Enter the lottery at ohlq.com only for bottles you would buy at the listed price, and have your Ohio ID details ready.",
+    "watch": "Watch OHLQ's email and Facebook Monday afternoon, since hunters say store emails go out about two hours before a 6 PM drop.",
+    "ignore": "Ignore any store lists, store names or 'confirmed' claims for the Monday drop until OHLQ posts something."
   },
   "items": {
     "h1": {
       "verdict": "act",
       "evidence": "Official",
-      "confidence": "High on the rules and prices; none on bottle counts, drawing date or entry cost",
-      "bottom_line": "Enter by Dec 14 for any bottle you would pay list for; check pickup rules before choosing a store.",
-      "read": "My read: the price rise is the catch. Pappy 15 goes from $239.97 to $299.99, a $60.02 jump, about 25%. Van Winkle Rye 13 is up $70.00 (about 30%) and Van Winkle 12 is up $30.02. Idaho's lottery lists Van Winkle and Pappy prices within a cent of Ohio's, so this looks like the producer's price list, not an Ohio decision. Unknown: bottle counts, drawing date, pickup window, when payment is taken, and whether entry costs anything. Entrant info becomes a public record.",
-      "flip": "OHLQ publishing bottle counts, a pickup deadline or an entry fee would change how much a win is worth."
+      "confidence": "High on rules and prices; none on bottle counts, drawing date or entry cost",
+      "bottom_line": "Enter by Dec 14 only for bottles you would pay the listed price for; odds and entry cost are unknown.",
+      "read": "Against Autumn 2025, Van Winkle Rye 13 rose $70.00 ($229.99 to $299.99), Pappy 15 rose $60.02 and Van Winkle 12 rose $30.02. Pappy 23 is flat at $499.99. Idaho's lottery lists BTAC at $149.99, $5.00 below Ohio's $154.99, while its other six lines are within $0.03 of Ohio's. Practical catch: you pick your pickup store on the form. Entry cost and payment timing are not stated. Bottle counts are unpublished, so odds cannot be estimated.",
+      "flip": "A published bottle count, entry fee, or payment-timing rule would change how much entering is worth."
     },
     "h2": {
       "verdict": "watch",
       "evidence": "Rumor",
       "confidence": "Low",
-      "bottom_line": "Treat Monday 6 PM as unconfirmed; don't plan your evening or a drive around it.",
-      "read": "Every claim here is a Reddit comment. Two specific drop times, Tuesday 5 PM and Saturday 6 PM, have already missed, and the Saturday call came from a poster rating his confidence 10 out of 10. The Monday date was first printed Nov 28 as a guess from last year's Dec 8 drop. The three posted bottle lists disagree: one commenter says Buffalo Trace only, while another list names Weller, Blanton's and Parker's. Lists that conflict cannot all be right. Can mean the claims are echoing each other. No store is named and OHLQ has posted nothing.",
-      "flip": "An OHLQ email or official post naming a drop time or stores would move this to act."
+      "bottom_line": "Treat Monday 6 PM as unproven; wait for OHLQ's own email before changing any plans.",
+      "read": "Every claim is a Reddit comment, and two specific drop times have already missed: Tuesday Dec 1, 5 PM and Saturday Dec 5, 6 PM. The Saturday call came from a poster who rated his confidence 10 out of 10. The Monday date was first printed Nov 28 as a guess from last year's Dec 8 drop. The 6 PM detail appeared Dec 4. The three bottle lists disagree on Old Fitz, Coy Hill Rye and Blanton's. Plausible, since last year had a Monday drop, but unconfirmed.",
+      "flip": "An OHLQ email, website post or Facebook post announcing a drop and naming stores would upgrade this to act."
     },
     "h3": {
-      "verdict": "watch",
+      "verdict": "know",
       "evidence": "Stock flags",
-      "confidence": "Medium that the flags exist; low on what is on shelves now",
-      "bottom_line": "Flags are leads to check by phone, not proof of stock; don't drive far on them.",
-      "read": "The flags come from a detector reading OHLQ inventory data, and our archive notes most are about a day old by report time. That matters: a Saturday-morning flag is older still by Sunday. Store-by-store quantities are unknown. The one in-person claim, 8-9 Knob Creek 12 bottles at Giant Eagle Solon, is a single post. Our store-report count rose from 5 in the Nov 30 report to 21 in the Dec 6 report, though that counts reports, not stock. My read: this looks like routine allocated-bottle movement, not a special event.",
-      "flip": "A named store confirming quantity in person or by phone would make a nearby flag worth acting on."
+      "confidence": "Medium on what was flagged; low on quantities and freshness",
+      "bottom_line": "Flags show where allocated bottles may sit; check your nearest store's inventory before driving.",
+      "read": "The 19 flagged stores compare with 5 store reports on Nov 30 and 12 on Dec 5. Our archive notes most flags are about a day old, and they come from a detector reading OHLQ inventory data, not from people in stores. Quantities by store are unknown. The one in-store account, about 8 to 9 bottles of Knob Creek 12 at Giant Eagle Solon, is a single post. My read: Knob Creek 12 flagged at 11 stores Friday and again Saturday can mean steadier supply than the allocated bottles. That is inference.",
+      "flip": "Store-confirmed quantities, or flags still showing allocated bottles on Sunday, would show the stock is real and lasting."
     },
     "h4": {
       "verdict": "know",
       "evidence": "Single report",
-      "confidence": "High on the $199.99 OHLQ price; low on the blend details",
-      "bottom_line": "A second sighting of a bottle already listed at $199.99; background unless you collect Little Book.",
-      "read": "This is not new. OHLQ listed Little Book The Infinite III at $199.99 on Dec 3, and a detector flagged it at Queen City Wine & Spirits in Cincinnati that morning. Today's Reddit post adds a shelf sighting but no store name. The blend details (30% Infinite II, 23-year Knob Creek and others) come from the poster, not a label or the producer, so treat them as unverified. The shelf price matching OHLQ's listing is the one useful confirmation.",
-      "flip": "A named store with stock, or a producer statement of the blend, would upgrade this."
+      "confidence": "High that the bottle exists at $199.99; low on where it is",
+      "bottom_line": "Price is already confirmed on OHLQ's page; chase it only if you want the blend at $199.99.",
+      "read": "This is a second sighting, not news. OHLQ listed the bottle at $199.99 on Dec 3, and Bottle Hunt Ohio flagged it at Queen City Wine & Spirits in Cincinnati that morning. Saturday's Reddit poster named no store, so it adds nothing you can act on. The blend details (23-year Knob Creek, 11-year Knob Creek, 9-year Baker's) come from that poster, not a label or the producer. The reported shelf price equals OHLQ's listing, so no markup shows.",
+      "flip": "A named store with stock, or a producer statement confirming the blend, would make this actionable."
     },
     "h5": {
       "verdict": "know",
       "evidence": "Coming Soon",
-      "confidence": "High on the prices; none on arrival dates",
-      "bottom_line": "Prices are set but no dates exist, so there is nothing to act on.",
-      "read": "The three new listings ($34.99, $42.99 and $43.12) sit well below the other named items, such as Coy Hill Rye at $89.99 and Heaven Hill Wheated at $129.99. None has an arrival date. We have no record of how long listings wait before reaching shelves, so don't infer timing from the listing. Coy Hill Rye is worth tracking because some commenters name it in the rumored Monday drop and one excludes it. That ties it to a weak rumor, not to anything OHLQ has said.",
-      "flip": "OHLQ adding arrival dates or store lists would make these actionable."
+      "confidence": "High on listing and price; none on arrival dates",
+      "bottom_line": "Prices are set but nothing says when these arrive; no action needed yet.",
+      "read": "The three new bottles, Pap's Blind Willard 375 ml at $34.99, Colonel Armstrong at $42.99 and Old Cannon at $43.12, sit well below earlier Coming Soon prices like Coy Hill Rye at $89.99 and the Antwerp bottles at $79.99. My read: these are not the bottles driving drop rumors. We have no record of how long items stay on Coming Soon, so a listing is not a release signal. Coy Hill Rye is named in some Monday-drop lists and excluded by one commenter, so its listing proves nothing about Monday.",
+      "flip": "An arrival date or store list on any of these listings would make it worth tracking."
     },
     "h6": {
-      "verdict": "watch",
+      "verdict": "act",
       "evidence": "Official",
-      "confidence": "High on the rules; unknown on remaining availability",
-      "bottom_line": "Only Commonwealth Causes is confirmed open to Ohioans; check EverGreen's rules before paying.",
-      "read": "Dec 10 is pickup day, not sign-up day. The Party Source boxes were online only from Nov 27, limit 2, so you can't join now unless boxes remain, which is unknown. Commonwealth Causes is the clear fit for Ohioans: $100 a ticket, 1,500 tickets max, pickup in Lexington, KY, drawing Dec 17. Compare: 1,500 tickets across five prizes is not one prize per 1,500; the current ticket count is unknown. Project EverGreen's tickets end Dec 11, but whether Ohioans can enter was not checked. Idaho is residents only.",
-      "flip": "EverGreen's rules confirming Ohio eligibility, or a published ticket count, would change the odds picture."
+      "confidence": "High on dates and rules; none on remaining supply or current ticket counts",
+      "bottom_line": "Thursday is pickup, not sign-up; EverGreen closes Dec 11, Commonwealth Dec 17, and EverGreen's Ohio eligibility is unchecked.",
+      "read": "Thursday Dec 10 is Party Source pickup day, not sign-up day. Boxes sold online from Nov 27, limit 2, and whether any remain is unknown. Project EverGreen costs $50 per ticket, 300 total, closes Dec 11, but Ohio eligibility has not been checked. Commonwealth Causes at $100 per ticket allows Ohio residents, with Lexington, KY pickup only. Its last known count was 94 of 1,500 sold on Nov 28; the current count is unknown. Idaho's lottery is residents-only, so skip it.",
+      "flip": "Confirmed Ohio eligibility for EverGreen, or a sold-out Party Source page, would change which of these is worth your time."
     },
     "h7": {
-      "verdict": "know",
+      "verdict": "skip",
       "evidence": "Label filing",
       "confidence": "High that the filings exist; none on price, date or Ohio availability",
-      "bottom_line": "Label approvals are not releases; nothing to buy or plan around.",
-      "read": "These are four label approvals from one roundup: RY3 27-year light whiskey (375 ml), Oakley Perfect Twenty (126 proof filed), RM Rose's 160th Anniversary and a Durham, NC store pick. Price, release date and Ohio availability are unknown for all four. A filing says a brand has paperwork, not that a bottle ships. We printed Russell's Reserve 15 and a Jack Daniel's 14 label earlier this week, also with no price or date.",
-      "flip": "A brand announcing price and date would turn a filing into something to track."
+      "bottom_line": "Label approvals are not releases; there is nothing here to act on.",
+      "read": "A COLA only means the label cleared review. None of the four products has a price, release date or Ohio availability. Earlier label items we printed, Russell's Reserve 15 and Jack Daniel's 14, also had no price or date when printed. The RY3 27-year light whiskey in 375 ml and the Oakley 20-year at 126 proof sound scarce, but that is only an impression from the filing details, not evidence of supply. With CTU counting 28 approvals in one week, filings are routine volume.",
+      "flip": "A brand announcement with price and release date, or an OHLQ Coming Soon listing, would change this."
     }
   },
-  "market_read": "OHLQ's lottery prices went up on six of seven lines against Autumn 2025: BTAC $149.98 to $154.99, Pappy 20 $359.98 to $399.99, Van Winkle Rye 13 $229.99 to $299.99. Pappy 23 held at $499.99. Idaho lists nearly identical prices, so this looks like a producer price list, not a state markup. Ohio's BTAC price matches the $154.99 SRP, as in VA and PA; NC is $154.95. Kentucky fills fell to 2.13 million barrels, a 30% cut, and further declines are expected. My read: list prices stay firm. Enter the lottery at list; skip anything priced above it.",
+  "market_read": "Lottery prices set the tone. Against Autumn 2025, six of seven lines rose. BTAC went from $149.98 to $154.99, up $5.01, and Van Winkle Rye 13 from $229.99 to $299.99, up $70.00. Pappy 23 stayed at $499.99. Idaho's BTAC is $149.99, $5.00 under Ohio's $154.99, but BarrelDex puts the BTAC SRP at $154.99, matching Ohio. Kentucky's 2025 fills fell to 2.13 million barrels, and the KDA expects further declines. My read: expect firm list prices. Buy at list, and use the lottery, not rumors.",
   "ledger_updates": [
     {
       "id": "r1",
       "claim": "OHLQ bonus drop Sat Dec 5, 6 PM",
       "status": "missed",
-      "note": "No drop and no OHLQ email. Source rated confidence 10 out of 10 and was called previously correct; still missed."
+      "note": "No drop happened and OHLQ sent no email. The tipster had rated his confidence 10 out of 10."
     },
     {
       "id": "r2",
       "claim": "OHLQ bonus drop Mon Dec 7, 6 PM",
       "status": "open",
-      "note": "Not announced by OHLQ. Store-owner and staff claims keep citing Monday, but two specific times have missed and the lists conflict. Resolves Monday evening."
+      "note": "Not announced by OHLQ. Store lists disagree. Two specific drop times already missed. Resolves Monday evening."
     },
     {
       "id": "r3",
       "claim": "An OHLQ QR-code entry for Weller Millennium, from one shopper",
       "status": "open",
-      "note": "One commenter, no confirmation in five days. The lottery announced today lists no Weller bottles, which does not support it."
+      "note": "One commenter. No confirmation in our reports since Dec 2. The Winter lottery list does not include a Weller bottle."
     },
     {
       "id": "r4",
       "claim": "OHLQ bonus drop Tue Dec 1, 5 PM",
       "status": "missed",
-      "note": "Did not happen, per our Dec 2 report."
+      "note": "Did not happen per our Dec 2 report."
     }
   ]
 }
