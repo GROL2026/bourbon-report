@@ -108,6 +108,13 @@ HARD RULES
 7. Plain English, short sentences, no emoji, no hype, no jokes. Subscribers read
    this; do not tailor it to any one person's taste.
 8. Never print a last name for Wayne or Kerri. Only @fairclouds.com addresses.
+9. Counts: count the items in the facts yourself and use that number. Never
+   write a count that is not in the facts.
+10. Do not describe anything with a word the facts do not state. No "free",
+    "limited", "rare", "no markup", "sold out" unless a fact says so. If it
+    helps the reader, say what is NOT stated ("the lottery page does not say
+    whether entry is free").
+11. Direction and size of price changes must match the facts line by line.
 
 PER ITEM
 - verdict: act (a deadline you can use) | watch (might matter soon) |

@@ -30,7 +30,8 @@ def call_claude(system, user, tries=3):
     if not key:
         raise RuntimeError("ANTHROPIC_API_KEY is not set")
     body = json.dumps({
-        "model": MODEL, "max_tokens": 8000, "temperature": 0.3,
+        "model": MODEL, "max_tokens": 12000,
+        "thinking": {"type": "disabled"},
         "system": system,
         "messages": [{"role": "user", "content": user}],
     }).encode()
@@ -40,9 +41,17 @@ def call_claude(system, user, tries=3):
             "x-api-key": key, "anthropic-version": "2023-06-01",
             "content-type": "application/json"})
         try:
-            with urllib.request.urlopen(req, timeout=120) as r:
+            with urllib.request.urlopen(req, timeout=180) as r:
                 data = json.load(r)
+            if data.get("stop_reason") == "max_tokens":
+                raise RuntimeError("reply cut off at max_tokens")
             return "".join(b.get("text", "") for b in data["content"] if b.get("type") == "text")
+        except urllib.error.HTTPError as e:
+            detail = e.read().decode("utf-8", "replace")[:500]
+            last = f"HTTP {e.code}: {detail}"
+            if e.code in (400, 401, 403, 404):      # our fault, retrying will not help
+                break
+            time.sleep(4 * (n + 1))
         except (urllib.error.URLError, TimeoutError, KeyError, json.JSONDecodeError) as e:
             last = e
             time.sleep(4 * (n + 1))
@@ -56,6 +65,30 @@ def extract_json(text):
     if a < 0 or b < 0:
         raise ValueError("no JSON object in reply")
     return json.loads(text[a:b + 1])
+
+
+SCHEMA = """Return exactly this JSON shape (item ids come from facts.json; include every item whose kind is headline):
+{
+  "lead": {"text": "...", "do": "...", "watch": "...", "ignore": "..."},
+  "items": {"<item id>": {"verdict": "act|watch|know|skip", "evidence": "...", "confidence": "...",
+                          "bottom_line": "...", "read": "...", "flip": "..."}},
+  "market_read": "...",
+  "ledger_updates": [{"id": "...", "claim": "...", "status": "open|hit|missed", "note": "..."}]
+}"""
+
+CHECK_PROMPT = """You are a strict fact-checker. You get facts.json and an analysis.json written from it.
+List every statement in the analysis that the facts do not support. Check especially:
+counts (count the items in the facts yourself), prices and dates, direction of price changes,
+and descriptive words such as free, limited, rare, sold out, no markup that no fact states.
+A clearly labelled inference (my read, plausible, can mean) is allowed; a stated fact is not.
+Return only JSON: {"problems": [{"where": "item id or lead or market_read", "quote": "...", "issue": "..."}]}
+Return {"problems": []} if everything is supported."""
+
+
+def fact_check(facts, out):
+    raw = call_claude(CHECK_PROMPT, "facts.json:\n" + json.dumps(facts, ensure_ascii=False) +
+                      "\n\nanalysis.json:\n" + json.dumps(out, ensure_ascii=False))
+    return extract_json(raw).get("problems", [])
 
 
 def validate(out, facts):
@@ -99,7 +132,7 @@ def validate(out, facts):
     ftext = json.dumps(facts)
     for i, it in out["items"].items():
         for n in set(re.findall(r"\$?\d[\d,]*\.?\d*", it.get("read", "") + " " + it.get("bottom_line", ""))):
-            core = n.strip("$,.")
+            core = n.strip("$,.").replace(",", "")
             if len(core) >= 3 and core not in ftext.replace(",", ""):
                 warns.append(f"{i}: number {n} not in facts (derived or invented? check)")
     return errs, warns
@@ -116,7 +149,7 @@ def main(argv):
         system = (HERE / "analyst_prompt.txt").read_text(encoding="utf-8")
         user = ("facts.json:\n" + json.dumps(facts, ensure_ascii=False) +
                 "\n\nledger.json:\n" + json.dumps(ledger, ensure_ascii=False) +
-                "\n\nReturn analysis.json now.")
+                "\n\n" + SCHEMA + "\n\nReturn analysis.json now.")
         out = None
         for attempt in (1, 2):                      # one retry if the reply is malformed or invalid
             raw = call_claude(system, user)
@@ -132,6 +165,25 @@ def main(argv):
             out = None
         if out is None:
             return 1
+        # fact-check pass: one revision if the checker finds unsupported statements
+        try:
+            problems = fact_check(facts, out)
+            if problems:
+                print("fact-check found:", json.dumps(problems), file=sys.stderr)
+                raw = call_claude(system, user + "\n\nYour draft:\n" + json.dumps(out, ensure_ascii=False) +
+                                  "\n\nA fact-checker found these unsupported statements: " + json.dumps(problems) +
+                                  "\nFix each one (remove the claim or state only what the facts say) and return the full corrected JSON.")
+                fixed = extract_json(raw)
+                e2, w2 = validate(fixed, facts)
+                if not e2:
+                    out, warns = fixed, w2
+                    left = fact_check(facts, out)
+                    for q in left:
+                        warns.append("UNRESOLVED fact-check: " + json.dumps(q))
+                else:
+                    warns.append("revision rejected, using first draft; unresolved: " + json.dumps(problems))
+        except Exception as e:                       # a failed check never blocks the report
+            warns.append(f"fact-check skipped: {e}")
         for w in warns:
             print("WARN", w, file=sys.stderr)
         out_p.write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
