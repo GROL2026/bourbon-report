@@ -30,7 +30,7 @@
 > 1. Write `redesign/facts.json` and update `redesign/ledger.json`, following section 4 of `redesign/ANALYST_HANDOFF.md`. Put every fact you would print into `facts.json`, with its real URL and source type. List earlier mentions in `prior_mentions` (last 14 days).
 > 2. Run: `python3 redesign/analyze.py redesign/facts.json redesign/ledger.json redesign/analysis.json`
 > 3. If it exits 0, run the second check on `redesign/analysis.json` (the "SECOND CHECK" section at the bottom of `redesign/TELL_GROK.md`): `python3 redesign/analyze.py claims redesign/analysis.json redesign/claims.json`, check every sentence against `facts.json` and write `redesign/verdicts.json`, then `python3 redesign/analyze.py apply redesign/analysis.json redesign/verdicts.json`.
-> 4. If both steps finish, build the HTML from `redesign/report-template-v2.html`. Copy Claude's text from `analysis.json` word for word into the matching blocks (the read, each headline's verdict, bottom line, read and "would change this", and the market read). Apply `ledger_updates` to `ledger.json` and draw the Rumor ledger from it. Email each headline's bottom line and read under its title. Add one line to the email: "Checked: N claims removed" (N = the length of `removed_claims` in `analysis.json`).
+> 4. If both steps finish, build the HTML from `redesign/report-template-v2.html`. Copy Claude's text from `analysis.json` word for word into the matching blocks (today in brief, each headline's verdict, bottom line, read and "would change this", and the price outlook). Apply `ledger_updates` to `ledger.json` and draw the Rumor ledger from it. Email each headline's bottom line and read under its title. Add one line to the email: "Checked: N claims removed" (N = the length of `removed_claims` in `analysis.json`).
 > 5. If `analyze.py` exits with any other code, or the second check cannot be completed, build from the v1 template with your usual "Why it matters" boxes, and say nothing about it on the page. Never publish Claude's text that has not passed the second check. The report must still go out on time.
 > 6. Never write, edit or shorten Claude's analysis text, and never print or commit the API key. Follow every other rule in `GROK_INSTRUCTIONS.md` (first names only, `@fairclouds.com` addresses only, real URLs only, `unknown` for anything unpublished, `&amp;`, closed tags, no external assets), using the section ids and headline changes in `ANALYST_HANDOFF.md` section 3. Run the checklist before publishing. Publish to the same place and filename as before.
 
@@ -50,7 +50,7 @@
    `[{"id":"c0","ok":true},{"id":"c7","ok":false,"reason":"one short line"}]`
    Mark ok:false when a sentence states anything the facts do not support: a count, price, date, name, who said it,
    what a list does or does not contain, or what something costs. Mark ok:true only when you can point to the fact.
-   Opinions labelled "my read" or "likely" are ok if the facts they rest on are right. When unsure, mark false.
+   Opinions labelled "my view" or "likely" are ok if the facts they rest on are right. When unsure, mark false.
    Do not rewrite sentences.
 3. `python3 redesign/analyze.py apply analysis.json verdicts.json` (deletes the false ones; prints a GATE2 line).
 4. Build the HTML from the updated analysis.json. In the email add one line: "Checked: N claims removed" (N = removed_claims length).

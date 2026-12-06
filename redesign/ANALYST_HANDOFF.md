@@ -28,11 +28,11 @@ Claude never adds a fact Grok didn't supply. If the analysis needs a number, it 
 **Decided: Grok runs `redesign/analyze.py`, which calls the Claude API.** The key lives only in Grok's secret store as `ANTHROPIC_API_KEY`, never in the repo. Exit code 0 means `analysis.json` is valid and Grok builds from template v2. Any other exit code means Grok builds the v1 layout.
 
 ---|---|
-| `section#read.lead` | "The read": 3 to 5 sentences + one Do / Watch / Ignore line each |
+| `section#read.lead` | "Today in brief": 3 to 5 sentences + one Do / Watch / Ignore line each |
 | `.vd.act / .watch / .skip / .know` | Verdict chip, placed before every headline title |
 | `.read` block | Inside each headline card: evidence, confidence, the analysis, "Would change this" |
 | `section#ledger`, `.lrow`, `.pill.miss/.open/.hit` | Rumor ledger |
-| `.read` at top of `#prices` | "The market read": one short essay before the price cards |
+| `.read` at top of `#prices` | "Price outlook": one short essay before the price cards |
 
 Changes to Grok's rules:
 - Section ids are now: `read`, `today`, `headlines`, `ledger`, `sightings`, `releases`, `calendar`, `lotteries`, `ohio`, `distilleries`, `prices`, `industry`, `labels`, `extra`. The nav in template v2 is the new fixed list.
