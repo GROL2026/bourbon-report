@@ -80,7 +80,7 @@ CHECK_PROMPT = """You are a strict fact-checker. You get facts.json and an analy
 List every statement in the analysis that the facts do not support. Check especially:
 counts (count the items in the facts yourself), prices and dates, direction of price changes,
 and descriptive words such as free, limited, rare, sold out, no markup that no fact states.
-A clearly labelled inference (my read, plausible, can mean) is allowed; a stated fact is not.
+A clearly labelled inference (my view, plausible, can mean) is allowed; a stated fact is not.
 List ONLY statements that are NOT supported. Never list a statement that is supported, and never
 list a statement just to say it is fine. Give each a severity:
 "high" = a stated fact is wrong or unsupported (a count, price, date, name, direction of change,
@@ -198,8 +198,8 @@ FALLBACK = {"read": "No further analysis today.", "bottom_line": "See the detail
             "confidence": "Unknown", "flip": "Not stated.", "do": "See the headlines below.",
             "watch": "See the headlines below.", "ignore": "See the headlines below.", "text": "See the headlines below."}
 
-VERDICT_FB = {"act": "Worth acting on; see the read below.", "watch": "Worth watching; see the read below.",
-              "know": "Good to know; see the read below.", "skip": "Safe to skip; see the read below."}
+VERDICT_FB = {"act": "Worth acting on; see below.", "watch": "Worth watching; see below.",
+              "know": "Good to know; see below.", "skip": "Safe to skip; see below."}
 
 def fallback(c, k, where):
     if where in ("market_read", "ledger_updates"):

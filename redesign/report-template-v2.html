@@ -17,7 +17,7 @@
   Only replace the example content, guided by two kinds of marker comments:
     REPEAT: name ... /REPEAT   copy the block between them once per item
     FILL: what                 replace the text that follows
-  Everything below the <body> tag is EXAMPLE content: The read, Next 7 Days, Headlines, Rumor ledger and the market read are from Dec 6, 2026; sections 2-11 are still the Nov 29, 2026 examples.
+  Everything below the <body> tag is EXAMPLE content: Today in brief, Next 7 Days, Headlines, Rumor ledger and the market read are from Dec 6, 2026; sections 2-11 are still the Nov 29, 2026 examples.
   Full rules: GROK_INSTRUCTIONS.md in this folder.
 -->
 <style>
@@ -257,7 +257,7 @@ footer p{margin:0 0 6px}
       <span class="date">Sun Dec 6 · 8:21 AM</span>
     </div>
     <nav aria-label="Sections">
-      <a href="#read">The read</a>
+      <a href="#read">Today in brief</a>
       <a href="#today">Next 7 Days</a>
       <a href="#headlines">Headlines</a>
       <a href="#ledger">Rumor ledger</a>
@@ -285,9 +285,9 @@ footer p{margin:0 0 6px}
   <div class="tools"><button type="button" id="expand-all">Expand all</button><button type="button" id="collapse-all">Collapse all</button></div>
 </div>
 
-<!-- ============ THE READ (new in v2) ============ -->
+<!-- ============ TODAY IN BRIEF (new in v2) ============ -->
 <section id="read" class="lead">
-  <h2>The read</h2>
+  <h2>Today in brief</h2>
   <!-- FILL: 3-5 sentences. The one story of the day and how sure we are. Lead with what is official, then what is rumor. -->
   <p>Monday has two stories, and only one is official. OHLQ's Winter Bottle Lottery opens at 12:01 AM with six BTAC bottles and six Van Winkles at list price. The rumored 6 PM drop has no OHLQ announcement behind it, and the last store-owner tip we printed (a Saturday drop) did not happen. Meanwhile Saturday's flags show Blanton's, E.H. Taylor and Weller on shelves again, so the shelf bottles are not where the scarcity is this week. The lottery is.</p>
   <div class="dwi">
@@ -319,14 +319,14 @@ footer p{margin:0 0 6px}
   <div class="list two">
     <!-- REPEAT: headline (5-8 items; only the FIRST gets "open").
          Each card = badges + VERDICT chip + title; .sub = the bottom line (one sentence);
-         body = spec chips, what happened (2-3 sentences), THE READ block, sources. -->
+         body = spec chips, what happened (2-3 sentences), WHAT THIS MEANS block, sources. -->
     <details class="card" open>
       <summary><div class="title"><span class="pill new">New</span> <span class="vd act">Act</span> OHLQ's Winter Bottle Lottery opens 12:01 AM Monday: BTAC plus the Van Winkles</div><div class="sub">Free to enter, list price if you win. Pick the bottles you would really pay for, then enter.</div></summary>
       <div class="body">
         <div class="chips"><span class="spec">12 bottles</span><span class="spec">$154.99 to $499.99</span><span class="spec">Entries Dec 7 to 14</span><span class="spec">One win per person</span></div>
         <p>Six Buffalo Trace Antique Collection bottles at $154.99 each and six Van Winkles from $169.96 to $499.99, plus tax. You can enter for several bottles but win only one, and you pick up at the store you choose. Eligible Ohioans 21+; name and address must match your ID.</p>
         <div class="read">
-          <div class="read-h"><b>The read</b><span>Evidence: Official</span><span>Confidence: High on the facts</span></div>
+          <div class="read-h"><b>What this means</b><span>Evidence: Official</span><span>Confidence: High on the facts</span></div>
           <p>$154.99 matches the reported 2026 BTAC suggested retail, so OHLQ adds no markup. The aftermarket does: two older BTAC bottles sold for $710 (Stagg 2020) and $1,110 (Eagle Rare 17, 2021), about 5 and 7 times that, even after falling 23% and 29% from 2023 highs. Expect heavy entries; nothing published lets me estimate odds. A win commits you to buy, so enter only for bottles you would pay for. The window is a week, so if the rules confirm a random draw, 12:01 AM has no edge.</p>
           <p class="flip"><b>Would change this:</b> OHLQ rules saying entries across bottles split your chances (then enter fewer), or a published entry count.</p>
         </div>
@@ -339,7 +339,7 @@ footer p{margin:0 0 6px}
         <div class="chips"><span class="spec">Mon Dec 7</span><span class="spec">6 PM</span><span class="spec">Not announced</span></div>
         <p>The Saturday drop a store owner reportedly predicted did not happen, and OHLQ sent no email. Talk moved to Monday 6 PM: a store owner and two more commenters say staff told them so, and last year's holiday drop was Monday, Dec 8. Their bottle lists disagree, and commenters say stores are named only in OHLQ's email.</p>
         <div class="read">
-          <div class="read-h"><b>The read</b><span>Evidence: Rumor</span><span>Confidence: Low</span></div>
+          <div class="read-h"><b>What this means</b><span>Evidence: Rumor</span><span>Confidence: Low</span></div>
           <p>For Monday: several people report staff saying the same day, and it matches last year's date and time. Against: a store owner relaying secondhand is the kind of source that was wrong about Saturday, and the bottle lists don't match. Agreeing on a day but not the contents can mean people heard "a drop" and filled in the bottles Buffalo Trace usually supplies. Plausible day, unknown contents.</p>
           <p class="flip"><b>Would change this:</b> Moves to Act if OHLQ's email or Facebook names stores. Moves to Skip if Monday afternoon passes with no email.</p>
         </div>
@@ -352,7 +352,7 @@ footer p{margin:0 0 6px}
         <div class="chips"><span class="spec">About 20 stores</span><span class="spec">Flags about 9 AM Sat</span><span class="spec">KC12: 8 to 9 at a Solon Giant Eagle</span></div>
         <p>Bottle Hunt Ohio's inventory flags show allocated bottles at about 20 stores, mostly Giant Eagle and Cincinnati-area shops. The deepest lists were at two Cincinnati stores.</p>
         <div class="read">
-          <div class="read-h"><b>The read</b><span>Evidence: Stock flags</span><span>Confidence: Medium</span></div>
+          <div class="read-h"><b>What this means</b><span>Evidence: Stock flags</span><span>Confidence: Medium</span></div>
           <p>Same bottles, same pattern as last weekend: broadly stocked at the start of the day. That says supply is healthy, not what is left by afternoon, since a flag is a snapshot. It fits the industry picture, too: Kentucky is sitting on record aging inventory after cutting fills, so labels like Blanton's and Weller are easy to find while BTAC and Van Winkle still go through lotteries. If you want one of the shelf bottles, a Saturday stop beats a Monday scramble.</p>
           <p class="flip"><b>Would change this:</b> A store-level report of sellouts by mid-morning, which would mean the shelf is moving faster than the flags suggest.</p>
         </div>
@@ -365,7 +365,7 @@ footer p{margin:0 0 6px}
         <div class="chips"><span class="spec">$199.99</span><span class="spec">23-year Knob Creek in blend (per poster)</span></div>
         <p>A Reddit poster reported the bottle and described the blend. The store and city were not given.</p>
         <div class="read">
-          <div class="read-h"><b>The read</b><span>Evidence: Single report</span><span>Confidence: Low</span></div>
+          <div class="read-h"><b>What this means</b><span>Evidence: Single report</span><span>Confidence: Low</span></div>
           <p>The price and blend come from one poster, with no photo or store to tie them to a place. You can check in a minute: search the name in OHLQ's app or website. A listing with stores makes the sighting credible; no listing means treat it as a one-off. I can't say whether $199.99 is a good price, because no suggested retail was published in anything we found.</p>
           <p class="flip"><b>Would change this:</b> An OHLQ listing showing stores, or a second poster with a store name.</p>
         </div>
@@ -378,7 +378,7 @@ footer p{margin:0 0 6px}
         <div class="chips"><span class="spec">Pap's Blind Willard $34.99</span><span class="spec">Colonel Armstrong $42.99</span><span class="spec">Old Cannon $43.12</span></div>
         <p>Three bourbons were added, and several others stay listed with no arrival dates. Jack Daniel's Coy Hill Rye ($89.99) is still waiting.</p>
         <div class="read">
-          <div class="read-h"><b>The read</b><span>Evidence: Coming Soon</span><span>Confidence: High on the list, none on timing</span></div>
+          <div class="read-h"><b>What this means</b><span>Evidence: Coming Soon</span><span>Confidence: High on the list, none on timing</span></div>
           <p>All three adds are priced under $45, the range of ordinary shelf bottles, so there is nothing to chase here. The more useful signal is what has not moved: Coy Hill Rye was already listed on Dec 5 and still has no date, and one commenter says it is not part of Monday's rumored drop (another says some stores got single bottles). Coming Soon is the best official early signal, but it is a queue without timestamps, and items tend to reach shelves without notice. Check it weekly.</p>
           <p class="flip"><b>Would change this:</b> A date, or a Coy Hill sighting at a named store.</p>
         </div>
@@ -391,7 +391,7 @@ footer p{margin:0 0 6px}
         <div class="chips"><span class="spec">Dec 10 Party Source pickup</span><span class="spec">Dec 11 EverGreen closes</span><span class="spec">Dec 17 Commonwealth draws</span><span class="spec">Dec 21 Idaho (residents only)</span></div>
         <p>The Party Source in Bellevue, KY, hands out Bourbon &amp; Cheer boxes Thursday. Project EverGreen's ticket sales end Dec 11 (draw Dec 15) and Commonwealth Causes draws Dec 17. Idaho's lottery closes Dec 21 for Idaho residents.</p>
         <div class="read">
-          <div class="read-h"><b>The read</b><span>Evidence: Organizer rules</span><span>Confidence: Medium</span></div>
+          <div class="read-h"><b>What this means</b><span>Evidence: Organizer rules</span><span>Confidence: Medium</span></div>
           <p>Idaho: nothing you can do. Party Source: Thursday is pickup, not sign-up (boxes went on sale Nov 27), so it matters only if you hold one. The raffles are live, and their odds are knowable. Assuming one winner each: Commonwealth had sold 94 of 1,500 $100 tickets as of Nov 28, about 1 in 95 for the whole collection, toward 1 in 1,500 if it sells out. EverGreen caps at 300 $50 tickets, at best 1 in 300 for Pappy 15, Sazerac 18 and Handy. That is odds, not value; Commonwealth's prize is far bigger.</p>
           <p class="flip"><b>Would change this:</b> A newer ticket count (these are from Nov 28), or rules that bar Ohioans or add shipping limits.</p>
         </div>
@@ -404,7 +404,7 @@ footer p{margin:0 0 6px}
         <div class="chips"><span class="spec">RY3 27-year light whiskey, 375 ml</span><span class="spec">Oakley 20-year single barrel, 126 proof filed</span></div>
         <p>A Spiritus roundup lists label filings for a 27-year RY3 light whiskey and an Oakley 20-year single barrel, plus two other new bourbons.</p>
         <div class="read">
-          <div class="read-h"><b>The read</b><span>Evidence: Label filing</span><span>Confidence: High that it is not actionable</span></div>
+          <div class="read-h"><b>What this means</b><span>Evidence: Label filing</span><span>Confidence: High that it is not actionable</span></div>
           <p>A label approval lets a brand print the label; it does not say the bottle will ship, when, or where. A filing becomes worth your time when a second signal lines up: an OHLQ Coming Soon listing or a distillery announcement. Neither exists for these. They sit near the bottom of the evidence ladder, so file them under curiosity.</p>
           <p class="flip"><b>Would change this:</b> An OHLQ Coming Soon listing or a brand announcement with price and date.</p>
         </div>
@@ -818,7 +818,7 @@ footer p{margin:0 0 6px}
 <section id="prices">
   <div class="sec-head"><h2>Prices &amp; market</h2><span>4 items</span></div>
   <div class="read">
-    <div class="read-h"><b>The market read</b><span>Evidence: Industry data and tracked sales</span><span>Confidence: Medium</span></div>
+    <div class="read-h"><b>Price outlook</b><span>Evidence: Industry data and tracked sales</span><span>Confidence: Medium</span></div>
     <!-- FILL: 3-5 sentences tying prices, supply and policy into one view. Every number must come from today's items. -->
     <p>Supply is long and prices are drifting toward list. Kentucky filled about 30% fewer barrels in 2025 and still holds a record 16.6 million aging, Beam has paused Clermont through 2027, and two tracked BTAC bottles trade 23% and 29% below their 2023 highs. OHLQ selling this year's BTAC at $154.99 fits that. But softer is not cheap: those same older bottles still sell at 5 to 7 times list. Everyday bourbon is a buyer's market. Allocated bourbon is still a lottery.</p>
     <div class="src"><a href="https://www.pmg-ky2.com/kystandard/news/kentucky-distillers-recalibrate-cut-production-to-address-uncertain-market-and-economy/article_db2e9589-a26d-58f4-95fc-1264ac14976c.html">Kentucky Standard (KDA data)</a><a href="https://spiritus.sh/blog/kentucky-bourbon-output-falls-30-beam-clermont-pause-tariffs">Spiritus (Beam pause)</a><a href="https://chasingtheunicornpodcast.com/awib/awib-2026-11-29-wyoming-whiskey-saddle-up-santa-scotch-cask-bourbon-price/">CTU Brief (sales)</a></div>

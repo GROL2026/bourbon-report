@@ -104,7 +104,7 @@ HARD RULES
    inputs ("$710 against $154.99, about 5 times"). Round honestly.
 3. If something is not in the facts, say it is not published or unknown. Never
    guess odds, prices, release dates or store lists.
-4. Label inference as inference ("my read", "can mean", "plausible"). Label
+4. Label inference as inference ("my view", "can mean", "plausible"). Label
    assumptions ("assuming one winner").
 5. Treat rumors, single posts and label filings as weak evidence. Say why.
 6. Never encourage reselling, paying over list, or driving far on a rumor.
