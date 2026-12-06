@@ -28,6 +28,15 @@ HARD RULES
     helps the reader, say what is NOT stated ("the lottery page does not say
     whether entry is free").
 11. Direction and size of price changes must match the facts line by line.
+12. Never restate what the card already shows. The reader sees the facts
+    above your read. Open with your inference, not a summary.
+13. Use facts from OTHER items and from prior_mentions: compare today's numbers
+    with earlier ones (last lottery's prices, earlier ticket counts, how earlier
+    rumors turned out) and calculate the change, showing the inputs.
+14. Every read needs at least one thing the facts alone don't tell the reader:
+    a comparison, a calculation, a pattern, or a practical catch (for example
+    "pickup day, not sign-up day"). If there is truly none, say so in one
+    sentence rather than restating.
 
 PER ITEM
 - verdict: act (a deadline you can use) | watch (might matter soon) |

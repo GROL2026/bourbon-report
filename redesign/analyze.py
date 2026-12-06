@@ -85,6 +85,26 @@ Return only JSON: {"problems": [{"where": "item id or lead or market_read", "quo
 Return {"problems": []} if everything is supported."""
 
 
+def _shingles(text, n=4):
+    w = re.findall(r"[a-z0-9$.,%']+", str(text).lower())
+    return {" ".join(w[i:i + n]) for i in range(len(w) - n + 1)}
+
+
+def restating(facts, out, limit=0.25):
+    """Items whose 'read' mostly repeats the facts the card already shows."""
+    probs = []
+    by_id = {i["id"]: i for i in facts["items"]}
+    for iid, it in out["items"].items():
+        r = _shingles(it.get("read", ""))
+        f = _shingles(" ".join(by_id.get(iid, {}).get("facts", [])))
+        share = len(r & f) / max(1, len(r))
+        if share > limit:
+            probs.append({"where": iid, "quote": it["read"][:80],
+                          "issue": f"{int(share*100)}% of this read repeats the item's facts. "
+                                   "Cut the restating. Open with the inference, a comparison with another item's facts, or a calculation."})
+    return probs
+
+
 def fact_check(facts, out):
     raw = call_claude(CHECK_PROMPT, "facts.json:\n" + json.dumps(facts, ensure_ascii=False) +
                       "\n\nanalysis.json:\n" + json.dumps(out, ensure_ascii=False))
@@ -167,7 +187,7 @@ def main(argv):
             return 1
         # fact-check pass: one revision if the checker finds unsupported statements
         try:
-            problems = fact_check(facts, out)
+            problems = fact_check(facts, out) + restating(facts, out)
             if problems:
                 print("fact-check found:", json.dumps(problems), file=sys.stderr)
                 raw = call_claude(system, user + "\n\nYour draft:\n" + json.dumps(out, ensure_ascii=False) +

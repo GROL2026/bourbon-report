@@ -60,6 +60,9 @@ Changes to Grok's rules:
   "market_facts": ["…"]
 }
 ```
+
+**Facts quality decides analysis quality.** Claude can only compare what it is given. For each item, Grok should include: last period's numbers (last lottery's prices, earlier ticket counts), the true date a rumor was first printed and how it turned out, and any rule that affects what the reader can do (pickup day vs sign-up day, who is eligible). The card's "what happened" paragraph should be 2 to 3 sentences; Claude's read adds to it, never repeats it.
+
 `type` is one of: `official` (OHLQ, a distillery, an organizer), `tracker` (Bottle Hunt Ohio, CTU, BarrelDex), `news`, `label` (TTB filings), `social` (Reddit, X, Facebook).
 `prior_mentions` is how Claude sees history. Grok already knows what it printed before; list it here, last 14 days.
 
@@ -115,6 +118,15 @@ HARD RULES
     helps the reader, say what is NOT stated ("the lottery page does not say
     whether entry is free").
 11. Direction and size of price changes must match the facts line by line.
+12. Never restate what the card already shows. The reader sees the facts
+    above your read. Open with your inference, not a summary.
+13. Use facts from OTHER items and from prior_mentions: compare today's numbers
+    with earlier ones (last lottery's prices, earlier ticket counts, how earlier
+    rumors turned out) and calculate the change, showing the inputs.
+14. Every read needs at least one thing the facts alone don't tell the reader:
+    a comparison, a calculation, a pattern, or a practical catch (for example
+    "pickup day, not sign-up day"). If there is truly none, say so in one
+    sentence rather than restating.
 
 PER ITEM
 - verdict: act (a deadline you can use) | watch (might matter soon) |
