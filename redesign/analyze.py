@@ -248,17 +248,53 @@ def validate(out, facts):
     for em in re.findall(r"[\w.+-]+@[\w.-]+", blob):
         if not em.lower().endswith("@fairclouds.com"):
             errs.append(f"non-fairclouds email {em}")
-    # numbers should appear in the facts (arithmetic results will warn, not fail)
-    ftext = json.dumps(facts)
-    for i, it in out["items"].items():
-        for n in set(re.findall(r"\$?\d[\d,]*\.?\d*", it.get("read", "") + " " + it.get("bottom_line", ""))):
-            core = n.strip("$,.").replace(",", "")
-            if len(core) >= 3 and core not in ftext.replace(",", ""):
-                warns.append(f"{i}: number {n} not in facts (derived or invented? check)")
     return errs, warns
 
 
+def _claims(out):
+    """Every sentence of Claude text, with a stable id c0, c1, ... in field order."""
+    res, n = [], 0
+    for where, c, k in text_fields(out):
+        for sent in SENT.split(str(c.get(k, ""))):
+            if sent.strip():
+                res.append({"id": f"c{n}", "where": where, "sentence": sent}); n += 1
+    return res
+
+def cmd_claims(analysis_p, claims_p):
+    out = json.loads(Path(analysis_p).read_text(encoding="utf-8"))
+    Path(claims_p).write_text(json.dumps(_claims(out), indent=1, ensure_ascii=False), encoding="utf-8")
+    print(f"wrote {claims_p} ({len(_claims(out))} claims)")
+    return 0
+
+def cmd_apply(analysis_p, verdicts_p):
+    """Delete every sentence the second model marked ok:false. Unlisted ids stay."""
+    out = json.loads(Path(analysis_p).read_text(encoding="utf-8"))
+    bad = {v["id"]: v.get("reason", "") for v in json.loads(Path(verdicts_p).read_text(encoding="utf-8")) if v.get("ok") is False}
+    n, removed = 0, []
+    for where, c, k in text_fields(out):
+        keep = []
+        for sent in SENT.split(str(c.get(k, ""))):
+            if not sent.strip():
+                continue
+            cid = f"c{n}"; n += 1
+            if cid in bad:
+                removed.append({"sentence": sent, "reason": bad[cid]})
+            else:
+                keep.append(sent)
+        c[k] = " ".join(keep).strip() or ("No further analysis today." if k == "read" else "")
+    out.setdefault("removed_claims", [])
+    out["removed_claims"] += [r["sentence"] for r in removed]
+    Path(analysis_p).write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"GATE2: removed {len(removed)} claim(s) marked wrong by the second checker")
+    for r in removed:
+        print("  -", r["sentence"][:100], "|", r["reason"][:100])
+    return 0
+
 def main(argv):
+    if len(argv) == 4 and argv[1] == "claims":
+        return cmd_claims(argv[2], argv[3])
+    if len(argv) == 4 and argv[1] == "apply":
+        return cmd_apply(argv[2], argv[3])
     if len(argv) != 4:
         print(__doc__)
         return 1

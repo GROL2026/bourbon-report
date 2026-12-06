@@ -40,3 +40,17 @@
 - Grok can't run Python or reach the API: tell me exactly what it said. The fix is a GitHub Action that runs `analyze.py` after Grok commits `facts.json`.
 - Exit code 1 every day: send me Grok's printed error lines. Common causes are a missing key, a spend limit hit, or a `facts.json` missing an item id.
 - Warnings like "number 4,521 not in facts": normal when Claude does arithmetic (for example "5 times"). Worth a look only if the number isn't derivable.
+
+---
+
+## SECOND CHECK (Grok verifies Claude) — add to the daily run after analyze.py exits 0
+
+1. `python3 redesign/analyze.py claims analysis.json claims.json`
+2. Check EVERY sentence in claims.json against facts.json (and the source pages if needed). Write verdicts.json:
+   `[{"id":"c0","ok":true},{"id":"c7","ok":false,"reason":"one short line"}]`
+   Mark ok:false when a sentence states anything the facts do not support: a count, price, date, name, who said it,
+   what a list does or does not contain, or what something costs. Mark ok:true only when you can point to the fact.
+   Opinions labelled "my read" or "likely" are ok if the facts they rest on are right. When unsure, mark false.
+   Do not rewrite sentences.
+3. `python3 redesign/analyze.py apply analysis.json verdicts.json` (deletes the false ones; prints a GATE2 line).
+4. Build the HTML from the updated analysis.json. In the email add one line: "Checked: N claims removed" (N = removed_claims length).
