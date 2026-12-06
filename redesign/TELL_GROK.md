@@ -1,0 +1,42 @@
+# Everything to tell Grok
+
+## Before you talk to Grok (you, 5 minutes)
+1. Create an API key in the Claude Console and set a monthly spend limit on it. Add it to Grok's secret store as `ANTHROPIC_API_KEY`. Do not paste it into chat or the repo.
+2. Put these 5 files in the repo's `redesign/` folder (next to the existing `report-template.html` and `GROK_INSTRUCTIONS.md`):
+   `analyze.py`, `analyst_prompt.txt`, `report-template-v2.html`, `ANALYST_HANDOFF.md`, `TELL_GROK.md`
+   If Grok can't see files you add yourself, attach them in the chat with it.
+
+---
+
+## MESSAGE 1: set up (give this to Grok once)
+
+> Grok, we are adding a Claude analysis step to the Bourbon Report. Your research, sources, email and accuracy rules do not change. Please do this setup now, and do NOT email or publish anything yet.
+>
+> 1. Read `redesign/ANALYST_HANDOFF.md` completely. Sections 3 and 4 matter most.
+> 2. Confirm in your reply: (a) you can run `python3`, (b) you can reach `https://api.anthropic.com` (any HTTP response, even an error, proves it), (c) the secret `ANTHROPIC_API_KEY` is available to your runs. If any is no, say which and stop.
+> 3. Do a trial run for today's report. Do your normal research. Write `redesign/facts.json` and `redesign/ledger.json` as described in section 4. Run `python3 redesign/analyze.py redesign/facts.json redesign/ledger.json redesign/analysis.json`.
+> 4. Tell me the exit code and any warnings it printed. If it exited 0, build a trial HTML page from `redesign/report-template-v2.html`, pasting Claude's text from `analysis.json` word for word. Save it as `redesign/trial.html`, not as the live report.
+> 5. Run the checklist in `GROK_INSTRUCTIONS.md` section 7, using the v2 section ids from `ANALYST_HANDOFF.md` section 3. Report anything that failed.
+>
+> Never write, edit or shorten Claude's analysis text. Never print or save the API key.
+
+---
+
+## MESSAGE 2: go live (give this after the trial looks right to you)
+
+> Grok, the trial worked. From now on, replace the old "Layout (required)" paragraph in the daily task with the text below. Everything else in the daily task stays.
+>
+> **Analysis and layout (required):** Do all research, sourcing and accuracy checks exactly as before. Then:
+> 1. Write `redesign/facts.json` and update `redesign/ledger.json`, following section 4 of `redesign/ANALYST_HANDOFF.md`. Put every fact you would print into `facts.json`, with its real URL and source type. List earlier mentions in `prior_mentions` (last 14 days).
+> 2. Run: `python3 redesign/analyze.py redesign/facts.json redesign/ledger.json redesign/analysis.json`
+> 3. If it exits 0, build the HTML from `redesign/report-template-v2.html`. Copy Claude's text from `analysis.json` word for word into the matching blocks (the read, each headline's verdict, bottom line, read and "would change this", and the market read). Apply `ledger_updates` to `ledger.json` and draw the Rumor ledger from it. Email each headline's bottom line and read under its title.
+> 4. If it exits with any other code, build from the v1 template with your usual "Why it matters" boxes, and say nothing about it on the page. The report must still go out on time.
+> 5. Never write, edit or shorten Claude's analysis text. Never print or commit the API key.
+> 6. Follow every other rule in `GROK_INSTRUCTIONS.md` (first names only, `@fairclouds.com` addresses only, real URLs only, `unknown` for anything unpublished, `&amp;`, closed tags, no external assets), using the section ids and headline changes in `ANALYST_HANDOFF.md` section 3. Run the checklist before publishing. Publish to the same place and filename as before.
+
+---
+
+## If something goes wrong
+- Grok can't run Python or reach the API: tell me exactly what it said. The fix is a GitHub Action that runs `analyze.py` after Grok commits `facts.json`.
+- Exit code 1 every day: send me Grok's printed error lines. Common causes are a missing key, a spend limit hit, or a `facts.json` missing an item id.
+- Warnings like "number 4,521 not in facts": normal when Claude does arithmetic (for example "5 times"). Worth a look only if the number isn't derivable.
