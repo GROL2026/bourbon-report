@@ -118,6 +118,99 @@ def fact_check(facts, out):
             and not re.search(r"\b(supported|no problem|no issue)\b", str(q.get("issue", ""))[:60], re.I)]
 
 
+# ---- deterministic checks and the final gate (code, not Claude) -----------------
+SENT = re.compile(r'(?<=[.!?])\s+(?=[A-Z$0-9"\u201c(])')
+NUM = re.compile(r"\$?\d[\d,]*\.?\d*%?")
+
+def _nums(text):
+    vals = set()
+    for n in NUM.findall(text):
+        c = n.strip("$%.,").replace(",", "")
+        try:
+            vals.add(float(c))
+        except ValueError:
+            pass
+    return vals
+
+def allowed_numbers(facts):
+    """Every number in the facts plus what code can derive: differences, sums, products, percent changes."""
+    base = sorted(v for v in _nums(json.dumps(facts, ensure_ascii=False)) if 0 < v < 1e7)
+    base = base[:600]
+    ok = set(base)
+    for a in base:
+        for b in base:
+            ok.add(round(abs(a - b), 2)); ok.add(round(a + b, 2)); ok.add(round(a * b, 2))
+            if a:
+                pc = (b - a) / a * 100
+                ok.add(round(abs(pc), 0)); ok.add(round(abs(pc), 1))
+    return ok
+
+def _in(v, ok):
+    return any(abs(v - o) <= 0.005 for o in ok)
+
+def text_fields(out):
+    """(where, container, key) for every piece of Claude text that can be trimmed or checked."""
+    f = []
+    f += [("lead", out["lead"], "text")]
+    for i, it in out["items"].items():
+        f += [(i, it, "read"), (i, it, "flip")]
+    if out.get("market_read"):
+        f += [("market_read", out, "market_read")]
+    for u in out.get("ledger_updates", []):
+        f += [("ledger_updates", u, "note")]
+    return f
+
+LOOSE = re.compile(r"within (a|one|\d+) cents?|a few cents|nearly (identical|the same)|virtually (identical|the same)|"
+                   r"costs? only your time|free to enter|no cost to enter", re.I)
+
+def number_problems(facts, out):
+    ok = allowed_numbers(facts)
+    probs = []
+    for where, c, k in text_fields(out):
+        for sent in SENT.split(str(c.get(k, ""))):
+            if LOOSE.search(sent):
+                probs.append({"where": where, "quote": sent, "severity": "high",
+                              "issue": "loose comparison or unstated cost; name exact gaps from the facts instead"})
+            for n in NUM.findall(sent):
+                core = n.strip("$%.,").replace(",", "")
+                try:
+                    v = float(core)
+                except ValueError:
+                    continue
+                if (n.startswith("$") or n.endswith("%") or "." in core or v >= 100) \
+                        and not (2020 <= v <= 2030) and not _in(v, ok):
+                    probs.append({"where": where, "quote": sent, "severity": "high",
+                                  "issue": f"{n} is not in the facts and is not a difference, sum, product or percent change of them"})
+                    break
+    return probs
+
+def _tok(t):
+    return set(re.findall(r"[a-z0-9$.%]+", t.lower()))
+
+def drop_flagged(out, problems):
+    """Final gate: delete the sentence each remaining problem points at. Never ship a flagged claim."""
+    removed = []
+    for q in problems:
+        qt = _tok(str(q.get("quote", "")))
+        if not qt:
+            continue
+        best = None
+        for where, c, k in text_fields(out):
+            if where != q.get("where"):
+                continue
+            for sent in SENT.split(str(c.get(k, ""))):
+                r = len(qt & _tok(sent)) / len(qt)
+                if r >= 0.5 and (best is None or r > best[0]):
+                    best = (r, c, k, sent)
+        if best:
+            _, c, k, sent = best
+            c[k] = " ".join(x for x in SENT.split(str(c[k])) if x != sent).strip()
+            if not c[k] and k == "read":
+                c[k] = "No further analysis today."
+            removed.append(sent)
+    return removed
+
+
 def validate(out, facts):
     """Return (errors, warnings). Any error means the analysis is not used."""
     errs, warns = [], []
@@ -194,7 +287,7 @@ def main(argv):
             return 1
         # fact-check pass: one revision if the checker finds unsupported statements
         try:
-            problems = fact_check(facts, out) + restating(facts, out)
+            problems = fact_check(facts, out) + restating(facts, out) + number_problems(facts, out)
             for rnd in (1, 2):                       # up to two fix rounds while the checker still finds problems
                 if not problems:
                     break
@@ -213,12 +306,15 @@ def main(argv):
                     print(f"revision {rev} rejected: {e2}", file=sys.stderr)
                     fix += "\n\nYour last revision was rejected for: " + "; ".join(e2) + ". Fix and return the full JSON again."
                 if not accepted:
-                    warns.append("revision rejected twice, kept previous draft; unresolved: " + json.dumps(problems))
-                    problems = []
+                    warns.append("revision rejected twice, kept previous draft")
                     break
-                problems = fact_check(facts, out)
-            for q in problems:
-                warns.append("UNRESOLVED fact-check: " + json.dumps(q))
+                problems = fact_check(facts, out) + number_problems(facts, out)
+            if problems:                             # gate: whatever is still flagged is deleted, not shipped
+                removed = drop_flagged(out, problems)
+                out["removed_claims"] = removed
+                for q in problems:
+                    warns.append(("REMOVED " if q["quote"] in " ".join(removed) or any(r in q["quote"] or q["quote"] in r for r in removed) else "UNRESOLVED (not removable) ") + json.dumps(q))
+                print(f"GATE: removed {len(removed)} claim(s); {len(problems)} problem(s) were still open", file=sys.stderr)
         except Exception as e:                       # a failed check never blocks the report
             warns.append(f"fact-check skipped: {e}")
         for w in warns:
