@@ -1,0 +1,232 @@
+[
+ {
+  "id": "c0",
+  "ok": true
+ },
+ {
+  "id": "c1",
+  "ok": true
+ },
+ {
+  "id": "c2",
+  "ok": true
+ },
+ {
+  "id": "c3",
+  "ok": true
+ },
+ {
+  "id": "c4",
+  "ok": true
+ },
+ {
+  "id": "c5",
+  "ok": true
+ },
+ {
+  "id": "c6",
+  "ok": true
+ },
+ {
+  "id": "c7",
+  "ok": true
+ },
+ {
+  "id": "c8",
+  "ok": true
+ },
+ {
+  "id": "c9",
+  "ok": true
+ },
+ {
+  "id": "c10",
+  "ok": true
+ },
+ {
+  "id": "c11",
+  "ok": false,
+  "reason": "Facts say bottle counts and drawing date are not published; entry cost is only 'unknown' (page does not state one), and facts contain nothing about odds."
+ },
+ {
+  "id": "c12",
+  "ok": true
+ },
+ {
+  "id": "c13",
+  "ok": true
+ },
+ {
+  "id": "c14",
+  "ok": true
+ },
+ {
+  "id": "c15",
+  "ok": true
+ },
+ {
+  "id": "c16",
+  "ok": true
+ },
+ {
+  "id": "c17",
+  "ok": true
+ },
+ {
+  "id": "c18",
+  "ok": true
+ },
+ {
+  "id": "c19",
+  "ok": true
+ },
+ {
+  "id": "c20",
+  "ok": true
+ },
+ {
+  "id": "c21",
+  "ok": true
+ },
+ {
+  "id": "c22",
+  "ok": true
+ },
+ {
+  "id": "c23",
+  "ok": true
+ },
+ {
+  "id": "c24",
+  "ok": true
+ },
+ {
+  "id": "c25",
+  "ok": true
+ },
+ {
+  "id": "c26",
+  "ok": true
+ },
+ {
+  "id": "c27",
+  "ok": true
+ },
+ {
+  "id": "c28",
+  "ok": true
+ },
+ {
+  "id": "c29",
+  "ok": true
+ },
+ {
+  "id": "c30",
+  "ok": false,
+  "reason": "Facts also list 1792 Wheated Full Proof 375 ml at $39.99 (and Antwerp at $79.99), so $42.99 and $43.12 are not 'well below the other posted prices we have'."
+ },
+ {
+  "id": "c31",
+  "ok": true
+ },
+ {
+  "id": "c32",
+  "ok": true
+ },
+ {
+  "id": "c33",
+  "ok": true
+ },
+ {
+  "id": "c34",
+  "ok": true
+ },
+ {
+  "id": "c35",
+  "ok": true
+ },
+ {
+  "id": "c36",
+  "ok": true
+ },
+ {
+  "id": "c37",
+  "ok": true
+ },
+ {
+  "id": "c38",
+  "ok": true
+ },
+ {
+  "id": "c39",
+  "ok": true
+ },
+ {
+  "id": "c40",
+  "ok": true
+ },
+ {
+  "id": "c41",
+  "ok": true
+ },
+ {
+  "id": "c42",
+  "ok": true
+ },
+ {
+  "id": "c43",
+  "ok": true
+ },
+ {
+  "id": "c44",
+  "ok": true
+ },
+ {
+  "id": "c45",
+  "ok": true
+ },
+ {
+  "id": "c46",
+  "ok": true
+ },
+ {
+  "id": "c47",
+  "ok": true
+ },
+ {
+  "id": "c48",
+  "ok": true
+ },
+ {
+  "id": "c49",
+  "ok": true
+ },
+ {
+  "id": "c50",
+  "ok": true
+ },
+ {
+  "id": "c51",
+  "ok": true
+ },
+ {
+  "id": "c52",
+  "ok": true
+ },
+ {
+  "id": "c53",
+  "ok": true
+ },
+ {
+  "id": "c54",
+  "ok": true
+ },
+ {
+  "id": "c55",
+  "ok": true
+ },
+ {
+  "id": "c56",
+  "ok": true
+ }
+]
