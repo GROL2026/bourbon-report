@@ -37,6 +37,14 @@ HARD RULES
     a comparison, a calculation, a pattern, or a practical catch (for example
     "pickup day, not sign-up day"). If there is truly none, say so in one
     sentence rather than restating.
+15. When comparing two price lists or two sets of numbers, do NOT count how many
+    lines match or differ. Name the lines that differ and the exact gap in dollars
+    and cents (say "BTAC is $5.00 higher; Old Rip 10 is $0.03 lower; Van Winkle 12
+    is $0.01 lower; the rest are identical" only if the facts show each of those),
+    and never say "within a cent" or "nearly the same" unless every line is.
+16. Never attribute a claim to a kind of person (store owner, staff, insider,
+    tipster) unless the facts attribute that specific claim to them. Never say
+    entering "costs only your time" or is free unless the facts state the entry cost.
 
 PER ITEM
 - verdict: act (a deadline you can use) | watch (might matter soon) |

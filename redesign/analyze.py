@@ -195,24 +195,30 @@ def main(argv):
         # fact-check pass: one revision if the checker finds unsupported statements
         try:
             problems = fact_check(facts, out) + restating(facts, out)
-            if problems:
-                print("fact-check found:", json.dumps(problems), file=sys.stderr)
+            for rnd in (1, 2):                       # up to two fix rounds while the checker still finds problems
+                if not problems:
+                    break
+                print(f"fact-check round {rnd} found:", json.dumps(problems), file=sys.stderr)
                 fix = (user + "\n\nYour draft:\n" + json.dumps(out, ensure_ascii=False) +
                        "\n\nA fact-checker found these unsupported statements: " + json.dumps(problems) +
                        "\nFix each one (remove the claim or state only what the facts say). Keep every word limit." +
                        " Return the full corrected JSON.")
-                for rev in (1, 2):                   # revision gets one retry, with the reason it failed
+                accepted = False
+                for rev in (1, 2):                   # each revision gets one retry, with the reason it failed
                     fixed = extract_json(call_claude(system, fix))
                     e2, w2 = validate(fixed, facts)
                     if not e2:
-                        out, warns = fixed, w2
-                        for q in fact_check(facts, out):
-                            warns.append("UNRESOLVED fact-check: " + json.dumps(q))
+                        out, warns, accepted = fixed, w2, True
                         break
                     print(f"revision {rev} rejected: {e2}", file=sys.stderr)
                     fix += "\n\nYour last revision was rejected for: " + "; ".join(e2) + ". Fix and return the full JSON again."
-                else:
-                    warns.append("revision rejected twice, using first draft; unresolved: " + json.dumps(problems))
+                if not accepted:
+                    warns.append("revision rejected twice, kept previous draft; unresolved: " + json.dumps(problems))
+                    problems = []
+                    break
+                problems = fact_check(facts, out)
+            for q in problems:
+                warns.append("UNRESOLVED fact-check: " + json.dumps(q))
         except Exception as e:                       # a failed check never blocks the report
             warns.append(f"fact-check skipped: {e}")
         for w in warns:
