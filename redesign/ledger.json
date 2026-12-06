@@ -1,0 +1,38 @@
+[
+  {
+    "id": "r1",
+    "claim": "OHLQ bonus drop Sat Dec 5, 6 PM",
+    "first_printed": "2026-11-29",
+    "source_type": "Reddit commenter citing a liquor store owner (Nov 29); tipster with 10/10 confidence (Dec 2)",
+    "status": "missed",
+    "resolved": "2026-12-05",
+    "note": "No OHLQ email or announcement; one commenter claimed a bonus went to a 'special email list' (unverified)"
+  },
+  {
+    "id": "r2",
+    "claim": "OHLQ bonus drop Mon Dec 7",
+    "first_printed": "2026-11-28",
+    "source_type": "Reddit: Nov 28 guess from last year's Dec 8 drop; later commenters citing store staff",
+    "status": "open",
+    "resolved": null,
+    "note": "Not announced by OHLQ; posters give 6 PM or 4 PM and different bottle lists; no store named"
+  },
+  {
+    "id": "r3",
+    "claim": "An OHLQ QR-code entry for Weller Millennium, from one shopper",
+    "first_printed": "2026-12-02",
+    "source_type": "One Reddit commenter",
+    "status": "open",
+    "resolved": null,
+    "note": "No confirmation in our reports since Dec 2; Weller Millennium is not on OHLQ's Winter lottery list"
+  },
+  {
+    "id": "r4",
+    "claim": "OHLQ bonus drop Tue Dec 1, 5 PM",
+    "first_printed": "2026-12-02",
+    "source_type": "Reddit rumor; original post not in our archive",
+    "status": "missed",
+    "resolved": "2026-12-01",
+    "note": "Our Dec 2 report said it did not happen; it was first mentioned there as a miss"
+  }
+]

@@ -1,7 +1,8 @@
 [
  {
   "id": "c0",
-  "ok": true
+  "ok": false,
+  "reason": "'Only confirmed event' is unsupported: the facts also confirm the Party Source pickup Dec 10 and the EverGreen deadline Dec 11 and drawing Dec 15 from official pages."
  },
  {
   "id": "c1",
@@ -17,7 +18,8 @@
  },
  {
   "id": "c4",
-  "ok": true
+  "ok": false,
+  "reason": "Entries open 12:01 AM Mon Dec 7; 'any day before Dec 14' includes Sunday Dec 6, when entries are not accepted."
  },
  {
   "id": "c5",
@@ -33,8 +35,7 @@
  },
  {
   "id": "c8",
-  "ok": false,
-  "reason": "Facts do not mention odds at all, so 'odds ... are unpublished' is unsupported. Entry cost is only 'unknown (page does not state one)' and pickup terms are 'unknown (not in our archive),' not stated as unpublished."
+  "ok": true
  },
  {
   "id": "c9",
@@ -50,7 +51,8 @@
  },
  {
   "id": "c12",
-  "ok": true
+  "ok": false,
+  "reason": "Arithmetic is wrong: $299.99 - $229.99 = $70.00, not $70.01."
  },
  {
   "id": "c13",
@@ -210,7 +212,8 @@
  },
  {
   "id": "c52",
-  "ok": true
+  "ok": false,
+  "reason": "Idaho is residents only (confirmed not open to Ohioans), so 'the rest are pickup or unchecked' is wrong."
  },
  {
   "id": "c53",
@@ -246,7 +249,8 @@
  },
  {
   "id": "c61",
-  "ok": true
+  "ok": false,
+  "reason": "Facts say no price or date has surfaced and Ohio availability is unknown, not that none exists."
  },
  {
   "id": "c62",
@@ -278,7 +282,8 @@
  },
  {
   "id": "c69",
-  "ok": true
+  "ok": false,
+  "reason": "Only lottery prices rose; OHLQ's Dec 1 changes were 73 decreases vs 16 increases, and facts show 17.5M barrels aging. 'Supply tightens' is not stated."
  },
  {
   "id": "c70",
@@ -294,7 +299,8 @@
  },
  {
   "id": "c73",
-  "ok": true
+  "ok": false,
+  "reason": "Facts show exports down 11% overall and 40% to the EU, with only Canada up; the facts don't call this 'mixed' or say anything about a glut."
  },
  {
   "id": "c74",
@@ -310,10 +316,6 @@
  },
  {
   "id": "c77",
-  "ok": true
- },
- {
-  "id": "c78",
   "ok": true
  }
 ]

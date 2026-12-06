@@ -2,97 +2,97 @@
  {
   "id": "c0",
   "where": "lead",
-  "sentence": "The real news is the Winter Bottle Lottery, which opens 12:01 AM Monday and closes 11:59 PM Dec 14."
+  "sentence": "The only confirmed event is OHLQ's Winter Bottle Lottery, open 12:01 AM Monday through 11:59 PM Dec 14, with winners announced Dec 18."
  },
  {
   "id": "c1",
   "where": "lead",
-  "sentence": "Prices are up on six of seven lines against Autumn 2025."
+  "sentence": "My read: the real decision is which bottles to enter for, since you can enter any or all but win only one."
  },
  {
   "id": "c2",
   "where": "lead",
-  "sentence": "The Monday 6 PM bonus-drop talk is a different kind of claim."
+  "sentence": "A Monday bonus drop is still unconfirmed."
  },
  {
   "id": "c3",
   "where": "lead",
-  "sentence": "It rests on Reddit comments, and the Saturday rumor already missed."
+  "sentence": "Posters disagree on time and bottles, and two earlier specific drop times missed."
  },
  {
   "id": "c4",
   "where": "lead",
-  "sentence": "OHLQ has announced no drop, and no store has been named."
+  "sentence": "Do: enter the lottery any day before Dec 14, 11:59 PM, once you decide which bottles you want at the listed prices."
  },
  {
   "id": "c5",
   "where": "lead",
-  "sentence": "Enter the lottery for every bottle you would pay list price for; entries run Dec 7-14."
+  "sentence": "Watch: OHLQ's Insider email and Coming Soon page for any official drop notice."
  },
  {
   "id": "c6",
   "where": "lead",
-  "sentence": "Monday evening, to see whether the 6 PM drop and an OHLQ email appear."
+  "sentence": "Ignore: store-owner and staff claims about a Monday drop until OHLQ says something."
  },
  {
   "id": "c7",
-  "where": "lead",
-  "sentence": "Store-pick label filings and the Little Book sighting; neither is actionable today."
+  "where": "h1",
+  "sentence": "Enter by Dec 14 only for bottles you would happily buy at the listed price."
  },
  {
   "id": "c8",
   "where": "h1",
-  "sentence": "Enter by Dec 14 for any bottle you would buy at list; odds, entry cost and pickup terms are unpublished."
+  "sentence": "Official"
  },
  {
   "id": "c9",
   "where": "h1",
-  "sentence": "Official"
+  "sentence": "High on rules, prices and dates; none on odds or bottle counts"
  },
  {
   "id": "c10",
   "where": "h1",
-  "sentence": "High on list, prices and dates; none on odds, bottle counts, entry cost or pickup timing"
+  "sentence": "Prices rose on six of seven lines since Autumn 2025."
  },
  {
   "id": "c11",
   "where": "h1",
-  "sentence": "The seven-day window leaves no reason to rush."
+  "sentence": "Pappy 15 went from $239.97 to $299.99, up $60.02 (about 25%)."
  },
  {
   "id": "c12",
   "where": "h1",
-  "sentence": "Prices rose on six of seven lines versus Autumn 2025."
+  "sentence": "Van Winkle Rye 13 rose $70.01 (about 30%)."
  },
  {
   "id": "c13",
   "where": "h1",
-  "sentence": "Van Winkle Rye 13 went from $229.99 to $299.99 (+$70.00)."
+  "sentence": "BTAC went from $149.98 to $154.99, up $5.01, which matches Buffalo Trace's $154.99 suggested price."
  },
  {
   "id": "c14",
   "where": "h1",
-  "sentence": "Pappy 15 went from $239.97 to $299.99 (+$60.02)."
+  "sentence": "Catch: Ohio publishes no bottle counts, while Idaho does (258 Van Winkle, 102 BTAC), so Ohio odds are unknown."
  },
  {
   "id": "c15",
   "where": "h1",
-  "sentence": "Pappy 23 is flat at $499.99."
+  "sentence": "Entry fee and pickup window are not stated."
  },
  {
   "id": "c16",
   "where": "h1",
-  "sentence": "Idaho's list differs from Ohio's on three lines: BTAC is $5.00 lower in Idaho ($149.99 vs $154.99), Old Rip 10 is $0.03 higher ($169.99 vs $169.96), and Van Winkle 12 is $0.01 higher ($199.99 vs $199.98)."
+  "sentence": "Winners buy at the OHLQ store chosen on the form."
  },
  {
   "id": "c17",
   "where": "h1",
-  "sentence": "A published bottle count, entry fee or pickup deadline would change how much entering is worth."
+  "sentence": "OHLQ publishing bottle counts, an entry fee, or a short pickup window would change how worthwhile entering is."
  },
  {
   "id": "c18",
   "where": "h2",
-  "sentence": "Treat Monday 6 PM as unconfirmed; do not plan a store trip around it."
+  "sentence": "No OHLQ confirmation; do not plan your Monday around this."
  },
  {
   "id": "c19",
@@ -107,22 +107,22 @@
  {
   "id": "c21",
   "where": "h2",
-  "sentence": "Two specific drop times have missed: Tuesday Dec 1 and Saturday Dec 5, the latter from a poster rating his confidence 10."
+  "sentence": "Every claim is a Reddit comment, and OHLQ's email and pages mention no drop."
  },
  {
   "id": "c22",
   "where": "h2",
-  "sentence": "Monday Dec 7 was first printed Nov 28 as a guess from last year's Dec 8 drop; the 6 PM detail first appeared Dec 4."
+  "sentence": "Times conflict: 6 PM, 4 PM, and a vague '1st or 3rd Monday.' Bottle lists conflict, and the Buffalo Trace-only claim comes from a poster whose own list includes Weller and Stagg."
  },
  {
   "id": "c23",
   "where": "h2",
-  "sentence": "Three bottle lists disagree, and one commenter excludes Coy Hill Rye that another includes."
+  "sentence": "Two specific drop times (Dec 1, Dec 5) already missed."
  },
  {
   "id": "c24",
   "where": "h2",
-  "sentence": "Hunters say OHLQ's email usually arrives about two hours before a drop, their experience, not a rule."
+  "sentence": "My read: Monday Dec 7 started as a guess from last year's Dec 8 drop, which is thin."
  },
  {
   "id": "c25",
@@ -132,12 +132,12 @@
  {
   "id": "c26",
   "where": "h2",
-  "sentence": "An OHLQ email or post naming stores and a time would upgrade this to act."
+  "sentence": "An OHLQ Insider email or Coming Soon notice naming a date, time or stores would make this real."
  },
  {
   "id": "c27",
   "where": "h3",
-  "sentence": "Flags show possible stock, not confirmed shelves; check the store before driving."
+  "sentence": "Flags show where bottles may be, not what is on the shelf today."
  },
  {
   "id": "c28",
@@ -147,82 +147,82 @@
  {
   "id": "c29",
   "where": "h3",
-  "sentence": "Medium on the flags; unknown on current quantities"
+  "sentence": "Medium on flags; low on current shelf stock"
  },
  {
   "id": "c30",
   "where": "h3",
-  "sentence": "These flags come from a detector reading OHLQ inventory data, and our archive notes most are a day old by report time."
+  "sentence": "Flags come from a detector reading OHLQ inventory data, with no per-store quantities, and our archive notes most are a day old by report time."
  },
  {
   "id": "c31",
   "where": "h3",
-  "sentence": "Separately, one Reddit hunter reported 8-9 Knob Creek 12 at the Solon Giant Eagle register around 5 PM; that is a single comment."
+  "sentence": "Saturday's feed listed 17 stores."
  },
  {
   "id": "c32",
   "where": "h3",
-  "sentence": "Flagged-store reports have climbed from 5 on Nov 30 to 21 on Dec 6, but quantities per store are unknown."
+  "sentence": "Sunday's Lakewood flag at Simone's covers seven bottles, including Weller Special Reserve and Weller Antique; the facts do not say whether other stores were flagged Sunday."
  },
  {
   "id": "c33",
   "where": "h3",
-  "sentence": "Knob Creek 12 was flagged at 11 stores Friday, so it shows up often (my read)."
+  "sentence": "The Solon Knob Creek 12 comment is one report."
  },
  {
   "id": "c34",
   "where": "h3",
-  "sentence": "A second in-store report for the same store, or flags dropping off the list."
+  "sentence": "Practical catch: call the store before driving."
  },
  {
   "id": "c35",
-  "where": "h4",
-  "sentence": "A second sighting of a bottle OHLQ already lists; no store named, so nothing to act on."
+  "where": "h3",
+  "sentence": "A flag that stays on the same store for days, or a second independent report, would raise confidence."
  },
  {
   "id": "c36",
   "where": "h4",
-  "sentence": "Single report"
+  "sentence": "Saturday's Little Book find was in Michigan, so it says nothing about Ohio shelves."
  },
  {
   "id": "c37",
   "where": "h4",
-  "sentence": "Medium that it exists at $199.99; blend details unverified"
+  "sentence": "Single report"
  },
  {
   "id": "c38",
   "where": "h4",
-  "sentence": "OHLQ listed Little Book The Infinite III at $199.99 on Dec 3, and the Reddit post matches that price."
+  "sentence": "High that the find was in Michigan; low on the blend details"
  },
  {
   "id": "c39",
   "where": "h4",
-  "sentence": "So the shelf price agrees with the official listing."
+  "sentence": "The poster says he found it just inside the Michigan border at $199.99, the same as the $199.99 Ohio listing we printed Dec 3."
  },
  {
   "id": "c40",
   "where": "h4",
-  "sentence": "The blend details (23-year Knob Creek, 11-year Knob Creek, 9-year Baker's) come only from the poster, not a label or the producer."
+  "sentence": "The blend details (30% Infinite II, 70% new bourbon) come from the poster, not a label or producer."
  },
  {
   "id": "c41",
   "where": "h4",
-  "sentence": "With no store named, a buyer cannot use the find."
+  "sentence": "For Ohio, the earlier signals remain: a Dec 3 flag at Queen City Wine & Spirits and a rundown saying only eight sightings statewide in a month."
  },
  {
   "id": "c42",
   "where": "h4",
-  "sentence": "Because the listing exists, a flagged store is a better lead than this post."
+  "sentence": "That suggests scarcity here, as my inference."
  },
  {
   "id": "c43",
   "where": "h4",
-  "sentence": "A named store, or a Bottle Hunt Ohio flag near you."
+  "sentence": "New Ohio flags for Little Book Infinite III at several stores would show supply is wider than eight sightings."
  },
  {
   "id": "c44",
   "where": "h5",
-  "sentence": "Prices are posted, dates are not; nothing to chase yet."
+  "sentence": "Prices are known, dates are not; do not wait on any specific arrival."
  },
  {
   "id": "c45",
@@ -232,166 +232,161 @@
  {
   "id": "c46",
   "where": "h5",
-  "sentence": "High on listings and prices; none on arrival dates"
+  "sentence": "High on the list and prices; none on timing"
  },
  {
   "id": "c47",
   "where": "h5",
-  "sentence": "Coming Soon gives a price and a bottle but no date or store list."
+  "sentence": "All 39 whiskeys show size and price but no date, and OHLQ says dates vary by location."
  },
  {
   "id": "c48",
   "where": "h5",
-  "sentence": "We have no record of how long items wait before reaching shelves."
+  "sentence": "Items such as 1792 Wheated Full Proof (first printed Nov 29, $39.99) are still listed a week later, so being listed does not mean soon."
  },
  {
   "id": "c49",
   "where": "h5",
-  "sentence": "Coy Hill Rye appears in some Monday rumor lists and not others, so the rumor and this list do not settle each other."
+  "sentence": "We have no record of how long items wait before shelves."
  },
  {
   "id": "c50",
   "where": "h5",
-  "sentence": "OHLQ posting an arrival date or a drop email naming these bottles."
+  "sentence": "Coy Hill Rye ($89.99) appears in one Monday rumor and is excluded in another, so the rumors do not reliably track this list."
  },
  {
   "id": "c51",
-  "where": "h6",
-  "sentence": "Dec 10 is Party Source pickup day, not sign-up day; Ohio residents can enter Commonwealth Causes."
+  "where": "h5",
+  "sentence": "An item disappearing from Coming Soon while new store flags appear would show a real arrival."
  },
  {
   "id": "c52",
   "where": "h6",
-  "sentence": "Official"
+  "sentence": "Only Commonwealth has confirmed Ohio eligibility; the rest are pickup or unchecked."
  },
  {
   "id": "c53",
   "where": "h6",
-  "sentence": "High on rules and dates; unknown on remaining supply and ticket counts"
+  "sentence": "Official"
  },
  {
   "id": "c54",
   "where": "h6",
-  "sentence": "Party Source boxes went on sale online Nov 27 with a limit of 2, so Dec 10 is pickup, not sign-up."
+  "sentence": "High on dates and prices; unknown on remaining stock and Ohio eligibility for EverGreen"
  },
  {
   "id": "c55",
   "where": "h6",
-  "sentence": "Whether any boxes remain is unknown."
+  "sentence": "Commonwealth at $100 a ticket with 102 of 1,500 sold means about 7% sold, up 8 tickets from 94 on Nov 28."
  },
  {
   "id": "c56",
   "where": "h6",
-  "sentence": "Commonwealth Causes lists Ohio residents as eligible: $100 per ticket, max 1,500 tickets, five prizes, so odds depend on tickets sold, now unknown (94 sold on Nov 28)."
+  "sentence": "Odds depend on final sales, and the winner pays for delivery or picks up in Lexington."
  },
  {
   "id": "c57",
   "where": "h6",
-  "sentence": "Project EverGreen is $50 per ticket and 300 total, but Ohio eligibility is unchecked."
+  "sentence": "EverGreen is $50 with only 300 tickets, but Ohio eligibility is unchecked and tickets sold are not shown."
  },
  {
   "id": "c58",
   "where": "h6",
-  "sentence": "Idaho is residents only."
+  "sentence": "Party Source Dec 10 is pickup day, not sign-up day, and remaining boxes are unknown."
  },
  {
   "id": "c59",
   "where": "h6",
-  "sentence": "A current ticket count, or confirmation that EverGreen accepts Ohio residents."
+  "sentence": "Commonwealth's drawing time conflicts between sources."
  },
  {
   "id": "c60",
-  "where": "h7",
-  "sentence": "Label approvals do not mean a release; nothing here is usable for an Ohio buyer yet."
+  "where": "h6",
+  "sentence": "A rules page confirming EverGreen's Ohio eligibility, or a sell-out notice on Party Source, would change which options are open."
  },
  {
   "id": "c61",
   "where": "h7",
-  "sentence": "Label filing"
+  "sentence": "Label approvals only; no price, date or Ohio availability exists."
  },
  {
   "id": "c62",
   "where": "h7",
-  "sentence": "High that filings exist; none on release, price or Ohio availability"
+  "sentence": "Label filing"
  },
  {
   "id": "c63",
   "where": "h7",
-  "sentence": "A COLA approval means the federal label cleared."
+  "sentence": "Low on release; filed proofs often change"
  },
  {
   "id": "c64",
   "where": "h7",
-  "sentence": "It says nothing about price, date or whether Ohio gets any."
+  "sentence": "Spiritus itself says a COLA is not a confirmed release and filed proofs often change."
  },
  {
   "id": "c65",
   "where": "h7",
-  "sentence": "The 27-year light whiskey in 375 ml and the 20-year Oakley single barrel at 126 proof are interesting on paper only."
+  "sentence": "None of the six has a price, release date or retailer listing, and Ohio availability is unknown."
  },
  {
   "id": "c66",
   "where": "h7",
-  "sentence": "CTU counted 28 approvals in the week of Nov 23, so filings are routine volume (my read)."
+  "sentence": "Earlier filings we printed (Russell's Reserve 15, Jack Daniel's 14) also had no price or date at the time."
  },
  {
   "id": "c67",
   "where": "h7",
-  "sentence": "Two earlier filings we printed, Russell's Reserve 15 and Jack Daniel's 14, still had no price or date."
+  "sentence": "A 27-year light whiskey and a 20-year Oakley are interesting, but nothing to act on now."
  },
  {
   "id": "c68",
   "where": "h7",
-  "sentence": "A brand announcement giving a price, date and states."
+  "sentence": "A retailer listing, price or OHLQ Coming Soon entry for any of these would make it worth watching."
  },
  {
   "id": "c69",
   "where": "market_read",
-  "sentence": "OHLQ lottery prices rose on six of seven lines against Autumn 2025: BTAC $149.98 to $154.99, Old Rip 10 $149.98 to $169.96, Pappy 20 $359.98 to $399.99."
+  "sentence": "Prices are moving up while supply tightens."
  },
  {
   "id": "c70",
   "where": "market_read",
-  "sentence": "Pappy 23 is flat at $499.99."
+  "sentence": "OHLQ's lottery lines rose in six of seven cases, up to about 30% on Rye 13, while BTAC sits exactly at Buffalo Trace's $154.99 suggested price."
  },
  {
   "id": "c71",
   "where": "market_read",
-  "sentence": "Ohio's $154.99 BTAC price equals the listed SRP and the VA and PA prices; NC is $154.95."
+  "sentence": "Kentucky filled 2.13 million barrels in 2025 against just over 3 million in 2024, a 30% cut, and KDA expects further falls."
  },
  {
   "id": "c72",
   "where": "market_read",
-  "sentence": "Kentucky production fell 30% in 2025, but we have no Ohio price effect to cite."
+  "sentence": "My read: allocated bottles will not get cheaper, so the lottery is the fair-price route."
  },
  {
   "id": "c73",
   "where": "market_read",
-  "sentence": "For buying: list-price lotteries are the clearest route; rumors are not."
+  "sentence": "Exports are mixed, not a clear glut."
  },
  {
   "id": "c74",
-  "where": "ledger_updates",
-  "sentence": "No drop and no OHLQ email Saturday."
+  "where": "market_read",
+  "sentence": "Ohio's Dec 1 changes were 73 decreases against 16 increases, so everyday bottles may ease."
  },
  {
   "id": "c75",
   "where": "ledger_updates",
-  "sentence": "Not announced by OHLQ; lists conflict and no store is named."
+  "sentence": "Still no OHLQ word; posters disagree on 6 PM vs 4 PM and on bottle lists; no store named."
  },
  {
   "id": "c76",
   "where": "ledger_updates",
-  "sentence": "Resolves Monday evening."
+  "sentence": "Resolves tomorrow."
  },
  {
   "id": "c77",
   "where": "ledger_updates",
-  "sentence": "No confirmation since Dec 2."
- },
- {
-  "id": "c78",
-  "where": "ledger_updates",
-  "sentence": "Did not happen, per our Dec 2 report."
+  "sentence": "No confirmation since Dec 2; Weller Millennium is not on the Winter lottery list."
  }
 ]
