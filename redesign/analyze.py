@@ -133,16 +133,23 @@ def _nums(text):
     return vals
 
 def allowed_numbers(facts):
-    """Every number in the facts plus what code can derive: differences, sums, products, percent changes."""
-    base = sorted(v for v in _nums(json.dumps(facts, ensure_ascii=False)) if 0 < v < 1e7)
-    base = base[:600]
-    ok = set(base)
-    for a in base:
-        for b in base:
-            ok.add(round(abs(a - b), 2)); ok.add(round(a + b, 2)); ok.add(round(a * b, 2))
-            if a:
-                pc = (b - a) / a * 100
-                ok.add(round(abs(pc), 0)); ok.add(round(abs(pc), 1))
+    """Numbers in the facts, plus differences, sums, products and percent changes of numbers that sit
+    together in the SAME fact group (one headline, one market block). Unrelated numbers never combine."""
+    groups = []
+    for v in facts.values():
+        if isinstance(v, list):
+            groups += [json.dumps(el, ensure_ascii=False) for el in v]
+        elif isinstance(v, dict):
+            groups.append(json.dumps(v, ensure_ascii=False))
+    ok = set(x for x in _nums(json.dumps(facts, ensure_ascii=False)))
+    for g in groups:
+        base = sorted(x for x in _nums(g) if 0 < x < 1e7)[:80]
+        for a in base:
+            for b in base:
+                ok.add(round(abs(a - b), 2)); ok.add(round(a + b, 2)); ok.add(round(a * b, 2))
+                if a:
+                    pc = (b - a) / a * 100
+                    ok.add(round(abs(pc), 0)); ok.add(round(abs(pc), 1))
     return ok
 
 def _in(v, ok):
@@ -191,6 +198,16 @@ FALLBACK = {"read": "No further analysis today.", "bottom_line": "See the detail
             "confidence": "Unknown", "flip": "Not stated.", "do": "See the headlines below.",
             "watch": "See the headlines below.", "ignore": "See the headlines below.", "text": "See the headlines below."}
 
+VERDICT_FB = {"act": "Worth acting on; see the read below.", "watch": "Worth watching; see the read below.",
+              "know": "Good to know; see the read below.", "skip": "Safe to skip; see the read below."}
+
+def fallback(c, k, where):
+    if where in ("market_read", "ledger_updates"):
+        return ""
+    if k == "bottom_line":
+        return VERDICT_FB.get(c.get("verdict"), FALLBACK[k])
+    return FALLBACK.get(k, "")
+
 def drop_flagged(out, problems):
     """Final gate: delete the sentence each remaining problem points at. Never ship a flagged claim."""
     removed = []
@@ -209,8 +226,8 @@ def drop_flagged(out, problems):
         if best:
             _, c, k, sent = best
             c[k] = " ".join(x for x in SENT.split(str(c[k])) if x != sent).strip()
-            if not c[k] and k in FALLBACK and where != "market_read":
-                c[k] = FALLBACK[k]
+            if not c[k]:
+                c[k] = fallback(c, k, where)
             removed.append(sent)
     return removed
 
@@ -285,7 +302,7 @@ def cmd_apply(analysis_p, verdicts_p):
                 removed.append({"sentence": sent, "reason": bad[cid]})
             else:
                 keep.append(sent)
-        c[k] = " ".join(keep).strip() or ("" if where in ("market_read", "ledger_updates") else FALLBACK.get(k, ""))
+        c[k] = " ".join(keep).strip() or fallback(c, k, where)
     out.setdefault("removed_claims", [])
     out["removed_claims"] += [r["sentence"] for r in removed]
     Path(analysis_p).write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -357,6 +374,8 @@ def main(argv):
                 print(f"GATE: removed {len(removed)} claim(s); {len(problems)} problem(s) were still open", file=sys.stderr)
         except Exception as e:                       # a failed check never blocks the report
             warns.append(f"fact-check skipped: {e}")
+        for k in ("do", "watch", "ignore"):          # the page already prints these labels
+            out["lead"][k] = re.sub(r"^\s*(do|watch|ignore)\s*:\s*", "", str(out["lead"].get(k, "")), flags=re.I)
         for w in warns:
             print("WARN", w, file=sys.stderr)
         out_p.write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
