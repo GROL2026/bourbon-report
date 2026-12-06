@@ -31,7 +31,7 @@ def call_claude(system, user, tries=3):
         raise RuntimeError("ANTHROPIC_API_KEY is not set")
     body = json.dumps({
         "model": MODEL, "max_tokens": 12000,
-        "thinking": {"type": "disabled"},
+        "thinking": {"type": "between_tools"},
         "system": system,
         "messages": [{"role": "user", "content": user}],
     }).encode()
