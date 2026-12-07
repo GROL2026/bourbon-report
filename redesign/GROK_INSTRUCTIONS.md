@@ -22,7 +22,7 @@ These instructions change **how the daily Bourbon Report looks**. They do **not*
 
 1. **Do not edit the `<style>` block or the `<script>` block.** Not one character. The phone and computer layouts both depend on it.
 2. **Do not rename, add or remove class names or section ids.** Use only the classes shown in the template.
-3. **Do not add external scripts, stylesheets, images or iframes.** The only external link allowed is the Google Fonts stylesheet already in `<head>`.
+3. **Do not add external scripts, stylesheets, images or iframes.** The only external links allowed are the Google Fonts stylesheet and the one GoatCounter visit-counter `<script data-goatcounter=...>` line already in `<head>`. Keep that counter line exactly as it is in the template; never remove it.
 4. **Keep the 11 sections in this order**, with these ids:
    `today` → `headlines` → `sightings` → `releases` → `calendar` → `lotteries` → `ohio` → `distilleries` → `prices` → `industry` → `labels` → `extra`
    (`today` is the "Next 7 Days" box; it is not numbered.) Never delete a section. If a section has nothing today, keep its heading and put `<p class="note">Nothing new today.</p>` in place of its list.
