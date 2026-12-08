@@ -56,3 +56,27 @@
    Do not rewrite sentences.
 3. `python3 redesign/analyze.py apply analysis.json verdicts.json` (deletes the false ones; prints a GATE2 line).
 4. Build the HTML from the updated analysis.json. Put nothing about the checks in the email or on the page; mention the GATE and GATE2 results only in your own run summary to Wayne.
+
+---
+
+## MESSAGE 3: weekly "Expression of the Week" (give this when ready to start the feature)
+
+> Grok, we are adding a weekly feature: one bourbon expression, with the STORY behind it as the focus. Pull `redesign/` and add this to the daily task. Everything else stays.
+>
+> **Which expression:** Wayne gives the list for the rest of 2026. Use the next unused one each week, on the feature day (default: Sunday). Keep the list and the date each one ran in `redesign/feature_list.json` (commit it).
+>
+> **On feature day, before building the report:**
+> 1. Research the expression and write `redesign/feature_facts.json`:
+>    `{"expression": "...", "producer": "...", "report_date": "YYYY-MM-DD", "facts": [{"id": "f1", "type": "documented|brand_story|review|retail", "text": "one fact, one sentence, with any date or number it rests on", "url": "real source URL"}], "details": {"tasting_notes": "...", "proof": "...", "availability": "...", "price": "... (with the date it was reported)"}, "image": {"url": "...", "credit": "...", "source_page": "..."}}`
+> 2. The story is the point. Gather at least 5 story facts from at least 2 different sources: where the name or idea came from, who made the choices, what is unusual about it. Mark each fact `documented` (a dated record, press release or reporting) or `brand_story` (the producer's own telling or a legend). Never present a legend as documented. If you cannot find enough sourced story, say so and pick nothing; do not pad.
+> 3. Tasting notes must come from a named reviewer or the producer, and say which. Proof, availability and price come from the producer, OHLQ or a retailer, with the date. Use `unknown` for anything you cannot find.
+> 4. Image: use the producer's own press or product image, with credit and a link to the page it came from. If there is no usable image, leave `image` out.
+> 5. Run: `python3 redesign/analyze.py feature redesign/feature_facts.json redesign/feature.json`. Exit 0 = use it. Any other exit = skip the feature this week and say nothing on the page.
+> 6. Run the same second check as the daily report, on the feature: `python3 redesign/analyze.py claims redesign/feature.json redesign/feature_claims.json`, check every sentence against `feature_facts.json` and the source pages, write `redesign/feature_verdicts.json` in the same format, then `python3 redesign/analyze.py apply redesign/feature.json redesign/feature_verdicts.json`. If `story_1` or `teaser` ends up empty, skip the feature.
+> 7. Build the section from the `#feature` block in `report-template-v2.html`. Paste headline, story_1, story_2 and details word for word. Never write, edit or shorten Claude's text.
+>
+> **Where it goes:**
+> - **Website:** the full feature (picture, headline, story, details, sources) stays on the page for 7 days, from feature day through the following Saturday, then the next week's replaces it. Other days keep the section as it is.
+> - **Email:** on feature day only, add a short block after your greeting: the headline, then the teaser from `feature.json` word for word, then a link "Read the full story" to `https://bourbon.fairclouds.com/#feature`. Do not add the story to the email. Do not put the image in the email unless the producer's image link allows hotlinking.
+> - **Admin page:** show the feature's disagreements in the existing "Where Claude and Grok disagreed" card, labeled "Expression of the Week", the same way as the daily report.
+> - **No feature that week:** remove the `#feature` section and its nav link.
