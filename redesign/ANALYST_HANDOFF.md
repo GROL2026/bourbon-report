@@ -175,10 +175,3 @@ read ("One post, no store, nothing to check") instead of padding.
 2. **Dec 8 to 9:** Claude's text goes into the real report using template v2, still through the manual step.
 3. **After a few days:** automate step 2 (option a or b above) once the voice and layout feel right.
 4. **Keep the ledger from day one.** It only becomes useful once a few claims have resolved.
-
-
-## Weekly feature: Expression of the Week
-- Facts: `feature_facts.json` (Grok researches; story facts typed documented or brand_story).
-- Prompt: `feature_prompt.txt`. Command: `python3 redesign/analyze.py feature feature_facts.json feature.json`.
-- Output: headline, teaser (email), story_1, story_2 (website), details. Same checks as the daily report: number check, Claude fact-check with two fix rounds, a gate that deletes still-flagged sentences, then Grok's second check via `claims` and `apply`.
-- Website section: `#feature` (nav "Expression of the week"), on the page 7 days. Email: headline plus teaser plus link, feature day only.

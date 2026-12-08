@@ -110,8 +110,8 @@ def restating(facts, out, limit=0.25):
     return probs
 
 
-def fact_check(facts, out, prompt=None):
-    raw = call_claude(prompt or CHECK_PROMPT, "facts.json:\n" + json.dumps(facts, ensure_ascii=False) +
+def fact_check(facts, out):
+    raw = call_claude(CHECK_PROMPT, "facts.json:\n" + json.dumps(facts, ensure_ascii=False) +
                       "\n\nanalysis.json:\n" + json.dumps(out, ensure_ascii=False))
     probs = extract_json(raw).get("problems", [])
     return [q for q in probs if str(q.get("severity", "high")).lower() == "high"
@@ -157,8 +157,6 @@ def _in(v, ok):
 
 def text_fields(out):
     """(where, container, key) for every piece of Claude text that can be trimmed or checked."""
-    if "story_1" in out:                              # weekly feature
-        return [("feature", out, k) for k in ("headline", "teaser", "story_1", "story_2", "details") if out.get(k)]
     f = []
     f += [("lead", out["lead"], k) for k in ("text", "do", "watch", "ignore")]
     for i, it in out["items"].items():
@@ -313,89 +311,7 @@ def cmd_apply(analysis_p, verdicts_p):
         print("  -", r["sentence"][:100], "|", r["reason"][:100])
     return 0
 
-FEATURE_SCHEMA = """Return exactly this JSON (plain text values, no HTML, no markdown):
-{"headline": "...", "teaser": "...", "story_1": "...", "story_2": "...", "details": "..."}
-headline: 14 words max. teaser: 1-2 sentences, 45 words max, makes the reader curious, gives away the hook not the ending.
-story_1 and story_2: the story, 120 words max each (story_2 may be empty if one paragraph is enough).
-details: 70 words max covering tasting notes, proof, availability and price, in that order; each says unknown if the facts do not give it."""
-
-FCHECK_PROMPT = """You are a strict fact-checker for a bourbon newsletter feature. You get feature_facts.json and a feature written from it.
-List ONLY statements that are NOT supported by the facts. Check especially: every date, name, number and place; who did or said what;
-anything the brand claims stated as settled history (it must be attributed, for example "the distillery says"); tasting notes
-(they must be attributed to the source that gave them); price, proof and availability (must match, with the date they were reported).
-Never list a statement that is supported. Severity "high" = a stated fact is unsupported or wrong; "low" = tone or labelled inference.
-Return only JSON: {"problems": [{"where": "feature", "quote": "...", "issue": "...", "severity": "high|low"}]}
-Return {"problems": []} if everything is supported."""
-
-FEATURE_LIMITS = {"headline": 14, "teaser": 45, "story_1": 120, "story_2": 120, "details": 70}
-
-def validate_feature(out):
-    errs = []
-    for k in ("headline", "teaser", "story_1", "details"):
-        if not str(out.get(k, "")).strip():
-            errs.append(f"{k} empty")
-    for k, mx in FEATURE_LIMITS.items():
-        if words(out.get(k, "")) > mx:
-            errs.append(f"{k} over {mx} words")
-    blob = json.dumps(out)
-    if "Harris" in blob:
-        errs.append("contains a last name")
-    for em in re.findall(r"[\w.+-]+@[\w.-]+", blob):
-        errs.append(f"email {em}")
-    return errs
-
-def cmd_feature(facts_p, out_p):
-    """Weekly Expression of the Week. Exit 0 = feature.json written; 1 = no feature this week (omit the section)."""
-    try:
-        facts = json.loads(Path(facts_p).read_text(encoding="utf-8"))
-        system = (HERE / "feature_prompt.txt").read_text(encoding="utf-8")
-        user = "feature_facts.json:\n" + json.dumps(facts, ensure_ascii=False) + "\n\n" + FEATURE_SCHEMA + "\n\nReturn feature.json now."
-        out = None
-        for attempt in (1, 2):
-            try:
-                out = extract_json(call_claude(system, user))
-                errs = validate_feature(out)
-            except ValueError as e:
-                errs = [str(e)]
-            if not errs:
-                break
-            print(f"attempt {attempt} rejected: {errs}", file=sys.stderr)
-            user += "\n\nYour last reply was rejected for: " + "; ".join(errs) + ". Fix and return the full JSON again."
-            out = None
-        if out is None:
-            return 1
-        out.setdefault("story_2", "")
-        problems = fact_check(facts, out, FCHECK_PROMPT) + number_problems(facts, out)
-        for rnd in (1, 2):
-            if not problems:
-                break
-            print(f"fact-check round {rnd} found:", json.dumps(problems), file=sys.stderr)
-            fix = (user + "\n\nYour draft:\n" + json.dumps(out, ensure_ascii=False) + "\n\nA fact-checker found these unsupported statements: " +
-                   json.dumps(problems) + "\nFix each one (remove it or state only what the facts say). Keep every word limit. Return the full JSON.")
-            fixed = extract_json(call_claude(system, fix))
-            if validate_feature(fixed):
-                print("revision rejected:", validate_feature(fixed), file=sys.stderr)
-                break
-            fixed.setdefault("story_2", "")
-            out = fixed
-            problems = fact_check(facts, out, FCHECK_PROMPT) + number_problems(facts, out)
-        if problems:
-            removed = drop_flagged(out, problems)
-            out["removed_claims"] = removed
-            print(f"GATE: removed {len(removed)} claim(s); {len(problems)} problem(s) were still open", file=sys.stderr)
-        if not (out.get("teaser", "").strip() and out.get("story_1", "").strip()):
-            print("feature unusable after checks", file=sys.stderr)
-            return 1
-        Path(out_p).write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
-        print(f"wrote {out_p}")
-        return 0
-    except Exception as e:
-        print("feature unavailable:", e, file=sys.stderr)
-        return 1
-
 def main(argv):
-    if len(argv) == 4 and argv[1] == "feature":
-        return cmd_feature(argv[2], argv[3])
     if len(argv) == 4 and argv[1] == "claims":
         return cmd_claims(argv[2], argv[3])
     if len(argv) == 4 and argv[1] == "apply":

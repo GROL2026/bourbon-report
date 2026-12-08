@@ -228,17 +228,6 @@ footer p{margin:0 0 6px}
 .lead{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:14px;padding:16px 18px;gap:12px}
 .lead h2{margin:0}
 .lead p{margin:0}
-/* Expression of the Week (weekly feature) */
-.feat{display:grid;gap:0;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:14px;overflow:hidden}
-.feat figure{margin:0}
-.feat img{display:block;width:100%;max-height:340px;object-fit:cover;background:var(--old-soft)}
-.feat figcaption{font-size:.75rem;color:var(--muted);padding:6px 18px 0}
-.feat .fbody{padding:14px 18px 18px;display:flex;flex-direction:column;gap:10px}
-.feat .kicker{font:500 .72rem var(--mono);text-transform:uppercase;letter-spacing:.04em;color:var(--amber)}
-.feat h2{margin:0}
-.feat p{margin:0}
-.feat .fdet{border-top:1px solid var(--line);padding-top:10px;font-size:.92rem;color:var(--muted)}
-@media (min-width:700px){.feat.has-img{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.feat.has-img img{height:100%;max-height:none}}
 .dwi{display:flex;flex-direction:column;gap:8px}
 .dwi>div{display:grid;grid-template-columns:62px minmax(0,1fr);gap:10px;align-items:start;font-size:.95rem}
 .how{font-size:.85rem;color:var(--muted)}
@@ -270,8 +259,6 @@ footer p{margin:0 0 6px}
     </div>
     <nav aria-label="Sections">
       <a href="#read">Today in brief</a>
-      <!-- FEATURE: keep this link only while the feature section is on the page -->
-      <a href="#feature">Expression of the week</a>
       <a href="#today">Next 7 Days</a>
       <a href="#headlines">Headlines</a>
       <a href="#ledger">Rumor ledger</a>
@@ -313,26 +300,6 @@ footer p{margin:0 0 6px}
   <details class="how"><summary>How we rate things</summary>
     <p><b>Evidence</b>, weakest to strongest: Rumor, Single report, Label filing, Coming Soon, Stock flags, Official. <b>Verdicts:</b> Act = you can do something with a deadline. Watch = might matter soon. Know = background. Skip = not useful to an Ohio buyer. <b>Confidence</b> is how sure we are of the facts, not of the outcome.</p>
   </details>
-</section>
-
-<!-- ============ EXPRESSION OF THE WEEK (weekly; keep on the page for 7 days, remove the section and its nav link when there is no feature) ============ -->
-<section id="feature" class="feat has-img">
-  <!-- FILL: product image from feature_facts.json. If there is no usable image, delete the whole <figure> and the class "has-img". -->
-  <figure>
-    <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23ecebe7'/%3E%3Ctext x='200' y='155' text-anchor='middle' font-family='sans-serif' font-size='20' fill='%23675f55'%3EBottle photo%3C/text%3E%3C/svg%3E" alt="FILL: the bottle, e.g. Brand Expression bottle">
-    <figcaption>FILL: Photo: <a href="https://example.com/press">producer name</a></figcaption>
-  </figure>
-  <div class="fbody">
-    <span class="kicker">Expression of the week</span>
-    <!-- FILL: feature.json headline -->
-    <h2>Layout sample: the headline goes here</h2>
-    <!-- FILL: feature.json story_1, then story_2 (omit the second <p> if story_2 is empty). Paste word for word. -->
-    <p>Layout sample. The first story paragraph goes here, written by Claude from sourced facts.</p>
-    <p>The second story paragraph goes here when there is one.</p>
-    <!-- FILL: feature.json details, word for word -->
-    <p class="fdet"><b>At a glance:</b> tasting notes, proof, availability and price go here.</p>
-    <div class="src"><a href="https://example.com">FILL: source label</a></div>
-  </div>
 </section>
 
 <!-- ============ NEXT 7 DAYS ============ -->
