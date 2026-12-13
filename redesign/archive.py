@@ -27,7 +27,7 @@ from zoneinfo import ZoneInfo
 ARCH = "archive"
 MANIFEST = os.path.join(ARCH, "manifest.json")
 # Set to True once Wayne decides the archive should show up in search engines.
-SEARCH_INDEXING = False
+SEARCH_INDEXING = True
 ROBOTS = "<!-- archive-robots --><meta name=\"robots\" content=\"noindex,follow\">"
 BAR_START, BAR_END = "<!-- archive-bar -->", "<!-- /archive-bar -->"
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",
