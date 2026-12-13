@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- FILL: the date in the title -->
+<title>Bourbon Report – Wednesday, December 2, 2026</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@500&family=Source+Sans+3:wght@400;600;700&display=swap">
+<!--
+  BOURBON REPORT TEMPLATE  v1.0
+  ==============================
+  LAYOUT IS FIXED. Do not edit anything inside <style> or <script>.
+  Do not rename, add or remove class names or section ids.
+  Only replace the example content, guided by two kinds of marker comments:
+    REPEAT: name ... /REPEAT   copy the block between them once per item
+    FILL: what                 replace the text that follows
+  Everything you see below the <body> tag is EXAMPLE content from Nov 29, 2026.
+  Full rules: GROK_INSTRUCTIONS.md in this folder.
+-->
+<style>
+/* Layout: phone = one column with a sticky label band on top.
+   Computer (1000px+) = label band becomes a left sidebar, cards spread into 2–3 columns. */
+:root{
+  --bg:#f3f3ef; --surface:#ffffff; --ink:#1e1a15; --muted:#675f55; --line:#e1ddd5;
+  --amber:#9c540a; --amber-soft:#f5e6d1;
+  --head-bg:#241911; --head-ink:#f3e8d8; --head-muted:#c4ad90; --head-line:#ffffff2e; --head-hover:#ffffff14;
+  --new:#1d7346; --new-soft:#dcefe3; --old:#6f675d; --old-soft:#ecebe7;
+  --warn:#a13626; --warn-soft:#f8e1dc;
+  --display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#14100c; --surface:#1e1813; --ink:#f0e8dc; --muted:#a99c8b; --line:#342b23;
+  --amber:#eaa44e; --amber-soft:#3a2814;
+  --head-bg:#0c0907; --head-ink:#f3e8d8; --head-muted:#b29b80;
+  --new:#62c993; --new-soft:#15301f; --old:#b3a795; --old-soft:#2a231d;
+  --warn:#f2907f; --warn-soft:#3a1d18; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#14100c; --surface:#1e1813; --ink:#f0e8dc; --muted:#a99c8b; --line:#342b23;
+  --amber:#eaa44e; --amber-soft:#3a2814;
+  --head-bg:#0c0907; --head-ink:#f3e8d8; --head-muted:#b29b80;
+  --new:#62c993; --new-soft:#15301f; --old:#b3a795; --old-soft:#2a231d;
+  --warn:#f2907f; --warn-soft:#3a1d18; color-scheme:dark}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--body)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--head-bg)}
+a{color:var(--amber);overflow-wrap:anywhere}
+.wrap{width:100%;max-width:720px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* Header band (phone) */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--head-bg);color:var(--head-ink)}
+header .wrap{padding-block:10px 0}
+.brand{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.brand h1{font:700 1.6rem/1 var(--display);letter-spacing:.04em;text-transform:uppercase;margin:0}
+.brand .date{font:500 .78rem var(--mono);color:var(--head-muted);white-space:nowrap;text-transform:uppercase}
+nav{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;font:600 .85rem var(--body);color:var(--head-ink);text-decoration:none;border:1px solid var(--head-line);border-radius:999px;padding:5px 12px}
+nav a:hover{background:var(--head-hover)}
+.side-extra{display:none}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+
+main .wrap{padding-block:16px 40px;display:flex;flex-direction:column;gap:30px}
+.meta{font-size:.85rem;color:var(--muted);margin:0}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+.tools button{font:600 .8rem var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer}
+
+/* Today card */
+.today{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
+.today h2{margin:0 0 12px}
+.today ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.today li{display:grid;grid-template-columns:66px minmax(0,1fr);gap:10px;align-items:start}
+.when{font:500 .72rem/1.3 var(--mono);text-transform:uppercase;background:var(--amber-soft);color:var(--amber);border-radius:6px;padding:4px 6px;text-align:center}
+.when.urgent{background:var(--warn-soft);color:var(--warn)}
+.counts{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+.counts b{color:var(--ink);font-variant-numeric:tabular-nums}
+
+/* Sections */
+section{scroll-margin-top:112px;display:flex;flex-direction:column;gap:10px;min-width:0}
+h2{font:700 1.35rem/1.1 var(--display);letter-spacing:.03em;text-transform:uppercase;margin:0;text-wrap:balance}
+h3{font:700 .95rem var(--display);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:8px 0 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sec-head span{font-size:.8rem;color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted);font-style:italic;margin:0}
+
+/* Pills & chips */
+.pill{display:inline-block;font:700 .64rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;border-radius:4px;padding:4px 6px;vertical-align:2px;white-space:nowrap}
+.pill.new{background:var(--new-soft);color:var(--new)}
+.pill.old{background:var(--old-soft);color:var(--old)}
+.pill.rumor{background:var(--warn-soft);color:var(--warn)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:.82rem;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+.spec{font:500 .74rem var(--mono);color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:2px 6px;text-transform:uppercase}
+.spec.proof{color:var(--amber);border-color:var(--amber)}
+
+/* Lists & grids */
+.list{display:flex;flex-direction:column;gap:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px;align-items:start}
+.regions{display:flex;flex-direction:column;gap:12px}
+
+/* Collapsible cards */
+details.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;min-width:0}
+details.card>summary{list-style:none;cursor:pointer;padding:12px 40px 12px 14px;position:relative}
+details.card>summary::-webkit-details-marker{display:none}
+details.card>summary::after{content:"";position:absolute;right:16px;top:20px;width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .15s}
+details.card[open]>summary::after{transform:rotate(-135deg);top:24px}
+.card .title{font-weight:700;line-height:1.3}
+.card .sub{font-size:.88rem;color:var(--muted);margin-top:3px}
+.card .body{padding:0 14px 14px;display:flex;flex-direction:column;gap:10px;font-size:.95rem}
+.card .body p{margin:0}
+.card .body ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.why{background:var(--amber-soft);border-radius:8px;padding:10px 12px}
+.why b{color:var(--amber)}
+.src{font-size:.8rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px}
+.src::before{content:"Sources";font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:.7rem;align-self:center}
+
+/* Release cards */
+.rel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.rel-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.rel-top>div:first-child{min-width:0}
+.rel .maker{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.rel .name{font-weight:700;line-height:1.25}
+.price{text-align:right;flex:none}
+.price .amt{font:700 1.15rem/1 var(--display);font-variant-numeric:tabular-nums}
+.price .lbl{font-size:.66rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-top:2px}
+.rel .desc{font-size:.88rem;margin:0}
+.rel-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;font-size:.84rem;color:var(--muted);border-top:1px solid var(--line);padding-top:8px}
+.oh-yes{color:var(--new);font-weight:600}
+.oh-no,.oh-unk{color:var(--muted)}
+.rel .src{border:0}
+
+/* Sightings */
+.region{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.region-h{display:flex;justify-content:space-between;align-items:baseline;padding:10px 14px;background:var(--amber-soft)}
+.region-h b{font:700 1rem var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--amber)}
+.region-h span{font-size:.8rem;color:var(--muted)}
+.stop{padding:10px 14px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.region-h+.stop{border-top:0}
+.stop-h{display:flex;justify-content:space-between;gap:10px}
+.stop-h b{line-height:1.3}
+.stop-h time{font:500 .72rem var(--mono);color:var(--muted);white-space:nowrap;text-transform:uppercase}
+.stop .by{font-size:.78rem;color:var(--muted)}
+.stop.empty{color:var(--muted);font-size:.9rem}
+
+/* Calendar */
+.cal{background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.day{display:grid;grid-template-columns:58px minmax(0,1fr);border-top:1px solid var(--line)}
+.day:first-child{border-top:0}
+.day .d{padding:12px 0 12px 12px;font-family:var(--display);line-height:1;text-transform:uppercase}
+.day .d small{display:block;font-size:.75rem;letter-spacing:.08em;color:var(--muted)}
+.day .d strong{font-size:1.5rem;font-variant-numeric:tabular-nums}
+.day .d em{display:block;font-style:normal;font-size:.7rem;letter-spacing:.08em;color:var(--muted);margin-top:2px}
+.day.is-today .d strong{color:var(--amber)}
+.day ul{list-style:none;margin:0;padding:10px 14px 10px 4px;display:flex;flex-direction:column;gap:8px;font-size:.92rem}
+.day li .w{display:block;font-size:.8rem;color:var(--muted)}
+
+/* Lotteries */
+.lot{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.lot-h{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.ohio{flex:none;font:700 .68rem var(--body);letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:4px 9px;white-space:nowrap}
+.ohio.y{background:var(--new-soft);color:var(--new)}
+.ohio.n{background:var(--old-soft);color:var(--old)}
+.ohio.u{background:var(--amber-soft);color:var(--amber)}
+.lot .bot{font-size:.9rem;margin:0}
+.lot .dl{font-size:.85rem;color:var(--muted);margin:0}
+.lot .dl b{color:var(--ink)}
+
+/* Behind the report */
+.kv{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;padding-block:8px;border-top:1px solid var(--line)}
+.kv:first-child{border-top:0;padding-top:0}
+.kv b{font-size:.9rem}
+.kv span{font-size:.88rem;color:var(--muted)}
+
+footer{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+footer p{margin:0 0 6px}
+
+/* Tablet */
+@media (min-width:700px){
+  .regions{display:block;columns:2;column-gap:12px}
+  .region{break-inside:avoid;margin-bottom:12px}
+}
+
+/* Computer: sidebar + wide content */
+@media (min-width:1000px){
+  body::before{display:none}
+  .shell{display:grid;grid-template-columns:230px minmax(0,1fr);min-height:100vh}
+  header{top:0;height:100vh;overflow-y:auto}
+  header .wrap{padding:28px 20px;max-width:none;display:flex;flex-direction:column;gap:18px}
+  .brand{flex-direction:column;align-items:flex-start;gap:6px}
+  .brand h1{font-size:2rem;line-height:.95}
+  nav{flex-direction:column;overflow:visible;padding:0;gap:2px}
+  nav a{border:0;border-radius:6px;padding:7px 10px;font-size:.92rem}
+  .side-extra{display:block;font-size:.8rem;color:var(--head-muted);line-height:1.45;border-top:1px solid var(--head-line);padding-top:14px}
+  main .wrap{max-width:1180px;margin:0;padding:28px 40px 60px;gap:38px}
+  section{scroll-margin-top:24px}
+  h2{font-size:1.6rem}
+  .today{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:0 28px;padding:20px 22px}
+  .today h2{grid-column:1/-1}
+  .counts{flex-direction:column;margin:0;padding:0 0 0 22px;border-top:0;border-left:1px solid var(--line);gap:10px}
+  .counts span{display:flex;flex-direction:column;line-height:1.2}
+  .counts b{font:700 1.7rem/1 var(--display)}
+  .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+  .regions{columns:3}
+  .cal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cal .day{border-top:1px solid var(--line)}
+  .cal .day:nth-child(-n+2){border-top:0}
+  .cal .day:nth-child(odd){border-right:1px solid var(--line)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+<!-- archive-robots --><meta name="robots" content="noindex,follow">
+</head>
+<body>
+<!-- archive-bar -->
+<div id="arch-bar" style="background:#f5e6d1;color:#1e1a15;font:600 14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;border-bottom:1px solid #e1ddd5;position:relative;z-index:20">
+  <span>Archived report &middot; Wednesday, December 2, 2026</span>
+  <a href="/archive/" style="color:#9c540a">&larr; All past reports</a>
+  <a id="arch-prev" href="#" style="color:#9c540a;display:none">&lsaquo; Previous day</a>
+  <a id="arch-next" href="#" style="color:#9c540a;display:none">Next day &rsaquo;</a>
+  <a href="/" style="color:#9c540a">Today&rsquo;s report</a>
+  
+</div>
+<script>
+(function(){
+  var d="2026-12-02";
+  fetch("/archive/manifest.json").then(function(r){return r.json();}).then(function(m){
+    var ds=m.map(function(e){return e.date;}).sort(), i=ds.indexOf(d);
+    function set(id,x){var a=document.getElementById(id);if(a&&x){a.href="/archive/"+x+"/";a.style.display="inline";}}
+    if(i>0)set("arch-prev",ds[i-1]);
+    if(i>=0&&i<ds.length-1)set("arch-next",ds[i+1]);
+  }).catch(function(){});
+})();
+</script>
+<!-- /archive-bar -->
+<div class="shell">
+
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <h1>Bourbon Report</h1>
+      <span class="date">Wed Dec 2 · 8:18 AM</span>
+    </div>
+    <nav aria-label="Sections">
+      <a href="#today">This week</a>
+      <a href="#headlines">Headlines</a>
+      <a href="#sightings">Sightings</a>
+      <a href="#releases">Releases</a>
+      <a href="#calendar">Calendar</a>
+      <a href="#lotteries">Lotteries</a>
+      <a href="#ohio">OHLQ &amp; Ohio</a>
+      <a href="#distilleries">Distilleries</a>
+      <a href="#prices">Prices</a>
+      <a href="#industry">Industry</a>
+      <a href="#labels">Labels</a>
+      <a href="#extra">Anything else</a>
+      <a href="#behind">Behind the report</a>
+    </nav>
+    <p class="side-extra">Prepared for Wayne &amp; Kerri Harris. Sightings window: since 8 AM Tuesday.</p>
+  </div>
+</header>
+
+<main><div class="wrap">
+
+<div class="list">
+  <p class="meta">Wednesday, December 2, 2026 · Generated 8:18 AM ET · Sightings since 8 AM Tuesday · <span class="pill new">New</span> first time in our reports · <span class="pill old">Carried over</span> reported before</p>
+  <p class="note">Happy Hump Day, fellow hunters! The week is half poured, the Ohio rumor mill is whispering about a Saturday-evening surprise, and a 20-year rye just turned up on OHLQ's shelves, so keep your boots by the door and your patience well-aged. Here's to frosty mornings, warm pours, and a store clerk who says the magic words: "let me check the back." <b>Cheers, Kerri &amp; Wayne</b></p>
+  <div class="tools"><button type="button" id="expand-all">Expand all</button><button type="button" id="collapse-all">Collapse all</button></div>
+</div>
+
+<!-- ============ THIS WEEK ============ -->
+<section id="today" class="today">
+  <h2>Do this week</h2>
+  <ul>
+    <li><span class="when urgent">Today<br>11 AM</span><span>Habitat Pennyrile "Bourbon Build" raffle draws at 10 AM CST (Pappy 23/20/15 first prize). Watch their Facebook live.</span></li>
+    <li><span class="when urgent">Thu<br>Dec 3</span><span><b>Lowertown Obscure Resolute</b> (Toledo Spirits, 200 bottles) is released. Call ahead.</span></li>
+    <li><span class="when">Fri<br>Dec 4</span><span>Elijah Craig engraving and tasting at Spirits of Madeira, 4–6 PM.</span></li>
+    <li><span class="when">Sat<br>6 PM</span><span>Rumored OHLQ bonus drop: Weller 12, Weller FP, Stagg Jr., Elmer T. Lee, Blanton's SFTB. <span class="pill rumor">Unconfirmed</span></span></li>
+    <li><span class="when">Sat<br>Dec 5</span><span>Elijah Craig engraving at Royal Park Beverage, North Royalton (3–5 PM) and Carfagna's, Columbus (noon–2 PM).</span></li>
+    <li><span class="when">Sun<br>Dec 6</span><span>Last day to buy Nemo VFD raffle tickets (Pappy 20, all six Wellers); midnight deadline.</span></li>
+  </ul>
+  <div class="counts"><span><b>7</b> headlines (6 new)</span><span><b>17</b> store reports</span><span><b>12</b> releases</span><span><b>10</b> lotteries</span></div>
+</section>
+
+<!-- ============ 1. HEADLINES ============ -->
+<section id="headlines">
+  <div class="sec-head"><h2>Top headlines</h2><span>7 headlines · 6 new</span></div>
+  <div class="list two">
+    <details class="card" open>
+      <summary><div class="title"><span class="pill new">New</span> Reddit tipster: Ohio bonus drop is this Saturday, Dec 5, at 6 PM, with Weller 12, Weller Full Proof and Stagg Jr.</div><div class="sub"><span class="pill rumor">Unconfirmed</span> Sat Dec 5 · 6 PM · "select locations" · OHLQ hasn't announced anything</div></summary>
+      <div class="body">
+        <p>In Tuesday's r/OhioLiquor thread at 12:29 PM, u/Severe_Leg2188 wrote: "Saturday December 5th 6pm drop at select locations. Weller full proof and 12year, Stagg jr., Elmer T., Blantons straight from the barrel." Asked for a source, he said "one of the locations that is going to be participating," and later added that the bottles were "still wrapped on the pallet," so the list may be incomplete. At 9:52 PM he rated his confidence 10 out of 10. Another user noted he was "previously correct about the April 8th drop." Other commenters still insist on Monday, Dec 7, and Tuesday's rumored 5 PM drop never happened.</p>
+        <div class="why"><b>Why it matters:</b> If it's real, this is the evening to plan around: be near a big-volume store by late Saturday afternoon. Until OHLQ posts it, treat both the Saturday and Monday dates as rumors.</div>
+        <div class="src"><a href="https://www.reddit.com/r/OhioLiquor/comments/1ya0i91/comment/19th5n6u5yi1v/">Saturday tip</a><a href="https://www.reddit.com/r/OhioLiquor/comments/1ya0i91/comment/19thusojex42r/">"10" confidence reply</a><a href="https://www.reddit.com/r/OhioLiquor/comments/1ya0i91/comment/19th7f7jtagv7/">"April 8th" reply</a><a href="https://www.reddit.com/r/OhioLiquor/comments/1ya0i91/comment/19th1gt4w978g/">"It's the 7th" reply</a></div>
+      </div>
+    </details>
+    <details class="card">
+      <summary><div class="title"><span class="pill new">New</span> Bulleit's 20-year rye shows up on OHLQ at $299.99, marked "limited supply"</div><div class="sub">134 proof per OHLQ · 750 ml · $299.99 OHLQ · national SRP $299</div></summary>
+      <div class="body">
+        <p>An OHLQ product-page screenshot posted by @ohiowhiskey Tuesday at 10:30 AM shows "Bulleit Rye 20 Year," 67% ABV (134 proof), 750 ml, item 3284B, at $299.99 with "limited supply" nearby. Bulleit's national release in July was 137 proof and limited to 1,776 numbered bottles at $299. A separate 134-proof, 20-year label (953 bottles) was approved in March, according to Hi Proof's label watch, which matches what OHLQ lists.</p>
+        <div class="why"><b>Why it matters:</b> It's a rare, very old, very strong rye at about the national price. Check the OHLQ app for a nearby store before you drive. Robb Report scored the 137-proof version 86 and called the proof a near-"hazmat" experience.</div>
+        <div class="src"><a href="https://x.com/ohiowhiskey/status/2127787487053672956">@ohiowhiskey screenshot</a><a href="https://www.prnewswire.com/news-releases/bulleit-goes-two-decades-deep-with-new-20-year-old-straight-rye-whiskey-302809454.html">Bulleit press release</a><a href="https://www.hiproof.com/blogs/label-watch/bulleit-95-rye-20-year-cask-strength-limited-bottling-review">Hi Proof label watch</a><a href="https://robbreport.com/food-drink/spirits/whiskey-review-bulleit-20-year-rye-whiskey-1238442547/">Robb Report</a></div>
+      </div>
+    </details>
+    <details class="card">
+      <summary><div class="title"><span class="pill new">New</span> OHLQ's December 1 price reset: 73 cuts, 31 new items, and a long list of special bottles now in the system</div><div class="sub">Blade and Bow 30 $2,499.98 · Latverian 20 $199.99 · Barrell Seagrass down $80</div></summary>
+      <div class="body">
+        <p>r/OhioLiquor's monthly tracker counted 73 price decreases, 16 increases, 31 new products and 29 status changes (25 to De-Listed) on Dec 1. New American whiskeys now in OHLQ's system include Blade and Bow 30 Year Cask Strength ($2,499.98), Orphan Barrel Latverian 20 ($199.99), Chicken Cock Legacy 170th Anniversary ($99.99), Barrell Bourbon Cigar Blend ($79.99), Still Austin Bottled in Bond White Corn ($84.99), Middle West's Akron Athletics Bourbon ($49.99) and 1792 Wheated Full Proof 375 ml ($39.99). Notable cuts: Barrell Gray Label Seagrass to $119.99 (down $80), Western Reserve 15 Year Barrel Proof to $99.99 and Garrison Brothers Bottled in Bond to $89.99.</p>
+        <div class="why"><b>Why it matters:</b> Several of these are "Special Order" items, so only a few stores will get them. The price cuts are real money on bottles that were sitting.</div>
+        <div class="src"><a href="https://www.reddit.com/r/OhioLiquor/comments/1yaphpk/">r/OhioLiquor tracker</a><a href="https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio">OHLQ Coming Soon</a></div>
+      </div>
+    </details>
+    <details class="card">
+      <summary><div class="title"><span class="pill new">New</span> Tuesday's shelves: Columbus 6 PM release, Old Fitz 7 in Westlake, and Buffalo Trace flags in Dayton and Greenville</div><div class="sub">Buckeye Wine &amp; Spirits Tue 6 PM · Air City (Dayton) and McMiller's (Greenville) Wed ~7:30a</div></summary>
+      <div class="body">
+        <p>Buckeye Wine and Spirits in Columbus announced a 6 PM Tuesday release of Weller Antique, Blanton's, Eagle Rare, E.H. Taylor Small Batch and Wild Turkey Kentucky Spirit (shared by @ohiowhiskey at 4:17 PM). Tuesday night, an X user reported Old Fitzgerald 7 at "MD in Westlake." Early this morning, Bottle Hunt Ohio's OHLQ stock check flagged Buffalo Trace's allocated lineup at Air City Wine &amp; Liquor in Dayton and McMiller's Carry Out in Greenville, plus Knob Creek 12 at more than half a dozen Northeast and Northwest Ohio stores.</p>
+        <div class="why"><b>Why it matters:</b> The weekly Buffalo Trace bottles are still landing store by store on each store's truck day. Check stores with Wednesday deliveries today.</div>
+        <div class="src"><a href="https://x.com/ohiowhiskey/status/2127874861431504959">Columbus post</a><a href="https://x.com/natidoll2/status/2127950059169857557">Westlake report</a><a href="https://bottlehuntohio.com/sightings">Bottle Hunt Ohio</a></div>
+      </div>
+    </details>
+    <details class="card">
+      <summary><div class="title"><span class="pill old">Carried over</span> Lowertown Obscure "Resolute" lands tomorrow: one barrel, 200 bottles of 10-year high-rye bourbon</div><div class="sub">Thu Dec 3 · Toledo Spirits · 10 yr · proof varies · 750 ml</div></summary>
+      <div class="body">
+        <p>Toledo Spirits' page now lists details for Release No. 1 of its Lowertown Obscure series: "Resolute," a 10-year high-rye bourbon available December 3. "There is only one barrel and only 200 bottles," the page says. Tasting notes listed: oak, caramel, dried dark stone fruit and chocolate on the nose; vanilla, sweet oak and baking spice on the palate.</p>
+        <div class="why"><b>Why it matters:</b> Two hundred bottles is tiny, even for Ohio. If you want one, call Toledo Spirits or your agency store today to ask how it's being sold. The page didn't list a price; an earlier OHLQ listing showed $124.99.</div>
+        <div class="src"><a href="https://www.toledospirits.com/spirits/lowertown-bourbon/lowertown-obscure-bourbon/">Toledo Spirits</a></div>
+      </div>
+    </details>
+    <details class="card">
+      <summary><div class="title"><span class="pill new">New</span> Still no OHLQ winter lottery, but a shopper says Giant Eagle has a QR-code entry for Weller Millennium</div><div class="sub"><span class="pill rumor">Unconfirmed</span> One commenter's report · no OHLQ announcement found</div></summary>
+      <div class="body">
+        <p>Asked Tuesday morning whether OHLQ will run a December lottery, u/YellowTurpentine said his local Giant Eagle has "a OHLQ QR code scan thing for an entry for a bottle of Weller Millennium." Other commenters assumed it's a chance to buy, not a free bottle. Weller Millennium has sold for $7,500 in past Ohio raffles, according to a 2024 r/OhioLiquor thread. We found no OHLQ post about it; OHLQ's lottery and product pages were behind a security check today.</p>
+        <div class="why"><b>Why it matters:</b> If you're curious, look for the sign at your Giant Eagle. For most hunters, the rumored bonus drop is the more realistic December shot.</div>
+        <div class="src"><a href="https://www.reddit.com/r/OhioLiquor/comments/1ya0i91/comment/19tgq05vgdsdh/">Reddit comment</a><a href="https://www.reddit.com/r/OhioLiquor/comments/1ya0i91/">r/OhioLiquor Tuesday thread</a></div>
+      </div>
+    </details>
+    <details class="card">
+      <summary><div class="title"><span class="pill new">New</span> OHLQ is hosting Elijah Craig bottle-engraving tastings at five Ohio stores starting Friday</div><div class="sub">Madeira Dec 4 · Columbus &amp; North Royalton Dec 5 · Grandview Dec 11 · Mentor Dec 19</div></summary>
+      <div class="body">
+        <p>OHLQ's events calendar lists Elijah Craig engraving-and-tasting events at Spirits of Madeira (Fri Dec 4, 4–6 PM), Carfagna's Market in Columbus (Sat Dec 5, noon–2 PM), Royal Park Beverage in North Royalton (Sat Dec 5, 3–5 PM), Giant Eagle Market District in Grandview Yard (Fri Dec 11, 5–7 PM) and World Wines and Liquor in Mentor (Sat Dec 19, 1–3 PM).</p>
+        <div class="why"><b>Why it matters:</b> A personalized bottle is an easy holiday gift. North Royalton is the closest one to Medina.</div>
+        <div class="src"><a href="https://www.ohlq.com/events-calendar">OHLQ events calendar</a></div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- ============ 2. OHIO SIGHTINGS ============ -->
+<section id="sightings">
+  <div class="sec-head"><h2>Ohio sightings</h2><span>Since Tue 8 AM · 17 store reports</span></div>
+  <p class="note">What people said they saw, not official OHLQ inventory.</p>
+  <div class="regions">
+    <div class="region">
+      <div class="region-h"><b>Northeast</b><span>7 reports</span></div>
+      <div class="stop"><div class="stop-h"><b>Quick State Liquor Agency · Brook Park</b><time>Tue ~2p</time></div><div class="chips"><span class="chip">Blanton's</span><span class="chip">EHT Small Batch</span><span class="chip">Eagle Rare 10</span><span class="chip">Weller SR</span><span class="chip">Weller Antique</span><span class="chip">Woodford Master's Coll.</span><span class="chip">OF SiB Rye Barrel Proof</span><span class="chip">1792 12 Year</span></div><span class="by">Bottle Hunt Ohio OHLQ stock check · "about 18 hours ago" at 8:08 AM</span></div>
+      <div class="stop"><div class="stop-h"><b>State Road Beverage · Cleveland</b><time>Tue ~9a</time></div><div class="chips"><span class="chip">Blanton's</span><span class="chip">EHT Small Batch</span><span class="chip">Weller Antique</span></div><span class="by">Bottle Hunt Ohio OHLQ stock check</span></div>
+      <div class="stop"><div class="stop-h"><b>Tony's Market · Cleveland</b><time>Tue ~9a</time></div><div class="chips"><span class="chip">Blanton's</span><span class="chip">EHT Small Batch</span><span class="chip">Eagle Rare 10</span></div><span class="by">Bottle Hunt Ohio OHLQ stock check</span></div>
+      <div class="stop"><div class="stop-h"><b>Chalet Premier · North Lima</b><time>Tue ~9a</time></div><div class="chips"><span class="chip">Knob Creek 12</span></div><span class="by">Bottle Hunt Ohio OHLQ stock check</span></div>
+      <div class="stop"><div class="stop-h"><b>"MD" · Westlake (as posted)</b><time>Tue 9:16p</time></div><div class="chips"><span class="chip">Old Fitzgerald 7</span></div><span class="by">@natidoll2 on X, shared by @ohiowhiskey as an "NE REPORT" · store name given only as "MD"</span></div>
+      <div class="stop"><div class="stop-h"><b>World Wines &amp; Liquor (Northfield), Buehler's Milltown (Wooster), Milano's (Avon), Lake's Beverage (Akron)</b><time>Wed ~7:30a</time></div><div class="chips"><span class="chip">Knob Creek 12</span></div><span class="by">Bottle Hunt Ohio OHLQ stock check · "33–37 minutes ago" at 8:08 AM</span></div>
+      <div class="stop"><div class="stop-h"><b>Store not named · Cleveland area</b><time>Wed ~7:50a</time></div><div class="chips"><span class="chip">Weller Single Barrel</span></div><span class="by">Ohio bourbon hunters (Facebook) member photo post, "Cleveland area"; no store given</span></div>
+    </div>
+    <div class="region">
+      <div class="region-h"><b>Central</b><span>1 report</span></div>
+      <div class="stop"><div class="stop-h"><b>Buckeye Wine and Spirits · Columbus</b><time>Tue 6p</time></div><div class="chips"><span class="chip">Weller Antique</span><span class="chip">Blanton's</span><span class="chip">Eagle Rare</span><span class="chip">EHT Small Batch</span><span class="chip">WT Kentucky Spirit</span></div><span class="by">Store's own release post for "today's bourbon release at 6PM," shared by @ohiowhiskey at 4:17 PM</span></div>
+    </div>
+    <div class="region">
+      <div class="region-h"><b>Southwest</b><span>6 reports</span></div>
+      <div class="stop"><div class="stop-h"><b>Air City Wine &amp; Liquor · Dayton</b><time>Wed ~7:27a</time></div><div class="chips"><span class="chip">Blanton's</span><span class="chip">EHT Small Batch</span><span class="chip">Eagle Rare 10</span><span class="chip">Weller SR</span><span class="chip">Weller Antique</span><span class="chip">Woodford Master's Coll.</span><span class="chip">OF SiB Rye Barrel Proof</span></div><span class="by">Bottle Hunt Ohio OHLQ stock check · "41 minutes ago" at 8:08 AM</span></div>
+      <div class="stop"><div class="stop-h"><b>McMiller's Carry Out · Greenville</b><time>Wed ~7:29a</time></div><div class="chips"><span class="chip">Weller Antique</span><span class="chip">Eagle Rare 10</span><span class="chip">EHT Small Batch</span><span class="chip">Blanton's</span></div><span class="by">Bottle Hunt Ohio OHLQ stock check</span></div>
+      <div class="stop"><div class="stop-h"><b>The Wine List · West Chester</b><time>Wed ~7:35a</time></div><div class="chips"><span class="chip">Knob Creek 12</span></div><span class="by">Bottle Hunt Ohio OHLQ stock check</span></div>
+      <div class="stop"><div class="stop-h"><b>Smith's Liquor · Dayton</b><time>Tue ~9a</time></div><div class="chips"><span class="chip">Blanton's</span><span class="chip">Eagle Rare 10</span><span class="chip">Weller Antique</span><span class="chip">EHT Small Batch</span></div><span class="by">Bottle Hunt Ohio OHLQ stock check</span></div>
+      <div class="stop"><div class="stop-h"><b>Queen City Wine and Spirits and Tom's Drive Thru · Cincinnati</b><time>Tue ~9a</time></div><div class="chips"><span class="chip">Weller Antique</span><span class="chip">Weller SR</span><span class="chip">EHT Small Batch</span><span class="chip">Blanton's</span></div><span class="by">Bottle Hunt Ohio OHLQ stock check (both stores flagged the same four bottles)</span></div>
+      <div class="stop"><div class="stop-h"><b>Lehr's Prime Market · Milford</b><time>Tue ~9a</time></div><div class="chips"><span class="chip">EHT Small Batch</span><span class="chip">Weller SR</span><span class="chip">Weller Antique</span></div><span class="by">Bottle Hunt Ohio OHLQ stock check</span></div>
+    </div>
+    <div class="region">
+      <div class="region-h"><b>Northwest</b><span>3 reports</span></div>
+      <div class="stop"><div class="stop-h"><b>The Goods · New Bremen</b><time>Wed ~7:33a</time></div><div class="chips"><span class="chip">Weller Antique</span></div><span class="by">Bottle Hunt Ohio OHLQ stock check</span></div>
+      <div class="stop"><div class="stop-h"><b>Walt Churchill's Market · Maumee and Perrysburg</b><time>Wed ~7:30a</time></div><div class="chips"><span class="chip">Knob Creek 12</span></div><span class="by">Bottle Hunt Ohio OHLQ stock check</span></div>
+      <div class="stop"><div class="stop-h"><b>Beverage Barn · Findlay</b><time>Wed ~7:31a</time></div><div class="chips"><span class="chip">Knob Creek 12</span></div><span class="by">Bottle Hunt Ohio OHLQ stock check</span></div>
+    </div>
+    <div class="region">
+      <div class="region-h"><b>Southeast</b><span>0 reports</span></div>
+      <div class="stop empty">No Southeast Ohio reports in the window.</div>
+    </div>
+  </div>
+  <p class="note">Bottle Hunt Ohio flags are snapshots of OHLQ's online inventory; times are worked out from the site's "minutes/hours ago" labels when we read it at 8:08 AM, so they're approximate. A flag doesn't prove the bottle is still on the shelf. Facebook: a Blanton's Straight from the Barrel photo and a 2026 Jack Daniel's Heroes Selection rye photo were posted in Ohio bourbon hunters without a store or city, so they aren't listed. The group's admin also posted Wednesday that bottle photos now need details (store, city). Today's r/OhioLiquor daily thread (6 AM) had no comments in the archive when checked.</p>
+  <div class="src"><a href="https://bottlehuntohio.com/sightings">Bottle Hunt Ohio</a><a href="https://www.reddit.com/r/OhioLiquor/comments/1ya0i91/">r/OhioLiquor Tuesday</a><a href="https://x.com/ohiowhiskey/status/2127874861431504959">@ohiowhiskey Columbus</a><a href="https://x.com/natidoll2/status/2127950059169857557">Westlake report</a><a href="https://www.facebook.com/groups/2272048596401136/">Ohio bourbon hunters (FB)</a></div>
+</section>
+
+<!-- ============ 3. NEW RELEASES ============ -->
+<section id="releases">
+  <div class="sec-head"><h2>New releases</h2><span>12 releases · OHLQ = Ohio state price</span></div>
+  <div class="grid">
+    <div class="rel">
+      <div class="rel-top"><div><div class="maker"><span class="pill new">New</span> Bulleit · Diageo</div><div class="name">Bulleit Rye 20 Year (cask strength)</div></div><div class="price"><div class="amt">$299.99</div><div class="lbl">OHLQ</div></div></div>
+      <div class="chips"><span class="spec proof">134 proof (OHLQ listing)</span><span class="spec">20 yr</span><span class="spec">750 ml</span><span class="spec">95% rye</span></div>
+      <p class="desc">National July release: 137 proof, 1,776 bottles, $299 SRP. A 134-proof, 953-bottle label was approved in March (Hi Proof). Robb Report scored the 137-proof bottle 86.</p>
+      <div class="rel-foot"><span>On OHLQ now, "limited supply" · OHLQ stores</span><span class="oh-yes">● In Ohio: on shelves</span></div>
+    </div>
+    <div class="rel">
+      <div class="rel-top"><div><div class="maker"><span class="pill old">Carried over</span> Toledo Spirits · Toledo, OH</div><div class="name">Lowertown Obscure Bourbon, "Resolute" (Release No. 1)</div></div><div class="price"><div class="amt">?</div><div class="lbl">Unknown</div></div></div>
+      <div class="chips"><span class="spec proof">Proof varies</span><span class="spec">10 yr</span><span class="spec">750 ml</span><span class="spec">High-rye</span></div>
+      <p class="desc">One barrel, 200 bottles. The distillery page lists no price; an earlier OHLQ listing showed $124.99 (not re-checked today).</p>
+      <div class="rel-foot"><span>Dec 3, 2026 · Toledo Spirits and Ohio stores</span><span class="oh-yes">● In Ohio: Ohio distillery</span></div>
+    </div>
+    <div class="rel">
+      <div class="rel-top"><div><div class="maker"><span class="pill new">New</span> Middle West Spirits · Columbus, OH</div><div class="name">Middle West Spirits Akron Athletics Bourbon</div></div><div class="price"><div class="amt">$49.99</div><div class="lbl">OHLQ</div></div></div>
+      <div class="chips"><span class="spec proof">Proof unknown</span><span class="spec">750 ml</span></div>
+      <p class="desc">Added to OHLQ's system Dec 1, along with an Akron Athletics gin and vodka.</p>
+      <div class="rel-foot"><span>Date unknown · OHLQ stores</span><span class="oh-yes">● In Ohio: Coming Soon</span></div>
+    </div>
+    <div class="rel">
+      <div class="rel-top"><div><div class="maker"><span class="pill old">Carried over</span> Jack Daniel's · Lynchburg, TN</div><div class="name">Jack Daniel's Single Barrel Special Release Coy Hill Rye (2026)</div></div><div class="price"><div class="amt">$89.99</div><div class="lbl">OHLQ</div></div></div>
+      <div class="chips"><span class="spec proof">Proof varies (review bottle 133.1)</span><span class="spec">10 yr</span><span class="spec">700 ml</span><span class="spec">Rye</span></div>
+      <p class="desc">New review: The Whiskey Wash (Dec 1) rates it 9 and calls it "one of the really remarkable takes on rye I've had in a long, long time."</p>
+      <div class="rel-foot"><span>Date unknown · OHLQ stores</span><span class="oh-yes">● In Ohio: Coming Soon</span></div>
+    </div>
+    <div class="rel">
+      <div class="rel-top"><div><div class="maker"><span class="pill old">Carried over</span> Blade and Bow · Diageo</div><div class="name">Blade and Bow 30 Year Cask Strength</div></div><div class="price"><div class="amt">$2,499.98</div><div class="lbl">OHLQ</div></div></div>
+      <div class="chips"><span class="spec proof">164.2 proof</span><span class="spec">30 yr</span><span class="spec">750 ml</span></div>
+      <p class="desc">1,200 bottles nationally (from our earlier check). Now formally added to OHLQ as a Special Order item.</p>
+      <div class="rel-foot"><span>Date unknown · few OHLQ stores</span><span class="oh-yes">● In Ohio: Coming Soon</span></div>
+    </div>
+    <div class="rel">
+      <div class="rel-top"><div><div class="maker"><span class="pill old">Carried over</span> Orphan Barrel · Diageo</div><div class="name">Orphan Barrel Latverian Cask 20 Year</div></div><div class="price"><div class="amt">$199.99</div><div class="lbl">OHLQ</div></div></div>
+      <div class="chips"><span class="spec proof">Proof unknown</span><span class="spec">20 yr</span><span class="spec">750 ml</span></div>
+      <p class="desc">Added Dec 1 as a Special Order item.</p>
+      <div class="rel-foot"><span>Date unknown · few OHLQ stores</span><span class="oh-yes">● In Ohio: Coming Soon</span></div>
+    </div>
+    <div class="rel">
+      <div class="rel-top"><div><div class="maker"><span class="pill old">Carried over</span> Heaven Hill · Bardstown, KY</div><div class="name">Heaven Hill Grain to Glass Wheated Specialty Edition</div></div><div class="price"><div class="amt">$129.99</div><div class="lbl">OHLQ</div></div></div>
+      <div class="chips"><span class="spec proof">Proof unknown</span><span class="spec">700 ml</span><span class="spec">Wheated</span></div>
+      <p class="desc">Still on OHLQ's Coming Soon list today.</p>
+      <div class="rel-foot"><span>Date unknown · OHLQ stores</span><span class="oh-yes">● In Ohio: Coming Soon</span></div>
+    </div>
+    <div class="rel">
+      <div class="rel-top"><div><div class="maker"><span class="pill old">Carried over</span> Old Forester · Louisville, KY</div><div class="name">Old Forester Tribute Decanter 2026</div></div><div class="price"><div class="amt">$299.99</div><div class="lbl">OHLQ</div></div></div>
+      <div class="chips"><span class="spec proof">Proof unknown</span><span class="spec">700 ml</span><span class="spec">Decanter</span></div>
+      <p class="desc">Still on OHLQ's Coming Soon list today.</p>
+      <div class="rel-foot"><span>Date unknown · OHLQ stores</span><span class="oh-yes">● In Ohio: Coming Soon</span></div>
+    </div>
+    <div class="rel">
+      <div class="rel-top"><div><div class="maker"><span class="pill old">Carried over</span> Barton 1792 · Sazerac</div><div class="name">1792 Wheated Full Proof</div></div><div class="price"><div class="amt">$39.99</div><div class="lbl">OHLQ</div></div></div>
+      <div class="chips"><span class="spec proof">Proof unknown</span><span class="spec">375 ml</span><span class="spec">Wheated</span></div>
+      <p class="desc">Formally added Dec 1 as a Special Order item.</p>
+      <div class="rel-foot"><span>Date unknown · OHLQ stores</span><span class="oh-yes">● In Ohio: Coming Soon</span></div>
+    </div>
+    <div class="rel">
+      <div class="rel-top"><div><div class="maker"><span class="pill new">New</span> Iron Fish Distillery · Michigan</div><div class="name">Mad Angler Currents Whiskey (single barrel)</div></div><div class="price"><div class="amt">?</div><div class="lbl">Unknown</div></div></div>
+      <div class="chips"><span class="spec proof">113 proof</span></div>
+      <p class="desc">Age, price and bottle count not published.</p>
+      <div class="rel-foot"><span>Thu Dec 3, 4–9 PM · Iron Fish tasting room only</span><span class="oh-no">In Ohio: no</span></div>
+    </div>
+    <div class="rel">
+      <div class="rel-top"><div><div class="maker"><span class="pill old">Carried over</span> Fierce &amp; Kind · San Diego, CA</div><div class="name">Very Limited Release Straight Bourbon, Batch #03</div></div><div class="price"><div class="amt">$129</div><div class="lbl">MSRP</div></div></div>
+      <div class="chips"><span class="spec proof">116.2 proof</span><span class="spec">6+ yr</span><span class="spec">750 ml</span><span class="spec">78% corn / 14% rye / 8% malted barley</span></div>
+      <p class="desc">200 bottles; distilled in North Carolina; Double Gold, 97 points at SFWSC 2026.</p>
+      <div class="rel-foot"><span>Out now · brand website and select shops</span><span class="oh-unk">In Ohio: unknown</span></div>
+    </div>
+    <div class="rel">
+      <div class="rel-top"><div><div class="maker"><span class="pill old">Carried over</span> Shortbarrel · Atlanta, GA</div><div class="name">The Bees Knees VI (state editions and "The Honey Pot")</div></div><div class="price"><div class="amt">$109.99</div><div class="lbl">MSRP</div></div></div>
+      <div class="chips"><span class="spec proof">114–157 proof</span><span class="spec">6–10 yr</span><span class="spec">750 ml</span><span class="spec">Honey-barrel finish</span></div>
+      <p class="desc">Seven state editions; 1,800-bottle online "Honey Pot" lottery opened Nov 30.</p>
+      <div class="rel-foot"><span>Out now · FL, GA, KY, MO, SC, TN, TX</span><span class="oh-no">In Ohio: no</span></div>
+    </div>
+  </div>
+  <div class="src"><a href="https://x.com/ohiowhiskey/status/2127787487053672956">@ohiowhiskey</a><a href="https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio">OHLQ Coming Soon</a><a href="https://www.reddit.com/r/OhioLiquor/comments/1yaphpk/">r/OhioLiquor tracker</a><a href="https://www.toledospirits.com/spirits/lowertown-bourbon/lowertown-obscure-bourbon/">Toledo Spirits</a><a href="https://thewhiskeywash.com/whiskey-reviews/review-jack-daniels-single-barrel-special-release-coy-hill-rye-review-2026/">Whiskey Wash</a><a href="https://chasingtheunicornpodcast.com/awib/awib-2026-12-02-pappy-van-winkle-23-idaho-lottery-deadline-december-21/">CTU Brief</a><a href="https://www.thebourbonflight.com/fierce-kind-single-barrel-cask-strength-bourbon-batch-03/">The Bourbon Flight</a></div>
+</section>
+
+<!-- ============ 4. 30-DAY CALENDAR ============ -->
+<section id="calendar">
+  <div class="sec-head"><h2>Next 30 days</h2><span>Dec 2 – Jan 1 · 25 entries</span></div>
+  <div class="cal">
+    <div class="day is-today"><div class="d"><small>Wed</small><strong>2</strong><em>Dec</em></div><ul>
+      <li><span class="pill new">New</span> Habitat Pennyrile "Bourbon Build" raffle drawing, 10 AM CST (11 AM ET)<span class="w">Facebook live · Madisonville, KY</span></li>
+      <li><span class="pill new">New</span> Give 270 weekly Pappy raffle drawing, 8 PM<span class="w">Online · give270.org</span></li>
+      <li>Wyoming Whiskey Saddle Up Santa goes on sale, $99.95<span class="w">Wyoming only</span></li>
+    </ul></div>
+    <div class="day"><div class="d"><small>Thu</small><strong>3</strong><em>Dec</em></div><ul>
+      <li>Lowertown Obscure "Resolute" release (200 bottles)<span class="w">Toledo Spirits · Ohio</span></li>
+      <li><span class="pill new">New</span> Iron Fish Mad Angler Currents single barrel, 4–9 PM<span class="w">Michigan tasting room only</span></li>
+      <li>Buffalo Trace Spirited Nights begins (Dec 3–6, 10–13, 17–22, 26–27)<span class="w">Frankfort, KY · free, reservations required</span></li>
+    </ul></div>
+    <div class="day"><div class="d"><small>Fri</small><strong>4</strong><em>Dec</em></div><ul>
+      <li><span class="pill new">New</span> OHLQ Elijah Craig engraving &amp; tasting, 4–6 PM<span class="w">Spirits of Madeira, Madeira</span></li>
+      <li>HopeWood Rare Bourbon Raffle drawing, 8 PM (tickets sold out)<span class="w">Westerville, Ohio gala</span></li>
+    </ul></div>
+    <div class="day"><div class="d"><small>Sat</small><strong>5</strong><em>Dec</em></div><ul>
+      <li><span class="pill rumor">Unconfirmed</span> Rumored OHLQ bonus drop, 6 PM, "select locations"<span class="w">Ohio · not announced by OHLQ</span></li>
+      <li><span class="pill new">New</span> OHLQ Elijah Craig engraving: Carfagna's noon–2 PM; Royal Park Beverage 3–5 PM<span class="w">Columbus · North Royalton</span></li>
+      <li>Big Red Liquors Bourbon Expo &amp; rare-bottle lottery; arrive by 2:30 PM<span class="w">Indianapolis · must be present</span></li>
+      <li><span class="pill new">New</span> Eastern Kille 10-year cask-strength rye, on site only<span class="w">Michigan</span></li>
+    </ul></div>
+    <div class="day"><div class="d"><small>Sun</small><strong>6</strong><em>Dec</em></div><ul>
+      <li>Nemo VFD raffle ticket sales close at midnight<span class="w">Online via Facebook post + Venmo</span></li>
+    </ul></div>
+    <div class="day"><div class="d"><small>Mon</small><strong>7</strong><em>Dec</em></div><ul>
+      <li><span class="pill rumor">Unconfirmed</span> Alternate date some Redditors give for the OHLQ bonus drop<span class="w">Ohio · not announced by OHLQ</span></li>
+    </ul></div>
+    <div class="day"><div class="d"><small>Tue</small><strong>8</strong><em>Dec</em></div><ul>
+      <li>Nemo VFD raffle drawing, 6 PM<span class="w">South Dakota · need not attend</span></li>
+    </ul></div>
+    <div class="day"><div class="d"><small>Thu</small><strong>10</strong><em>Dec</em></div><ul>
+      <li>The Party Source Golden Ticket box pickup, 10 AM–10 PM ET<span class="w">Bellevue, KY</span></li>
+    </ul></div>
+    <div class="day"><div class="d"><small>Fri</small><strong>11</strong><em>Dec</em></div><ul>
+      <li><span class="pill new">New</span> OHLQ Elijah Craig engraving &amp; tasting, 5–7 PM<span class="w">Giant Eagle Market District, Grandview Yard</span></li>
+    </ul></div>
+    <div class="day"><div class="d"><small>Tue</small><strong>15</strong><em>Dec</em></div><ul>
+      <li>Project EverGreen Bourbon &amp; Rye Raffle closes<span class="w">Online</span></li>
+    </ul></div>
+    <div class="day"><div class="d"><small>Thu</small><strong>17</strong><em>Dec</em></div><ul>
+      <li>Commonwealth Causes Ultimate Bourbon Collection drawing, 8 PM ET<span class="w">Online · Kentucky charity</span></li>
+    </ul></div>
+    <div class="day"><div class="d"><small>Sat</small><strong>19</strong><em>Dec</em></div><ul>
+      <li><span class="pill new">New</span> OHLQ Elijah Craig engraving &amp; tasting, 1–3 PM<span class="w">World Wines and Liquor, Mentor</span></li>
+      <li>Old Forester Birthday Bourbon winner pickup window ends<span class="w">Louisville · winners only</span></li>
+    </ul></div>
+    <div class="day"><div class="d"><small>Mon</small><strong>21</strong><em>Dec</em></div><ul>
+      <li>Idaho Pappy &amp; BTAC lottery closes, 11:59 PM MT<span class="w">Idaho residents only</span></li>
+    </ul></div>
+    <div class="day"><div class="d"><small>Wed</small><strong>23</strong><em>Dec</em></div><ul>
+      <li>Give 270 Round 21 grand-prize drawing<span class="w">Online</span></li>
+    </ul></div>
+    <div class="day"><div class="d"><small>Dec</small><strong>—</strong><em>No day</em></div><ul>
+      <li><span class="pill new">New</span> Bulleit Rye 20 Year ($299.99) already listed on OHLQ, limited supply<span class="w">Ohio · check the OHLQ app</span></li>
+      <li><span class="pill new">New</span> Buffalo Trace "Weller Experience" December reservations open (booked through Sazerac Barrel Select)<span class="w">Frankfort, KY</span></li>
+    </ul></div>
+  </div>
+  <div class="src"><a href="https://www.toledospirits.com/spirits/lowertown-bourbon/lowertown-obscure-bourbon/">Toledo Spirits</a><a href="https://www.ohlq.com/events-calendar">OHLQ events</a><a href="https://www.reddit.com/r/OhioLiquor/comments/1ya0i91/comment/19th5n6u5yi1v/">r/OhioLiquor</a><a href="https://chasingtheunicornpodcast.com/bourbon-release-calendar/">CTU calendar</a><a href="https://chasingtheunicornpodcast.com/awib/awib-2026-12-02-pappy-van-winkle-23-idaho-lottery-deadline-december-21/">CTU Brief</a><a href="https://buffalotracedaily.com/2026/11/30/buffalo-trace-daily-news-letter-december-2026/">BT Daily</a><a href="https://www.vancoevents.com/us/events/landing/68794">HopeWood</a><a href="https://commonwealthcauses.org/product/the-ultimate-bourbon-collection-raffle/">Commonwealth Causes</a><a href="https://idaholiquor.com/current-lottery/">Idaho</a></div>
+</section>
+
+<!-- ============ 5. LOTTERIES ============ -->
+<section id="lotteries">
+  <div class="sec-head"><h2>Lotteries &amp; raffles</h2><span>10 lotteries · soonest deadline first</span></div>
+  <div class="grid">
+    <div class="lot">
+      <div class="lot-h"><b><a href="https://www.pennyrilehabitat.org/bourbonraffle">Habitat for Humanity Pennyrile "Bourbon Build" raffle</a></b><span class="ohio y">Ohio: yes</span></div>
+      <p class="bot">Pappy 23, 20 and 15, Van Winkle 12 Lot B, Old Rip 10 (1st prize); Double Eagle Very Rare, Old Fitz 19, OFC 1994 and more in four other tiers</p>
+      <p class="dl">Draws <b>today, Wed Dec 2, 10 AM CST</b> · 21+, contiguous 48 states except WV · delivery or Madisonville, KY pickup</p>
+    </div>
+    <div class="lot">
+      <div class="lot-h"><b><a href="https://chasingtheunicornpodcast.com/bourbon-release-calendar/">Big Red Liquors Bourbon Expo lottery (Indianapolis)</a></b><span class="ohio y">Ohio: yes, in person</span></div>
+      <p class="bot">Right to buy Pappy Van Winkle; full list not published</p>
+      <p class="dl">Draws <b>Sat Dec 5, 3:15 PM</b> · expo ticket $40 advance / $45 door · arrive by 2:30 PM · must be present</p>
+    </div>
+    <div class="lot">
+      <div class="lot-h"><b><a href="https://chasingtheunicornpodcast.com/bourbon-release-calendar/">Nemo Volunteer Fire Department raffle (South Dakota)</a></b><span class="ohio u">Ohio: check rules</span></div>
+      <p class="bot">About 60 bottles: Pappy 20, all six Wellers, Elijah Craig 21 single barrel</p>
+      <p class="dl">Ticket sales close <b>Sun Dec 6, midnight</b> · $20 or 6 for $100 via the department's Facebook post and Venmo · draws Dec 8, 6 PM</p>
+    </div>
+    <div class="lot">
+      <div class="lot-h"><b><a href="https://chasingtheunicornpodcast.com/bourbon-release-calendar/">The Party Source Bourbon &amp; Cheer Golden Ticket boxes</a></b><span class="ohio y">Ohio: yes, KY pickup</span></div>
+      <p class="bot">Box with a ticket for one bottle: Rip Van Winkle 10/12, OF Birthday Bourbon, King of Kentucky 2026, Michter's 10, TPS picks and more</p>
+      <p class="dl">Online sales while supply lasts · pickup <b>Thu Dec 10, 10 AM–10 PM ET</b> · Bellevue, KY · limit 2 · box price not published</p>
+    </div>
+    <div class="lot">
+      <div class="lot-h"><b><a href="https://projectevergreen.org/bourbon-raffle/">Project EverGreen Ultimate Bourbon &amp; Rye Raffle</a></b><span class="ohio u">Ohio: check rules</span></div>
+      <p class="bot">Pappy 15, Sazerac Rye 18 (2025), Thomas H. Handy</p>
+      <p class="dl">Closes <b>Tue Dec 15</b> (per CTU) · online</p>
+    </div>
+    <div class="lot">
+      <div class="lot-h"><b><a href="https://commonwealthcauses.org/product/the-ultimate-bourbon-collection-raffle/">Commonwealth Causes Ultimate Bourbon Collection</a></b><span class="ohio u">Ohio: check rules</span></div>
+      <p class="bot">Pappy 6-bottle set; Weller 6-bottle vertical; Blanton's 8-bottle letter set; Elmer T. Lee; Eagle Rare 10 &amp; 12</p>
+      <p class="dl">Sales end <b>Thu Dec 17, 6 PM</b>; draws 8 PM ET · $100 a ticket, max 1,500 (95 sold when checked)</p>
+    </div>
+    <div class="lot">
+      <div class="lot-h"><b><a href="https://idaholiquor.com/current-lottery/">Idaho State Liquor Division Pappy &amp; BTAC lottery</a></b><span class="ohio n">Ohio: no</span></div>
+      <p class="bot">363 bottles: Pappy 23 ($499.99) through Old Rip 10 ($169.99); BTAC $154.99 each</p>
+      <p class="dl">Closes <b>Mon Dec 21, 11:59 PM MT</b> · Idaho residents · purchase links from Jan 5</p>
+    </div>
+    <div class="lot">
+      <div class="lot-h"><b><a href="https://chasingtheunicornpodcast.com/bourbon-release-calendar/">Give 270 "Whiskey Wednesdays" Round 21</a></b><span class="ohio u">Ohio: check rules</span></div>
+      <p class="bot">Weekly Pappy 23/20/15 and Old Rip 10 prizes; Weller 12, Full Proof, Antique 107 and SR liter bonuses</p>
+      <p class="dl">Weekly draw <b>tonight, 8 PM</b>; grand prize <b>Wed Dec 23</b> · $5 tickets at give270.org</p>
+    </div>
+    <div class="lot">
+      <div class="lot-h"><b><a href="https://srisbourbon.com/rules/">St. Romuald "Bourbon On The Hill" raffle</a></b><span class="ohio y">Ohio: yes</span></div>
+      <p class="bot">20 prizes, including a full Pappy Van Winkle flight (per the Facebook post)</p>
+      <p class="dl">Draws <b>Sat Jan 30, 2027, 7 PM CST</b> · $100, 1,500 tickets · 21+ · WV and NJ excluded · need not be present</p>
+    </div>
+    <div class="lot">
+      <div class="lot-h"><b><a href="https://www.ohlq.com/about-ohlq/about-ohio-bottle-lotteries">OHLQ (Ohio) bottle lottery</a></b><span class="ohio n">None open</span></div>
+      <p class="dl">No 2026 winter, BTAC or Pappy lottery announced as of <b>Wed Dec 2, 8 AM</b>. One shopper reports a Giant Eagle QR-code entry for Weller Millennium <span class="pill rumor">Unconfirmed</span></p>
+    </div>
+  </div>
+  <p class="note">Not included: HopeWood's Westerville raffle (draws Dec 4) is sold out, with a wait list only. The Alabama ABC and Orange County, NC drawings are closed to new entries. Shortbarrel's online "Honey Pot" lottery is open, but it ships by e-commerce and Ohio eligibility isn't stated. Charity raffles are run by the named organizers; read their rules before you buy.</p>
+  <div class="src"><a href="https://www.pennyrilehabitat.org/bourbonraffle">Habitat Pennyrile</a><a href="https://chasingtheunicornpodcast.com/bourbon-release-calendar/">CTU calendar</a><a href="https://projectevergreen.org/bourbon-raffle/">Project EverGreen</a><a href="https://commonwealthcauses.org/product/the-ultimate-bourbon-collection-raffle/">Commonwealth Causes</a><a href="https://idaholiquor.com/current-lottery/">Idaho</a><a href="https://srisbourbon.com/rules/">St. Romuald</a><a href="https://www.vancoevents.com/us/events/landing/68794">HopeWood</a><a href="https://www.facebook.com/groups/1431812241097868/">Ohio Allocated Bourbon Hunters (FB)</a></div>
+</section>
+
+<!-- ============ 6. OHLQ & OHIO NEWS ============ -->
+<section id="ohio">
+  <div class="sec-head"><h2>OHLQ &amp; Ohio news</h2><span>18 items</span></div>
+  <div class="list two">
+    <details class="card">
+      <summary><div class="title">Weekly allocated release</div><div class="sub">Buffalo Trace lineup still landing · 3 items</div></summary>
+      <div class="body"><ul>
+        <li><span class="pill new">New</span> Bottle Hunt Ohio's stock check this morning flagged Blanton's, EHT Small Batch, Eagle Rare 10, Weller SR, Weller Antique, Woodford Master's Collection and OF Single Barrel Rye Barrel Proof at Air City Wine &amp; Liquor, Dayton. <a href="https://bottlehuntohio.com/sightings">Bottle Hunt Ohio</a></li>
+        <li><span class="pill new">New</span> Buckeye Wine and Spirits (Columbus) held a 6 PM Tuesday release: Weller Antique, Blanton's, Eagle Rare, EHT Small Batch, WT Kentucky Spirit. <a href="https://x.com/ohiowhiskey/status/2127874861431504959">@ohiowhiskey</a></li>
+        <li><span class="pill new">New</span> A commenter says "luxury class" bottles on OHLQ can be requested online and sent to your local store. <a href="https://www.reddit.com/r/OhioLiquor/comments/1ya0i91/comment/19th188ok51wg/">comment</a></li>
+      </ul></div>
+    </details>
+    <details class="card">
+      <summary><div class="title">Bonus / holiday drop</div><div class="sub">Rumor: Sat Dec 5, 6 PM · 4 items</div></summary>
+      <div class="body"><ul>
+        <li><span class="pill new">New</span> <span class="pill rumor">Unconfirmed</span> Tue 12:29 PM: "Saturday December 5th 6pm drop at select locations. Weller full proof and 12year, Stagg jr., Elmer T., Blantons straight from the barrel." The poster says the source is a participating store. <a href="https://www.reddit.com/r/OhioLiquor/comments/1ya0i91/comment/19th5n6u5yi1v/">u/Severe_Leg2188</a></li>
+        <li><span class="pill new">New</span> <span class="pill rumor">Unconfirmed</span> Same poster: bottles were "still wrapped on the pallet" and the list may be incomplete; confidence "10" (9:52 PM). <a href="https://www.reddit.com/r/OhioLiquor/comments/1ya0i91/comment/19thayzzrcl41/">comment</a></li>
+        <li><span class="pill new">New</span> <span class="pill rumor">Unconfirmed</span> Others disagree: u/PearlJam216 says "It's the 7th"; u/RailGrinder81 says "the 5th." Tuesday's rumored 5 PM drop didn't happen. <a href="https://www.reddit.com/r/OhioLiquor/comments/1ya0i91/comment/19th1gt4w978g/">comment</a></li>
+        <li><span class="pill old">Carried over</span> OHLQ's Facebook page posted only a "one bottle on your wish list" question in the last 48 hours: no drop news. <a href="https://www.facebook.com/OhioLiquor">OHLQ Facebook</a></li>
+      </ul></div>
+    </details>
+    <details class="card">
+      <summary><div class="title">OHLQ exclusives &amp; Single Barrel Saturday</div><div class="sub">SBS was Nov 21 · leftovers still listed</div></summary>
+      <div class="body"><ul>
+        <li><span class="pill old">Carried over</span> OHLQ's SBS page still lists the Nov 21 exclusives, e.g., Weller Full Proof Barrel Select $69.99, Elmer T. Lee Barrel Select $91.99, EHT Barrel Select $81.99, 1792 Full Proof Barrel Select $49.99, New Riff 6 Year Single Barrel $59.99. <a href="https://www.ohlq.com/events-calendar/single-barrel-saturday">OHLQ SBS page</a></li>
+        <li><span class="pill old">Carried over</span> OHLQ's exclusives catalog shows 228 items; sort by newest and filter "In Stock Only" to find leftover picks near you. <a href="https://www.ohlq.com/liquor/exclusives?dir=desc&sort=newest">OHLQ exclusives</a></li>
+      </ul></div>
+    </details>
+    <details class="card">
+      <summary><div class="title">OHLQ Coming Soon</div><div class="sub">Readable today · 40 whiskeys listed</div></summary>
+      <div class="body"><ul>
+        <li><span class="pill new">New</span> Lowertown Obscure Bourbon is no longer on the Coming Soon list (it was there earlier), likely because it's now in stores' system ahead of Dec 3. <a href="https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio">OHLQ Coming Soon</a></li>
+        <li><span class="pill old">Carried over</span> Still listed: Rare Character Fortuna 17 ($699.99), Black Maple Hill 11 bourbon and rye ($199.99 each), Old Charter Century Oak 100/200 ($89.99/$99.99), Preservation Rare Perfection 10 ($219.99), Northern Liberties Cigar Blend ($99.99), Eagle Rare Barrel Select 375 ml ($27.99), Redwood Empire Hyperion ($99.99). <a href="https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio">OHLQ Coming Soon</a></li>
+      </ul></div>
+    </details>
+    <details class="card">
+      <summary><div class="title">OHLQ lottery status</div><div class="sub">No Ohio lottery open</div></summary>
+      <div class="body"><ul>
+        <li><span class="pill new">New</span> <span class="pill rumor">Unconfirmed</span> A shopper says his Giant Eagle has an OHLQ QR-code entry for a chance at Weller Millennium. No official post found. <a href="https://www.reddit.com/r/OhioLiquor/comments/1ya0i91/comment/19tgq05vgdsdh/">comment</a></li>
+      </ul></div>
+    </details>
+    <details class="card">
+      <summary><div class="title">Just across the border</div><div class="sub">Buffalo Trace gift shop · 2 items</div></summary>
+      <div class="body"><ul>
+        <li><span class="pill new">New</span> Tuesday's Buffalo Trace gift-shop sales: Single Oaked Rye Bourbon, Blanton's, EHT Small Batch, Old Fashioned Mountain Corn Whiskey, Weller Antique 107 (prices not listed). <a href="https://buffalotracedaily.com/2026/12/01/buffalo-trace-release-today-december-1st-gift-shop-drop-and-tomorrows-odds/">BT Daily</a></li>
+        <li><span class="pill new">New</span> Buffalo Trace's "Weller Experience: Generations in the Making" tour has December slots; it's booked through Sazerac Barrel Select and doesn't guarantee bottles. <a href="https://buffalotracedaily.com/2026/12/01/buffalo-trace-visitors-may-be-overlooking-this-unique-weller-experience-in-december/">BT Daily</a></li>
+      </ul></div>
+    </details>
+    <details class="card">
+      <summary><div class="title">Ohio law &amp; pricing</div><div class="sub">Dec 1 price reset · 3 items</div></summary>
+      <div class="body"><ul>
+        <li><span class="pill new">New</span> Dec 1 changes: 73 price cuts (average $0.98/fl oz), 16 increases, 31 new products, 25 items de-listed. <a href="https://www.reddit.com/r/OhioLiquor/comments/1yaphpk/">r/OhioLiquor tracker</a></li>
+        <li><span class="pill new">New</span> Every 451 Spirits product (Columbus) moved to De-Listed. The distillery closed its Clintonville site in 2025. <a href="https://www.reddit.com/r/OhioLiquor/comments/1yaphpk/">tracker</a></li>
+        <li><span class="pill new">New</span> Hayner Infinity Whiskey (Troy, OH) went up $10 to $99.95; Willow Run W.J. McRoberts went up $10 to $69.99. <a href="https://www.reddit.com/r/OhioLiquor/comments/1yaphpk/">tracker</a></li>
+      </ul></div>
+    </details>
+    <details class="card">
+      <summary><div class="title">OHLQ events</div><div class="sub">Elijah Craig engraving · 5 dates</div></summary>
+      <div class="body"><ul>
+        <li><span class="pill new">New</span> Elijah Craig engraving and tasting: Madeira (Dec 4), Columbus and North Royalton (Dec 5), Grandview Yard (Dec 11), Mentor (Dec 19). <a href="https://www.ohlq.com/events-calendar">OHLQ events</a></li>
+      </ul></div>
+    </details>
+  </div>
+</section>
+
+<!-- ============ 7. DISTILLERY ROUNDUP ============ -->
+<section id="distilleries">
+  <div class="sec-head"><h2>Distillery roundup</h2><span>7 producers</span></div>
+  <div class="list two">
+    <details class="card">
+      <summary><div class="title">Toledo Spirits (Toledo, OH)</div><div class="sub">Lowertown Obscure "Resolute" Dec 3</div></summary>
+      <div class="body"><p>Release No. 1 is a 10-year high-rye bourbon from one barrel, 200 bottles. The distillery says each Obscure release will be limited and never repeated.</p><div class="src"><a href="https://www.toledospirits.com/spirits/lowertown-bourbon/lowertown-obscure-bourbon/">Toledo Spirits</a></div></div>
+    </details>
+    <details class="card">
+      <summary><div class="title">Middle West Spirits (Columbus, OH)</div><div class="sub">Akron Athletics bourbon, gin and vodka added to OHLQ</div></summary>
+      <div class="body"><p>The Akron Athletics Bourbon is $49.99 on OHLQ's list; proof and release date aren't published.</p><div class="src"><a href="https://www.ohlq.com/liquor/whiskey/american/bourbon/middle-west-spirits-akron-athletics-bourbon">OHLQ</a></div></div>
+    </details>
+    <details class="card">
+      <summary><div class="title">Buffalo Trace</div><div class="sub">Gift-shop drops, Spirited Nights, UK pop-up</div></summary>
+      <div class="body"><p>Tuesday's gift shop included Old Fashioned Mountain Corn Whiskey again; BT Daily asks whether it's becoming a regular. Spirited Nights run on 16 December evenings, 5:30–9:30 PM. A free Christmas pop-up shop opened in Manchester, England (through Jan 3).</p><div class="src"><a href="https://buffalotracedaily.com/2026/12/01/buffalo-trace-release-today-december-1st-gift-shop-drop-and-tomorrows-odds/">BT Daily</a><a href="https://buffalotracedaily.com/2026/12/01/is-old-fashioned-mountain-corn-whiskey-becoming-a-regular-release-at-buffalo-trace/">Mountain Corn</a><a href="https://thewhiskeywash.com/whiskey-news/buffalo-trace-opens-manchester-christmas-pop-up-shop/">Whiskey Wash</a></div></div>
+    </details>
+    <details class="card">
+      <summary><div class="title">Bulleit (Diageo)</div><div class="sub">20-year rye listed in Ohio</div></summary>
+      <div class="body"><p>OHLQ lists Bulleit Rye 20 Year at 134 proof and $299.99, limited supply.</p><div class="src"><a href="https://x.com/ohiowhiskey/status/2127787487053672956">@ohiowhiskey</a></div></div>
+    </details>
+    <details class="card">
+      <summary><div class="title">Jack Daniel's</div><div class="sub">Coy Hill single-barrel rye earns a 9</div></summary>
+      <div class="body"><p>Whiskey Wash's Dec 1 review of the 10-year Coy Hill single-barrel rye (133.1-proof bottle) calls it "remarkable." It's on OHLQ's Coming Soon list at $89.99.</p><div class="src"><a href="https://thewhiskeywash.com/whiskey-reviews/review-jack-daniels-single-barrel-special-release-coy-hill-rye-review-2026/">Whiskey Wash</a></div></div>
+    </details>
+    <details class="card">
+      <summary><div class="title">Knob Creek (Beam)</div><div class="sub">12 Year Cask Strength review</div></summary>
+      <div class="body"><p>Breaking Bourbon (Tue 8 PM) says the cask-strength 12 Year has familiar caramel and butterscotch but a "thinner mouthfeel" that falls short of expectations. Knob Creek 12 (the 100-proof bottle) is showing up in many Ohio stores this morning.</p><div class="src"><a href="https://x.com/BreakingBourbon/status/2127930824880259243">Breaking Bourbon</a></div></div>
+    </details>
+    <details class="card">
+      <summary><div class="title">New Riff (Newport, KY)</div><div class="sub">American single malt label approved</div></summary>
+      <div class="body"><p>TTB approved a New Riff American Single Malt label on Nov 25. No release announced.</p><div class="src"><a href="https://ttbonline.gov/colasonline/viewColaDetails.do?action=publicDisplaySearchBasic&ttbid=26303001000196">TTB</a></div></div>
+    </details>
+  </div>
+</section>
+
+<!-- ============ 8. PRICES & MARKET ============ -->
+<section id="prices">
+  <div class="sec-head"><h2>Prices &amp; market</h2><span>3 items</span></div>
+  <div class="list two">
+    <details class="card">
+      <summary><div class="title"><span class="pill new">New</span> OHLQ December cuts worth knowing</div><div class="sub">Barrell Seagrass $119.99 (−$80) · Western Reserve 15 BP $99.99 (−$17.84) · Garrison BiB $89.99 (−$10)</div></summary>
+      <div class="body"><p>Also cut: WhistlePig 10 Bourbon $74.99, Smoke Wagon Uncut Unfiltered $71.99, Rabbit Hole Cavehill $54.99, Michter's US*1 Bourbon $42.99, Western Reserve 20 Sherry Cask Rye $79.99 (−$45).</p><div class="src"><a href="https://www.reddit.com/r/OhioLiquor/comments/1yaphpk/">r/OhioLiquor tracker</a></div></div>
+    </details>
+    <details class="card">
+      <summary><div class="title"><span class="pill new">New</span> Auction prices keep sliding for Weller and Stagg</div><div class="sub">Weller Single Barrel $175 (Nov 29) vs. $700 in 2020 · GTS 2019 $760</div></summary>
+      <div class="body"><p>Bottle Blue Book auction sales, via today's CTU Brief: Weller Single Barrel's median sale fell from $222 in September to $175 in November; George T. Stagg 2019 last sold for $760, down 14.6% from its 2024 best year; Elmer T. Lee Commemorative 2014 sold for $560, down 65% from 2023.</p><div class="why"><b>Why it matters:</b> These are auction sales, not store prices. They say the frenzy is cooling, not that shelf bottles are easy.</div><div class="src"><a href="https://chasingtheunicornpodcast.com/awib/awib-2026-12-02-pappy-van-winkle-23-idaho-lottery-deadline-december-21/">CTU Brief (Bottle Blue Book)</a></div></div>
+    </details>
+    <details class="card">
+      <summary><div class="title"><span class="pill new">New</span> A state price list to benchmark against</div><div class="sub">Pappy 23 $499.99 · Pappy 15 $299.99 · BTAC $154.99 (Idaho)</div></summary>
+      <div class="body"><p>Idaho's lottery publishes a fixed price for every bottle. Ohio's 2026 Pappy/BTAC prices aren't known until OHLQ lists them.</p><div class="src"><a href="https://idaholiquor.com/current-lottery/">Idaho</a></div></div>
+    </details>
+  </div>
+  <p class="note">No national MSRP changes found in the last 24 hours. Secondary figures come only from the named source; we don't estimate.</p>
+</section>
+
+<!-- ============ 9. INDUSTRY NEWS ============ -->
+<section id="industry">
+  <div class="sec-head"><h2>Industry news</h2><span>4 items · supply &amp; prices</span></div>
+  <div class="list two">
+    <details class="card">
+      <summary><div class="title"><span class="pill old">Carried over</span> U.S. proposes 15% tariffs on most EU wine and spirits</div><div class="sub">Hearings late Jan 2027 · Irish whiskey exempted</div></summary>
+      <div class="body"><p>The U.S. Trade Representative's proposal would raise EU spirits from 10% to 15%. Trade groups warn of higher prices and possible EU retaliation against American whiskey.</p><div class="why"><b>Why it matters:</b> Retaliation is the risk for bourbon exports, which could push more bourbon back onto U.S. shelves.</div><div class="src"><a href="https://www.vinetur.com/en/20261201112296/us-proposes-raising-tariffs-on-eu-wine-and-spirits-to-15.html">Vinetur</a><a href="https://distilledspirits.org/news/discus-statement-on-section-301-tariffs/">DISCUS</a></div></div>
+    </details>
+    <details class="card">
+      <summary><div class="title"><span class="pill new">New</span> Ireland says its whiskey exemption is close, but not before late January</div><div class="sub">Nov 30 · $24M in duties since April 2025</div></summary>
+      <div class="body"><p>Ireland's trade minister said Irish whiskey is on the list of goods not covered by the proposed action, but the exemption isn't expected before the end of January 2027.</p><div class="src"><a href="https://www.vinetur.com/en/20261201112318/ireland-says-it-is-closer-to-securing-a-us-tariff-exemption-for-irish-whiskey.html">Vinetur</a></div></div>
+    </details>
+    <details class="card">
+      <summary><div class="title"><span class="pill old">Carried over</span> Kentucky barrel fills down 30% in 2025; Clermont stays paused</div><div class="sub">2.1M barrels · 17.5M aging</div></summary>
+      <div class="body"><p>Kentucky made the fewest barrels since 2019 while inventory hit a record. Beam's Clermont pause runs through 2027; Booker Noe distillery keeps making bourbon.</p><div class="why"><b>Why it matters:</b> A barrel surplus means more sourced brands and store picks, and less pressure on prices.</div><div class="src"><a href="https://spiritus.sh/blog/kentucky-bourbon-output-falls-30-beam-clermont-pause-tariffs">Spiritus roundup</a><a href="https://focalnews.org/louisville-ky/local/kentucky-bourbon-production-drops-nearly-1-million-barrels-as-small-distillers-find-opportunity">Focal News</a></div></div>
+    </details>
+    <details class="card">
+      <summary><div class="title"><span class="pill new">New</span> Craft distilleries closing around the Great Lakes</div><div class="sub">Twisted Path (WI) closing · Dampfwerk lounge closing</div></summary>
+      <div class="body"><p>Today's CTU Brief reports Milwaukee's Twisted Path releasing a 12-year rye before its distillery closes, and Dampfwerk closing its Minnesota cocktail lounge after Dec 30. DISCUS says active U.S. distilleries fell nearly 7% from a year earlier.</p><div class="src"><a href="https://chasingtheunicornpodcast.com/awib/awib-2026-12-02-pappy-van-winkle-23-idaho-lottery-deadline-december-21/">CTU Brief</a><a href="https://distilledspirits.org/news/discus-statement-on-section-301-tariffs/">DISCUS</a></div></div>
+    </details>
+  </div>
+</section>
+
+<!-- ============ 10. LABELS & RUMORS ============ -->
+<section id="labels">
+  <div class="sec-head"><h2>Label approvals &amp; rumors</h2><span>5 items</span></div>
+  <p class="note">A label approval is not a release announcement. Treat these as unconfirmed until a brand announces price and date.</p>
+  <div class="list two">
+    <details class="card">
+      <summary><div class="title"><span class="pill new">New</span> Fortuna Straight Bourbon (Kentucky)</div><div class="sub">TTB approved Nov 27</div></summary>
+      <div class="body"><p>A Fortuna label from Rare Character's line; OHLQ already lists Rare Character Fortuna 17 Year at $699.99 on Coming Soon. Whether they're the same bottle isn't stated.</p><div class="src"><a href="https://ttbonline.gov/colasonline/viewColaDetails.do?action=publicDisplaySearchBasic&ttbid=26324001000632">TTB</a><a href="https://www.ohlq.com/liquor/whiskey/american/bourbon/rare-character-fortuna-17-year-ky-strght-brbn">OHLQ</a></div></div>
+    </details>
+    <details class="card">
+      <summary><div class="title"><span class="pill new">New</span> New Riff American Single Malt</div><div class="sub">TTB approved Nov 25</div></summary>
+      <div class="body"><p>Newport, KY (next to Cincinnati). No release date or price.</p><div class="src"><a href="https://ttbonline.gov/colasonline/viewColaDetails.do?action=publicDisplaySearchBasic&ttbid=26303001000196">TTB</a></div></div>
+    </details>
+    <details class="card">
+      <summary><div class="title"><span class="pill new">New</span> Leiper's Fork Mizunara Finish and French Oak Finish</div><div class="sub">TTB approved Nov 27</div></summary>
+      <div class="body"><p>Two new Tennessee finished whiskeys. No announcement yet.</p><div class="src"><a href="https://ttbonline.gov/colasonline/viewColaDetails.do?action=publicDisplaySearchBasic&ttbid=26303001000569">TTB</a></div></div>
+    </details>
+    <details class="card">
+      <summary><div class="title"><span class="pill new">New</span> Foggy Mountain Stahlstown Bourbon (PA) and Barrel Thief Series Kentucky Bourbon (MI)</div><div class="sub">TTB approved Nov 27</div></summary>
+      <div class="body"><p>Two regional bourbon labels; availability unknown.</p><div class="src"><a href="https://ttbonline.gov/colasonline/viewColaDetails.do?action=publicDisplaySearchBasic&ttbid=26322001000785">TTB Foggy Mountain</a><a href="https://ttbonline.gov/colasonline/viewColaDetails.do?action=publicDisplaySearchBasic&ttbid=26323001000102">TTB Barrel Thief</a></div></div>
+    </details>
+    <details class="card">
+      <summary><div class="title"><span class="pill new">New</span> Last Man Standing Straight Bourbon (PA)</div><div class="sub">TTB approved Nov 25</div></summary>
+      <div class="body"><p>Two label versions approved. No other details.</p><div class="src"><a href="https://ttbonline.gov/colasonline/viewColaDetails.do?action=publicDisplaySearchBasic&ttbid=26328001000029">TTB</a><a href="https://chasingtheunicornpodcast.com/labels/">CTU Label Room</a></div></div>
+    </details>
+  </div>
+</section>
+
+<!-- ============ 11. ANYTHING ELSE ============ -->
+<section id="extra">
+  <div class="sec-head"><h2>Anything else worth knowing</h2><span>Grok's open section</span></div>
+  <div class="list two">
+    <details class="card">
+      <summary><div class="title"><span class="pill new">New</span> If the Saturday-evening drop is real, plan your stops now</div><div class="sub">Tips from Tuesday's thread</div></summary>
+      <div class="body"><p>Commenters pointed out that a weekend 6 PM drop would be unusual, though one said it has happened before. Know two or three nearby stores' truck days, check the OHLQ app's "limited supply" flags Saturday afternoon, and don't sit in a parking lot on a single anonymous tip.</p><div class="why"><b>Why it matters:</b> Opinion and tips from public chatter, not official guidance.</div><div class="src"><a href="https://www.reddit.com/r/OhioLiquor/comments/1ya0i91/">r/OhioLiquor Tuesday</a></div></div>
+    </details>
+    <details class="card">
+      <summary><div class="title"><span class="pill new">New</span> Ohio bourbon hunters (Facebook) tightens its rules</div><div class="sub">Wed morning admin post</div></summary>
+      <div class="body"><p>The group's admin says new accounts were posting bottle photos with no details, so automatic moderation is now on. Expect future posts to include the store and city, which should make sightings more useful.</p><div class="src"><a href="https://www.facebook.com/groups/2272048596401136/">Ohio bourbon hunters (FB)</a></div></div>
+    </details>
+    <details class="card">
+      <summary><div class="title"><span class="pill new">New</span> A free explainer on how Ohio allocates bottles to stores</div><div class="sub">BottleHunt (independent)</div></summary>
+      <div class="body"><p>An independent hunter site posted a guide on how an allocated bottle ends up on one OHLQ agency shelf and not another. We haven't reviewed it in detail.</p><div class="src"><a href="https://x.com/bottlehuntnet/status/2127817718539624558">BottleHunt on X</a></div></div>
+    </details>
+  </div>
+</section>
+
+<!-- ============ 12. BEHIND THE REPORT ============ -->
+<section id="behind">
+  <div class="sec-head"><h2>Behind the report</h2><span>8 sources checked · 6 need a login</span></div>
+  <div class="list two">
+    <details class="card">
+      <summary><div class="title">Sources checked</div><div class="sub">What was read today and what was blocked</div></summary>
+      <div class="body">
+        <div class="kv"><b>OHLQ.com (via r.jina.ai mirror)</b><span>Coming Soon (full list), Exclusives catalog, SBS page and Events calendar read. News, lottery and product pages hit a Cloudflare check; direct site 403.</span></div>
+        <div class="kv"><b>Facebook (read-only browser agent)</b><span>OHLQ page: one wish-list question post, no drop news. Ohio bourbon hunters: a Cleveland-area Weller Single Barrel photo and an admin rules update (feed sorted "most relevant," partial coverage). Ohio Allocated Bourbon Hunters: nothing in 24 hours. Central Ohio Bourbon Enthusiasts: still pending.</span></div>
+        <div class="kv"><b>Bottle Hunt Ohio</b><span>Sightings read at 8:08 AM: OHLQ in-stock flags from Tue ~9 AM through Wed ~7:35 AM across Northeast, Southwest and Northwest Ohio.</span></div>
+        <div class="kv"><b>Reddit (Arctic Shift; never signed in)</b><span>r/OhioLiquor Tue and Wed daily threads, December price-change post, winter-lottery thread; r/bourbon, r/whiskey, r/BourbonExchange new posts scanned (nothing newsworthy).</span></div>
+        <div class="kv"><b>X (public posts via connector)</b><span>@ohiowhiskey (Bulleit 20 screenshot, Columbus release, NE report), @OhioLiquor (no posts), Breaking Bourbon, Fred Minnick, BottleHunt.</span></div>
+        <div class="kv"><b>Release trackers</b><span>CTU release calendar (updated Dec 2), CTU Brief Dec 2, CTU Label Room, Buffalo Trace Daily feed.</span></div>
+        <div class="kv"><b>News</b><span>Whiskey Wash, The Bourbon Flight, Vinetur, DISCUS, Spiritus, Focal News, Bulleit press release, Hi Proof, Robb Report, web searches.</span></div>
+        <div class="kv"><b>Distillery &amp; charity pages</b><span>Toledo Spirits, Habitat Pennyrile (via CTU), HopeWood, Project EverGreen, Commonwealth Causes, Idaho Liquor, St. Romuald.</span></div>
+        <div class="kv"><b>Blocked</b><span>OHLQ News/lottery/product pages (Cloudflare via mirror; direct 403); Reddit official RSS (404); Fred Minnick feed (403); Breaking Bourbon and WhiskeyPulse feeds (404); Bourbon Lens feed (406); The Party Source event page (404).</span></div>
+      </div>
+    </details>
+    <details class="card">
+      <summary><div class="title">Sources still needing a login</div><div class="sub">6 sources</div></summary>
+      <div class="body"><ul>
+        <li><a href="https://www.instagram.com/ohioliquor/">OHLQ Instagram</a> · Official Stories (drop and SBS posts)</li>
+        <li><a href="https://www.ohlq.com/ohlq-hub/ohlq-sign-up">OHLQ Product Pulse emails</a> · Official exclusive, drop and lottery emails</li>
+        <li><a href="https://www.facebook.com/groups/1705682063391164/">Central Ohio Bourbon Enthusiasts (Facebook)</a> · Join request still pending</li>
+        <li><a href="https://www.facebook.com/groups/">Northeast Ohio Bourbon / Ohio Bourbon Pursuit (Facebook)</a> · Not a member</li>
+        <li><a href="https://www.reddit.com/r/OhioLiquor/new/.rss">Reddit official RSS / JSON</a> · Returns errors without a session</li>
+        <li><a href="https://bottlehuntohio.com/">Bottle Hunt Ohio alerts</a> · Free account needed for alerts</li>
+      </ul></div>
+    </details>
+  </div>
+  <p class="note">No sign-ins anywhere by this compiler. Nothing is invented; anything not published reads "unknown".</p>
+</section>
+
+<footer>
+  <p>These reports are hand-crafted every day by Wayne Harris with the help of Grok Bot.</p>
+  <p>Your feedback and suggestions are always welcome. Just reply to this email or write to <a href="mailto:wayne.a.harris@gmail.com">wayne.a.harris@gmail.com</a>.</p>
+</footer>
+
+</div></main>
+</div>
+
+<script>
+(function(){
+  var all=function(open){document.querySelectorAll('details').forEach(function(d){d.open=open;});};
+  var e=document.getElementById('expand-all'), c=document.getElementById('collapse-all');
+  if(e) e.addEventListener('click',function(){all(true);});
+  if(c) c.addEventListener('click',function(){all(false);});
+})();
+</script>
+</body>
+</html>
