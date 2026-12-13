@@ -40,6 +40,10 @@ def esc(s):
     return html.escape(s, quote=False)
 
 
+def stores_label(n):
+    return f"{n} store" if n == 1 else f"{n} stores"
+
+
 def norm_time(t):
     m = re.search(r"(\d{1,2}):?(\d{2})?\s*([ap]m)", t or "", re.I)
     return f"~{int(m.group(1))}:{m.group(2) or '00'} {m.group(3).upper()}" if m else None
@@ -93,7 +97,7 @@ def render(data_path, analysis_path, out):
             f'        <li>{esc(v["store"])} — {esc(v["city"])}' + (f' ({v["time"]})' if v["time"] else "") + "</li>"
             for v in rows)
         cards.append(f'''    <details class="card">
-      <summary><div class="title">{esc(reg)}</div><div class="sub">{len(rows)} stores</div></summary>
+      <summary><div class="title">{esc(reg)}</div><div class="sub">{stores_label(len(rows))}</div></summary>
       <div class="body"><ul>
 {lis}
       </ul></div>
@@ -101,7 +105,7 @@ def render(data_path, analysis_path, out):
     stamp = datetime.datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")
     sec = f'''<!-- drops-date: {stamp} -->
 <section id="drops">
-  <div class="sec-head"><h2>Todays Drops</h2><span>{s["day"]} · {s["unique_stores"]} stores · community-reported</span></div>
+  <div class="sec-head"><h2>Todays Drops</h2><span>{s["day"]} · {stores_label(s["unique_stores"])} · community-reported</span></div>
   <div class="read"><p>{esc(analysis)}</p></div>
   <p class="note">This list is derived from community-reported data on Bottle Hunt Ohio’s Delivery Days page: <a href="{SRC}">{SRC}</a>.</p>
   <div class="list two">
