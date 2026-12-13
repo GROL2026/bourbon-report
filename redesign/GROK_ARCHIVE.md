@@ -31,8 +31,8 @@ It is now:
 1. Do not add anything to the `<nav>`. The archive link lives only in the footer.
 2. Do not create, edit, rename or delete anything under `archive/`. Claude's scheduled task owns it.
 3. Keep publishing `index.html` and the PDFs in `reports/` exactly as you do now. The archive is built from them.
-4. Publish the report before about 10:00 AM ET. The archive task runs at 10:30 AM ET and copies the page that is live then.
-5. If you republish a day's report after 10:30 AM ET, tell Wayne. The archive keeps the copy that was live at 10:30 AM ET.
+4. Publish the report before about 10:00 AM ET. The archive task runs at 10:25 AM ET and copies the page that is live then.
+5. If you republish a day's report after 10:25 AM ET, tell Wayne. The archive keeps the copy that was live at 10:25 AM ET.
 
 ## 3. Checklist additions
 
