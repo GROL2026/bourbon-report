@@ -119,7 +119,7 @@ def fact_check(facts, out):
 
 
 # ---- deterministic checks and the final gate (code, not Claude) -----------------
-SENT = re.compile(r'(?<=[.!?])\s+(?=[A-Z$0-9"\u201c(])')
+SENT = re.compile(r'(?<=[.!?])\s+(?=[A-Z$0-9"“(])')
 NUM = re.compile(r"\$?\d[\d,]*\.?\d*%?")
 
 def _nums(text):
@@ -232,6 +232,28 @@ def drop_flagged(out, problems):
     return removed
 
 
+def trim_overlong(out):
+    """Instead of rejecting a whole reply for a few extra words, drop trailing whole sentences
+    from the long-form fields until they fit. A field whose FIRST sentence is already over the
+    limit is left alone, so validate() still rejects it."""
+    def cut(text, mx):
+        if words(text) <= mx:
+            return text
+        sents = SENT.split(str(text).strip())
+        while len(sents) > 1 and words(" ".join(sents)) > mx:
+            sents.pop()
+        return " ".join(sents)
+    for it in out.get("items", {}).values():
+        if isinstance(it, dict) and "read" in it:
+            it["read"] = cut(it["read"], LIMITS["read"])
+    lead = out.get("lead")
+    if isinstance(lead, dict) and "text" in lead:
+        lead["text"] = cut(lead["text"], LEAD_MAX)
+    if out.get("market_read"):
+        out["market_read"] = cut(out["market_read"], MARKET_MAX)
+    return out
+
+
 def validate(out, facts):
     """Return (errors, warnings). Any error means the analysis is not used."""
     errs, warns = [], []
@@ -246,9 +268,9 @@ def validate(out, facts):
         if not str(lead.get(k, "")).strip():
             errs.append(f"lead.{k} empty")
     if words(lead.get("text", "")) > LEAD_MAX:
-        errs.append("lead.text too long")
+        errs.append(f"lead.text too long ({words(lead.get('text',''))} words, max {LEAD_MAX})")
     if out.get("market_read") and words(out["market_read"]) > MARKET_MAX:
-        errs.append("market_read too long")
+        errs.append(f"market_read too long ({words(out['market_read'])} words, max {MARKET_MAX})")
     for i in ids:
         it = out["items"].get(i)
         if not it:
@@ -261,7 +283,7 @@ def validate(out, facts):
                 errs.append(f"{i}: empty {f}")
         for f, mx in LIMITS.items():
             if words(it.get(f, "")) > mx:
-                errs.append(f"{i}: {f} over {mx} words")
+                errs.append(f"{i}: {f} is {words(it.get(f, ''))} words, max {mx}")
     # banned content
     blob = json.dumps(out)
     if re.search(r"Harris", blob):
@@ -331,7 +353,7 @@ def main(argv):
         for attempt in (1, 2):                      # one retry if the reply is malformed or invalid
             raw = call_claude(system, user)
             try:
-                out = extract_json(raw)
+                out = trim_overlong(extract_json(raw))
                 errs, warns = validate(out, facts)
             except ValueError as e:
                 errs, warns = [str(e)], []
@@ -355,7 +377,7 @@ def main(argv):
                        " Return the full corrected JSON.")
                 accepted = False
                 for rev in (1, 2):                   # each revision gets one retry, with the reason it failed
-                    fixed = extract_json(call_claude(system, fix))
+                    fixed = trim_overlong(extract_json(call_claude(system, fix)))
                     e2, w2 = validate(fixed, facts)
                     if not e2:
                         out, warns, accepted = fixed, w2, True
