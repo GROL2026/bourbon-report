@@ -1,6 +1,6 @@
 # The Daily Dram: instructions for Grok
 
-**Version 1.0 · goes with `redesign/report-template-v2.html`**
+**Version 1.1 · goes with `redesign/report-template-v2.html`**
 
 This adds one section, **The Daily Dram** (bourbon on YouTube), to the daily Bourbon Report. You do **not** research, write or judge anything for it. Claude builds the section each morning before your 8:00 AM run and saves it as a file. Your only job is to check that the file is fresh, paste it in unchanged, and report what you did.
 
@@ -11,7 +11,7 @@ Everything else in `GROK_INSTRUCTIONS.md`, `GROK_DROPS.md` and `ANALYST_HANDOFF.
 ## 1. What it is
 
 - **The Daily Dram** recaps new videos (published in the last 48 hours) from bourbon YouTube channels, one collapsed card per channel.
-- The recaps are spoiler-free on purpose: no bottle names, proofs, ages, scores or verdicts. Do not add any.
+- The recaps are spoiler-free on purpose: no proofs, ages, scores, verdicts, or which bottle was in a blind tasting. Do not add any. (Video titles are the channels' own and may name a bottle or age. That is fine.)
 - Claude checks every bourbon channel it finds, so the list changes day to day. Some days it is short, and on a quiet day it is one sentence.
 
 ## 2. The files
@@ -49,7 +49,7 @@ If there are no new bourbon videos, Claude still writes today's file with one sh
 ## 5. Hard rules
 
 1. **Never edit the section.** Do not change, shorten, reword, re-order, correct or add to any text, name, date, number or link in it. If you think something is wrong, paste it as is and say so in your run summary.
-2. **Spoiler check (the only exception to rule 1).** If the section names a specific bottle, proof, age, score or verdict for a video, do not paste it. Skip the section (step 4) and write `Dram: skipped (reason: possible spoiler)` in your run summary with the sentence in question. Do not fix it yourself.
+2. **Spoiler check (the only exception to rule 1).** Check the **recap paragraphs only**. Do not check video titles, channel names or links, which belong to the channels. If a recap paragraph states a proof, age, score, verdict, or which bottle was revealed in a blind tasting, do not paste the section. Skip it (step 4) and write `Dram: skipped (reason: possible spoiler)` in your run summary with the sentence in question. Do not fix it yourself.
 3. **Do not research YouTube yourself for this section.** Do not search channels, watch or summarize videos, or write recaps. The file is the only source.
 4. **Do not publish the admin report or any file under `youtube/`**. No links to them on the page or in the email.
 5. **Do not edit the template's `<style>` or `<script>` blocks.** The section needs no new CSS.
@@ -70,7 +70,7 @@ If there are no new bourbon videos, Claude still writes today's file with one sh
 
 ## 7. Text to paste into Grok's daily task
 
-> **The Daily Dram (required):** Follow `redesign/GROK_YOUTUBE.md` every run. Read `redesign/youtube_section.html` fresh. If its first-line date stamp is today (ET), paste its `<section id="dram">` block unchanged between the `industry` and `labels` sections and add the "Daily Dram" nav link; otherwise skip the section and the link. A short "no new videos" file is still valid. Never edit its text, never research YouTube yourself, and never publish anything from the `youtube/admin/` or `youtube/data/` folders. If the section names a bottle, proof, age, score or verdict, skip it and report the sentence. Email only the first paragraph of the section plus a link to `https://bourbon.fairclouds.com/#dram`. Put nothing about it on the page or in the email when it is skipped. Add one line to your run summary: "Dram: used (N channels, N videos)" or "Dram: skipped (reason)".
+> **The Daily Dram (required):** Follow `redesign/GROK_YOUTUBE.md` every run. Read `redesign/youtube_section.html` fresh. If its first-line date stamp is today (ET), paste its `<section id="dram">` block unchanged between the `industry` and `labels` sections and add the "Daily Dram" nav link; otherwise skip the section and the link. A short "no new videos" file is still valid. Never edit its text, never research YouTube yourself, and never publish anything from the `youtube/admin/` or `youtube/data/` folders. Check recap paragraphs only (not video titles): if a recap states a proof, age, score, verdict or a revealed blind-tasting bottle, skip the section and report the sentence. Email only the first paragraph of the section plus a link to `https://bourbon.fairclouds.com/#dram`. Put nothing about it on the page or in the email when it is skipped. Add one line to your run summary: "Dram: used (N channels, N videos)" or "Dram: skipped (reason)".
 
 ---
 
@@ -78,7 +78,7 @@ If there are no new bourbon videos, Claude still writes today's file with one sh
 
 Tell Grok:
 
-> Read `redesign/GROK_YOUTUBE.md`. Do NOT publish or email anything. (1) Confirm you can read `redesign/youtube_section.html` and tell me the date stamp on its first line. (2) Build a trial copy of today's report with the section pasted in as the document says, and save it as `redesign/trial.html`, not as the live report. (3) Tell me whether the freshness check passed, and run the checklist in section 6. (4) Tell me what you would do if the stamp were yesterday's, and what you would do if the section named a bottle's proof.
+> Read `redesign/GROK_YOUTUBE.md`. Do NOT publish or email anything. (1) Confirm you can read `redesign/youtube_section.html` and tell me the date stamp on its first line. (2) Build a trial copy of today's report with the section pasted in as the document says, and save it as `redesign/trial.html`, not as the live report. (3) Tell me whether the freshness check passed, and run the checklist in section 6. (4) Tell me what you would do if the stamp were yesterday's, and what you would do if a recap paragraph stated a bottle's proof.
 
 Then check the trial page, and give Grok the section 7 text to go live.
 
