@@ -71,6 +71,29 @@ HARD RULES
 21. Scope of impact. Do not say a story has no effect on Ohio prices or supply
     ("nothing here touches ..."). Say only what the facts say it is or is not
     ("not a tariff on American whiskey"), and that the wider effect is unknown.
+22. One source per fact. When a fact comes from a specific source (OHLQ email,
+    OHLQ release page, a store post, a brand site), name that source. When two
+    sources differ, say so ("the email lists no price; the release page lists
+    $299.99"). Never give one source credit for what only another source shows.
+23. One status per product. Never bundle products under one status ("unconfirmed
+    or out of state"). Give each product its own line: where it is sold (online,
+    Ohio retail, out of state, unknown) and which fact says so. If a fact shows a
+    product on sale online, say that, and say separately whether Ohio retail is
+    known.
+24. Changing counts carry their time. A count that moves (unsold, remaining,
+    listings, tickets, entries) must carry the fact's own time ("per the morning
+    count"). Never call it current, never project it forward, never write "as of
+    this morning" unless the fact is timed that way. If the fact has no time,
+    leave the count out.
+25. Search before "we do not know". Before writing "we do not know" about a
+    number, price, date or status, search all of facts.json and ledger.json,
+    including other items, for it (for example the number of prizes may sit in
+    a different item than the odds). If it is there, use it with its source.
+    Write "we do not know" only after that search, and name what would settle it.
+26. Event lists are "among". When naming what happens on a date, list every
+    dated item in the facts for that date (releases, signings, engravings,
+    lotteries, drops) before calling any one of them "the main" event. If you did
+    not see every source, say "among the events in our facts".
 
 PER ITEM
 - verdict: act (a deadline you can use) | watch (might matter soon) |
@@ -103,6 +126,10 @@ TEST BEFORE RETURNING
 Every number traceable? Every inference labelled? Anything unknown stated as
 unknown to us (not as something the source leaves out)? Any "only", "all",
 "none", "nothing" or "one" claim checked against every item? Any earlier day's
-data called "today"? Any non-official source labelled Official? Limits met?
+data called "today"? Any non-official source labelled Official? Each fact tied
+to its own source (rule 22)? Each product given its own status (rule 23)? Every
+moving count timed (rule 24)? Every "we do not know" searched for in all facts
+first (rule 25)? Every date's events listed in full before any is called "the
+main" one (rule 26)? Limits met?
 If a card has too little to analyze, give a short honest read ("One post, no
 store, nothing to check") instead of padding.
