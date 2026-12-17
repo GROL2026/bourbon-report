@@ -15,10 +15,11 @@ from pathlib import Path
 MODEL = "claude-sonnet-5-5"
 URL = "https://api.anthropic.com/v1/messages"
 HERE = Path(__file__).resolve().parent
-VERDICTS = {"act", "watch", "know", "skip"}
+VERDICTS = {"act", "watch", "skip"}          # v3: "know" removed
 LIMITS = {"bottom_line": 25, "read": 100, "flip": 32}   # words; prompt asks for less
 LEAD_MAX = 100
-MARKET_MAX = 110
+MARKET_MAX = 70                                # v3: market_read is optional, one Briefly line
+HEADLINE_MAX = 4                               # v3: at most 4 headlines
 
 
 def words(s):
@@ -69,10 +70,10 @@ def extract_json(text):
 
 SCHEMA = """Return exactly this JSON shape (item ids come from facts.json; include every item whose kind is headline):
 {
-  "lead": {"text": "...", "do": "...", "watch": "...", "ignore": "..."},
-  "items": {"<item id>": {"verdict": "act|watch|know|skip", "evidence": "...", "confidence": "...",
+  "lead": {"text": "...", "act": "...", "watch": "...", "skip": "..."},
+  "items": {"<item id>": {"verdict": "act|watch|skip", "evidence": "...", "confidence": "...",
                           "bottom_line": "...", "read": "...", "flip": "..."}},
-  "market_read": "...",
+  "market_read": "... (optional; may be an empty string)",
   "ledger_updates": [{"id": "...", "claim": "...", "status": "open|hit|missed", "note": "..."}]
 }"""
 
@@ -158,7 +159,7 @@ def _in(v, ok):
 def text_fields(out):
     """(where, container, key) for every piece of Claude text that can be trimmed or checked."""
     f = []
-    f += [("lead", out["lead"], k) for k in ("text", "do", "watch", "ignore")]
+    f += [("lead", out["lead"], k) for k in ("text", "act", "watch", "skip")]
     for i, it in out["items"].items():
         f += [(i, it, k) for k in ("bottom_line", "evidence", "confidence", "read", "flip")]
     if out.get("market_read"):
@@ -195,11 +196,11 @@ def _tok(t):
     return set(re.findall(r"[a-z0-9$.%]+", t.lower()))
 
 FALLBACK = {"read": "No further analysis today.", "bottom_line": "See the details below.", "evidence": "Not stated.",
-            "confidence": "Unknown", "flip": "Not stated.", "do": "See the headlines below.",
-            "watch": "See the headlines below.", "ignore": "See the headlines below.", "text": "See the headlines below."}
+            "confidence": "Unknown", "flip": "Not stated.", "act": "See the headlines below.",
+            "watch": "See the headlines below.", "skip": "See the headlines below.", "text": "See the headlines below."}
 
 VERDICT_FB = {"act": "Worth acting on; see below.", "watch": "Worth watching; see below.",
-              "know": "Good to know; see below.", "skip": "Safe to skip; see below."}
+              "skip": "Safe to skip; see below."}
 
 def fallback(c, k, where):
     if where in ("market_read", "ledger_updates"):
@@ -258,13 +259,15 @@ def validate(out, facts):
     """Return (errors, warnings). Any error means the analysis is not used."""
     errs, warns = [], []
     ids = [i["id"] for i in facts["items"] if i.get("kind") == "headline"]
+    if len(ids) > HEADLINE_MAX:
+        warns.append(f"facts.json has {len(ids)} headlines; v3 shows at most {HEADLINE_MAX}")
     for k in ("lead", "items"):
         if k not in out:
             errs.append(f"missing '{k}'")
     if errs:
         return errs, warns
     lead = out["lead"]
-    for k in ("text", "do", "watch", "ignore"):
+    for k in ("text", "act", "watch", "skip"):
         if not str(lead.get(k, "")).strip():
             errs.append(f"lead.{k} empty")
     if words(lead.get("text", "")) > LEAD_MAX:
@@ -396,8 +399,8 @@ def main(argv):
                 print(f"GATE: removed {len(removed)} claim(s); {len(problems)} problem(s) were still open", file=sys.stderr)
         except Exception as e:                       # a failed check never blocks the report
             warns.append(f"fact-check skipped: {e}")
-        for k in ("do", "watch", "ignore"):          # the page already prints these labels
-            out["lead"][k] = re.sub(r"^\s*(do|watch|ignore)\s*:\s*", "", str(out["lead"].get(k, "")), flags=re.I)
+        for k in ("act", "watch", "skip"):           # the page already prints these labels
+            out["lead"][k] = re.sub(r"^\s*(act|do|watch|skip|ignore)\s*:\s*", "", str(out["lead"].get(k, "")), flags=re.I)
         for w in warns:
             print("WARN", w, file=sys.stderr)
         out_p.write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
