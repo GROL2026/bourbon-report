@@ -27,12 +27,12 @@
 > Grok, the trial worked. From now on, replace the old "Layout (required)" paragraph in the daily task with the text below. Everything else in the daily task stays.
 >
 > **Analysis and layout (required):** Do all research, sourcing and accuracy checks exactly as before. Then:
-> 1. Write `redesign/facts.json` and update `redesign/ledger.json`, following section 4 of `redesign/ANALYST_HANDOFF.md`. Put every fact you would print into `facts.json`, with its real URL and source type. List earlier mentions in `prior_mentions` (last 14 days).
+> 1. Write `redesign/facts.json` and update `redesign/ledger.json`, following section 4 of `redesign/ANALYST_HANDOFF.md`. Put every fact you would print into `facts.json`, with its real URL and source type. List earlier mentions in `prior_mentions` (last 14 days). Claude can only use what is in `facts.json`, so put in everything you found: every price, date, prize count and every event for each date (releases, signings, engravings, lotteries, drops). Give each fact its own source link. If two sources differ (for example an email with no price and a release page with one), record them as two facts. Time-stamp every count that changes (unsold, remaining, entries) with the time you read it. For each product, record where it is sold (online, Ohio retail, out of state, unknown) and the source.
 > 2. Run: `python3 redesign/analyze.py redesign/facts.json redesign/ledger.json redesign/analysis.json`
-> 3. If it exits 0, run the second check on `redesign/analysis.json` (the "SECOND CHECK" section at the bottom of `redesign/TELL_GROK.md`): `python3 redesign/analyze.py claims redesign/analysis.json redesign/claims.json`, check every sentence against `facts.json` and write `redesign/verdicts.json`, then `python3 redesign/analyze.py apply redesign/analysis.json redesign/verdicts.json`.
-> 4. If both steps finish, build the HTML from `redesign/report-template-v2.html`. Copy Claude's text from `analysis.json` word for word into the matching blocks (today in brief, each headline's verdict, bottom line, read and "this changes if", and the price outlook). Apply `ledger_updates` to `ledger.json` and draw the Rumor ledger from it. Email each headline's bottom line and read under its title. Put nothing about the checks in the email or on the report page.
+> 3. If it exits 0, run the second check on `redesign/analysis.json` (the "SECOND CHECK" section at the bottom of `redesign/TELL_GROK.md`), including its revise round.
+> 4. If the second check finishes, build the HTML from `redesign/report-template-v2.html`. Copy Claude's text from `analysis.json` word for word into the matching blocks (today in brief, each headline's verdict, bottom line, read and "this changes if", and the price outlook). Apply `ledger_updates` to `ledger.json` and draw the Rumor ledger from it. Email each headline's bottom line and read under its title. Put nothing about the checks in the email or on the report page.
 > 5. If `analyze.py` exits with any other code, or the second check cannot be completed, build from the v1 template with your usual "Why it matters" boxes, and say nothing about it on the page. Never publish Claude's text that has not passed the second check. The report must still go out on time.
-> 6. Admin page: keep building `admin.html` exactly as you do now. Add one card to it, "Where Claude and Grok disagreed". After the second check, run `python3 redesign/admin_page.py --mode new --analyze-exit 0` (or `--mode fallback --analyze-exit N` when you used the v1 layout). It writes `redesign/admin_disagreements.html`. Insert that card into `admin.html` right before the "Report sections" card, replacing any older card with `id="claude-grok-disagreements"`. Put nothing about the checks in the email or on the report page. Do not commit `claims.json`, `verdicts.json` or `redesign/admin_disagreements.html`.
+> 6. Admin page: keep building `admin.html` exactly as you do now. Add one card to it, "Where Claude and Grok disagreed". After the second check, run `python3 redesign/admin_page.py --mode new --analyze-exit 0` (or `--mode fallback --analyze-exit N` when you used the v1 layout). It writes `redesign/admin_disagreements.html`. Insert that card into `admin.html` right before the "Report sections" card, replacing any older card with `id="claude-grok-disagreements"`. Put nothing about the checks in the email or on the report page. Do not commit `claims.json`, `verdicts.json`, `analysis_before_revise.json`, `facts_revised.json` or `redesign/admin_disagreements.html`.
 > 7. Your friendly opening line stays yours. Keep it a greeting and a tone-setter: no prices, dates, counts, store names, rumors or other bourbon facts in it, because nobody checks it. It goes above "Today in brief" on the page and at the top of the email, as it does now.
 > 8. Never write, edit or shorten Claude's analysis text, and never print or commit the API key. Follow every other rule in `GROK_INSTRUCTIONS.md` (first names only, `@fairclouds.com` addresses only, real URLs only, `unknown` for anything unpublished, `&amp;`, closed tags, no external assets), using the section ids and headline changes in `ANALYST_HANDOFF.md` section 3. Run the checklist before publishing. Publish to the same place and filename as before.
 
@@ -47,12 +47,20 @@
 
 ## SECOND CHECK (Grok verifies Claude) — add to the daily run after analyze.py exits 0
 
-1. `python3 redesign/analyze.py claims analysis.json claims.json`
-2. Check EVERY sentence in claims.json against facts.json (and the source pages if needed). Write verdicts.json:
-   `[{"id":"c0","ok":true},{"id":"c7","ok":false,"reason":"one short line"}]`
-   Mark ok:false when a sentence states anything the facts do not support: a count, price, date, name, who said it,
-   what a list does or does not contain, or what something costs. Mark ok:true only when you can point to the fact.
-   Opinions labelled "my view" or "likely" are ok if the facts they rest on are right. When unsure, mark false.
-   Do not rewrite sentences.
-3. `python3 redesign/analyze.py apply analysis.json verdicts.json` (deletes the false ones; prints a GATE2 line).
-4. Build the HTML from the updated analysis.json. Put nothing about the checks in the email or on the page; mention the GATE and GATE2 results only in your own run summary to Wayne.
+1. `python3 redesign/analyze.py claims redesign/analysis.json redesign/claims.json`
+2. Check EVERY sentence in claims.json against facts.json AND the source pages. Write verdicts.json:
+   `[{"id":"c0","ok":true},
+     {"id":"c7","ok":false,"kind":"wrong","reason":"one short line","correct_fact":"the right fact","source_url":"link that shows it"},
+     {"id":"c9","ok":false,"kind":"incomplete","reason":"what is left out","correct_fact":"the missing fact","source_url":"link"},
+     {"id":"c12","ok":false,"kind":"cannot_verify","reason":"what you checked"}]`
+   - `ok:true` only when you can point to the fact that supports the sentence. Opinions labelled "my view" or "likely" are ok if the facts they rest on are right.
+   - `kind` is `wrong` (a fact contradicts it), `incomplete` (true but leaves something out, for example "the only event" when there is another) or `cannot_verify` (you could not confirm it; say what you checked).
+   - For `wrong` and `incomplete`, give `correct_fact` and `source_url`. An objection with no link is treated as cannot_verify.
+   - Do not object to a sentence just because it is not in facts.json. If you know it from a source page, give the fact and link.
+   - Do not rewrite the sentence. Claude rewrites it.
+3. `python3 redesign/revise.py redesign/facts.json redesign/analysis.json redesign/verdicts.json`
+   - Exit 0: Claude rewrote the objected sentences. Go to step 4.
+   - Exit 1: nothing was changed. Go to step 5 with the same verdicts.json.
+4. Run steps 1 and 2 once more on the revised `analysis.json` (new claims.json, new verdicts.json). Do not run revise again.
+5. `python3 redesign/analyze.py apply redesign/analysis.json redesign/verdicts.json` (deletes any sentence still marked false; prints a GATE2 line).
+6. Build the HTML from the updated analysis.json. Put nothing about the checks in the email or on the page; mention the GATE, GATE2 and REVISE results only in your own run summary to Wayne.
