@@ -1,3 +1,3 @@
-# Latest admin report
+# The Daily Dram admin report, 2026-12-17
 
-The latest run is `youtube/admin/2026-12-16.md` (Dec 16, 2026). 10 videos from 8 bourbon channels qualified.
+See youtube/admin/2026-12-17.md for the full report (identical content). Summary: 8 qualifying videos across 6 bourbon channels (SLB Drinks, Bourbon Junkies, It's Bourbon Night, The Bourbon Note, This is My Bourbon Podcast, Tortured Bourbon), plus one duplicate podcast upload.
