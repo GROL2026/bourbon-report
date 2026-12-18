@@ -38,7 +38,7 @@ The values below are examples of the format only, not facts.
       "bottles": [
         {"name": "Stagg", "batch": "26E"},
         {"name": "Colonel E.H. Taylor Small Batch", "batch": null},
-        {"name": "Blanton's Single Barrel", "batch": null}
+        {"name": "Blanton's", "batch": null}
       ],
       "source_type": "photo",
       "source_url": "https://...",
