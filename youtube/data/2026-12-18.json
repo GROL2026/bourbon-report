@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-18",
+  "window_hours": 48,
+  "channels": [
+    {"name": "SLB Drinks", "handle": "@slbdrinks", "url": "https://www.youtube.com/@slbdrinks", "subs": "202K", "rank": 1, "category": "bourbon"},
+    {"name": "It's Bourbon Night", "handle": "@ItsBourbonNight", "url": "https://www.youtube.com/@ItsBourbonNight", "subs": "115K", "rank": 2, "category": "bourbon"},
+    {"name": "The Scotchy Bourbon Boys", "handle": "@TinyOfTheScotchyBourbonBoys", "url": "https://www.youtube.com/@TinyOfTheScotchyBourbonBoys", "subs": "77.4K", "rank": 3, "category": "bourbon (borderline, whiskey podcast)"},
+    {"name": "My Bourbon Journey", "handle": "@mybourbonjourney", "url": "https://www.youtube.com/@mybourbonjourney", "subs": "16.5K", "rank": 4, "category": "bourbon"},
+    {"name": "The Bourbon Note", "handle": "@TheBourbonNote", "url": "https://www.youtube.com/@TheBourbonNote", "subs": "8.24K", "rank": 5, "category": "bourbon"},
+    {"name": "Bourbon Bytes", "handle": "@BourbonBytes", "url": "https://www.youtube.com/@BourbonBytes", "subs": "4.13K", "rank": 6, "category": "bourbon"},
+    {"name": "Spirited Reviews", "handle": "@SpiritedReviews", "url": "https://www.youtube.com/@SpiritedReviews", "subs": "1.83K", "rank": 7, "category": "bourbon"},
+    {"name": "Bourbon Lens", "handle": "@bourbonlens", "url": "https://www.youtube.com/@bourbonlens", "subs": "651", "rank": 8, "category": "bourbon"},
+    {"name": "Mixx Tank", "handle": "@MixxTankProductions", "url": "https://www.youtube.com/@MixxTankProductions", "subs": "69.6K", "rank": null, "category": "broader whiskey"},
+    {"name": "Flaviar", "handle": "@Flaviar", "url": "https://www.youtube.com/@Flaviar", "subs": "33.9K", "rank": null, "category": "broader whiskey"},
+    {"name": "Whiskey Vault", "handle": "@WhiskeyVault", "url": "https://www.youtube.com/@WhiskeyVault", "subs": "445K", "rank": null, "category": "broader whiskey"}
+  ],
+  "videos": [
+    {"id": "2QBOhjTV4YI", "channel": "@slbdrinks", "url": "https://www.youtube.com/watch?v=2QBOhjTV4YI", "publishDate": "2026-12-16T05:00:18-08:00", "titles": ["The TOP 5 Bourbons of 2026, Revealed!", "The 5 Best Bourbons of 2026, RANKED"], "results": "Top 5 non-allocated: #1 MGP 10-year (~$89.99), #2 Elijah Craig Barrel Proof H-40 (124.4 proof, 12y8m), #3 not captured, #4 Short Barrel Sasquatch SB4, #5 Barrel Cigar Blend"},
+    {"id": "xboG5emV7oA", "channel": "@ItsBourbonNight", "url": "https://www.youtube.com/watch?v=xboG5emV7oA", "publishDate": "2026-12-16T13:00:22-08:00", "titles": ["Have We Had This Bourbon Before? Day 16 of the Whiskey Tour of America"], "results": "Laws Whiskey House Four Grain Straight Bourbon, 95 proof, 60/20/10/10; liked it"},
+    {"id": "dUn4iFxboOU", "channel": "@ItsBourbonNight", "url": "https://www.youtube.com/watch?v=dUn4iFxboOU", "publishDate": "2026-12-17T13:00:09-08:00", "titles": ["Day 17 May Be The Best Of The Calendar! The Whiskey Tour of America"], "results": "Garbled 'Brothers of the Leaf' (verify), toasted French oak finish, 112 proof; loved it"},
+    {"id": "Q6lHcsFUBb8", "channel": "@TinyOfTheScotchyBourbonBoys", "url": "https://www.youtube.com/watch?v=Q6lHcsFUBb8", "publishDate": "2026-12-16T15:35:20-08:00", "titles": ["I Finally Revisited Wild Turkey 101 After 44 Years Plus Deep Fried Turkey Tips & Happy Thanksgiving"], "results": "No transcript; description only; Wild Turkey 101"},
+    {"id": "DBv88ZU6zzY", "channel": "@mybourbonjourney", "url": "https://www.youtube.com/watch?v=DBv88ZU6zzY", "publishDate": "2026-12-17T16:00:33-08:00", "titles": ["10AC Whiskey WHY The Whiskey HYPE Is Real!"], "results": "10AC Life of Reilly wheated bourbon 129 proof and straight rye 129 proof; both praised"},
+    {"id": "Niv2hnMsXD4", "channel": "@TheBourbonNote", "url": "https://www.youtube.com/watch?v=Niv2hnMsXD4", "publishDate": "2026-12-17T03:53:04-08:00", "titles": ["Worth the upgrade? Willett cask strength! Is this bourbon worth the money?"], "results": "Willett Pot Still vs Cask Strength (118.8 proof); no on both"},
+    {"id": "b6rzvasdqh8", "channel": "@BourbonBytes", "url": "https://www.youtube.com/watch?v=b6rzvasdqh8", "publishDate": "2026-12-17T04:11:31-08:00", "titles": ["Goose Island Bourbon County Stout 2026 Review | Ending the Year with a Beer!"], "results": "Beer review 6.5/10; news: Buffalo Trace Old Fashioned Mountain Corn"},
+    {"id": "RHT3TQXH1II", "channel": "@SpiritedReviews", "url": "https://www.youtube.com/watch?v=RHT3TQXH1II", "publishDate": "2026-12-16T11:00:03-08:00", "titles": ["Old Forester Tribute 2026 | A Collector's Dream or A Rip-off??"], "results": "Old Forester Tribute 12yr 115 proof $300; praised; one score 8.8"},
+    {"id": "ast9RoySYkQ", "channel": "@SpiritedReviews", "url": "https://www.youtube.com/watch?v=ast9RoySYkQ", "publishDate": "2026-12-17T11:00:33-08:00", "titles": ["Elijah Craig Barrel Proof H-40 | Our Honest Assessment"], "results": "About 6.2 scores, pass"},
+    {"id": "wwYTxlKTG7M", "channel": "@bourbonlens", "url": "https://www.youtube.com/watch?v=wwYTxlKTG7M", "publishDate": "2026-12-17T04:15:17-08:00", "titles": ["Bourbon Proof vs. Age: Is Older or Higher Proof Worth More? | Bourbon Basics Ep. 4"], "results": "Discussion; start with 4-year 100-proof bottled-in-bond"}
+  ],
+  "hosts": {"@slbdrinks": ["Trenton", "dad (unconfirmed)"], "@ItsBourbonNight": ["Chad", "Chad"], "@TheBourbonNote": ["Ben"], "@BourbonBytes": ["Clifton"], "@SpiritedReviews": ["Randy", "Norm", "Zach"], "@bourbonlens": ["Jake Lewellen", "John"]},
+  "links_crawl_targets": {
+    "@slbdrinks": ["https://patreon.com/slbdrinks", "https://slbdrinks.com", "https://instagram.com/slbdrinks", "https://www.facebook.com/slbdrinks"],
+    "@ItsBourbonNight": ["https://www.patreon.com/itsbourbonnight", "https://www.whiskeyambitions.com"],
+    "@TheBourbonNote": ["https://www.patreon.com/theBourbonNote", "https://thebourbonnote.creator-spring.com/"],
+    "@TinyOfTheScotchyBourbonBoys": ["https://www.scotchybourbonboys.com"],
+    "@BourbonBytes": ["https://bourbonbytes.com"],
+    "@bourbonlens": ["https://patreon.com/bourlands"]
+  }
+}
