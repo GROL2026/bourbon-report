@@ -17,8 +17,8 @@ EV_TYPES = {"ohlq_release", "lottery", "raffle", "store_event", "distillery_rele
 YNU = {"yes", "no", "unknown"}
 STATUS = {"official", "unconfirmed"}
 IN_OHIO = {"on_shelves", "coming_soon", "ohio_exclusive", "ohio_distillery", "no", "unknown"}
-PRICE_TYPES = {"OHLQ", "MSRP", "Distillery shop", None}
-PRICE_KINDS = {"ohlq_list", "ohlq_markdown", "msrp", "secondary_sale", "auction_bid"}
+PRICE_TYPES = {"OHLQ", "MSRP", "Distillery shop", "Retail", None}
+PRICE_KINDS = {"ohlq_list", "ohlq_markdown", "msrp", "retail", "secondary_sale", "auction_bid"}
 SECTIONS = ["sightings", "events", "new_releases", "label_filings", "prices", "rumors"]
 TOP = {"schema", "report_date", "generated_et", "featured_expression", "missing", *SECTIONS}
 
@@ -138,9 +138,9 @@ def main(path):
 
     for i, r in enumerate(d["new_releases"]):
         w = f"new_releases[{i}]"
-        if not keys(w, r, {"producer", "name", "proof", "age_years", "size_ml", "style", "price", "price_type", "release_date", "in_ohio", "source_url"}):
+        if not keys(w, r, {"producer", "name", "proof", "age_years", "size_ml", "batch", "style", "price", "price_type", "release_date", "in_ohio", "source_url"}):
             continue
-        text(w, r, "producer", required=False); text(w, r, "name"); text(w, r, "style", required=False)
+        text(w, r, "producer", required=False); text(w, r, "name"); text(w, r, "style", required=False); text(w, r, "batch", required=False)
         num(w, r, "proof", 80, 160); num(w, r, "age_years", 1, 50); num(w, r, "size_ml", 50, 3000); num(w, r, "price", 1, 50000)
         pick(w, r, "price_type", PRICE_TYPES)
         if (r.get("price") is None) != (r.get("price_type") is None):

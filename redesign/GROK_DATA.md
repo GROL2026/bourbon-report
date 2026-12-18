@@ -1,6 +1,6 @@
 # Daily data file: instructions for Grok
 
-**Version 1.0 · added Dec 2026**
+**Version 1.1 · Dec 2026** (1.1: name rule tightened, `batch` on new releases, `retail` price kind)
 
 Each run, besides the HTML page and the email, write one JSON file with the facts the report already prints. The collection app (collection.fairclouds.com) reads this file to tell Wayne and Kerri when a bottle on their wishlist was seen, released or put in a lottery.
 
@@ -66,6 +66,7 @@ The values below are examples of the format only, not facts.
       "proof": 125.0,
       "age_years": null,
       "size_ml": 750,
+      "batch": null,
       "style": "Wheated",
       "price": 39.99,
       "price_type": "OHLQ",
@@ -90,19 +91,23 @@ The values below are examples of the format only, not facts.
 
 ### Field rules
 
-- **Bottle names: full name as printed on the label**, not the page's short chip text. `EHT Small Batch` on the page becomes `Colonel E.H. Taylor Small Batch` in the file; `Weller SR` becomes `W.L. Weller Special Reserve`; `Eagle Rare 10` becomes `Eagle Rare 10 Year`. If you don't know the full name, use the words the source used. Put a batch or barrel code in `batch`, not in the name.
+- **Bottle names: full name as printed on the label**, not the page's short chip text, everywhere in the file (sightings, `events.bottles`, new releases, prices). Expand a short name **only when it always means one product**: `EHT Small Batch` becomes `Colonel E.H. Taylor Small Batch`; `Weller SR` becomes `W.L. Weller Special Reserve`; `Pappy 23` becomes `Pappy Van Winkle's Family Reserve 23 Year`.
+- **Never add a detail the source didn't state.** If a short name could mean more than one product, keep the source's words: `Blanton's` stays `Blanton's` (it could be Original Single Barrel, Gold or Straight from the Barrel); `Eagle Rare` with no age stays `Eagle Rare`. Do not borrow a detail from another item or headline. The collection app does the matching.
+- Put a batch or barrel code in `batch` (sightings and new releases), not in the name.
 - **Unknown = `null`.** Never guess a price, proof, date, time or code. Same "unknown" policy as the page.
 - **Numbers are numbers** (`39.99`, not `"$39.99"`). Proof is proof, not ABV.
 - **Dates** are `YYYY-MM-DD`. **Times** are Eastern: `seen_at` and `generated_et` as full timestamps with the offset, `time_et` as `HH:MM` (24-hour).
 - **Every row has a real `source_url`**, the same link the page uses. No row without one.
+- **`carried_over`**: `true` only when the page marks the sighting as carried over; otherwise `false`.
+- **Sighting times** with only a weekday on the page: use the most recent date with that weekday, Eastern time.
 - **`region`**: one of `Northeast`, `Central`, `Southwest`, `Northwest`, `Southeast`, `Out of state`, `Statewide`.
 - **`source_type`** (sightings): `photo`, `stock_flag` (Bottle Hunt Ohio or OHLQ inventory flag), `post` (someone's written report), `other`.
 - **No people.** Do not put posters' names, handles or quotes in the file. Store names are fine.
 - **`events.type`**: `ohlq_release`, `lottery`, `raffle`, `store_event`, `distillery_release`, `other`. `deadline` is when entry closes (full timestamp), or `null`.
 - **`ohio_eligible`**: `yes`, `no`, `unknown`. **`status`**: `official` or `unconfirmed`.
 - **`in_ohio`**: `on_shelves`, `coming_soon`, `ohio_exclusive`, `ohio_distillery`, `no`, `unknown`.
-- **`price_type`**: `OHLQ`, `MSRP`, `Distillery shop`, or `null` when the price is unknown.
-- **`prices.kind`**: `ohlq_list`, `ohlq_markdown`, `msrp`, `secondary_sale`, `auction_bid`. Label auction bids as `auction_bid`, never as a sale.
+- **`price_type`**: `OHLQ`, `MSRP`, `Distillery shop`, `Retail`, or `null` when the price is unknown.
+- **`prices.kind`**: `ohlq_list`, `ohlq_markdown`, `msrp`, `retail` (a store's shelf price), `secondary_sale`, `auction_bid`. Label auction bids as `auction_bid`, never as a sale. If the page doesn't say which kind a price is, leave the price out.
 - **`rumors`**: only `open` rows from the Rumor ledger, same `id` and words.
 - **`featured_expression`**: on days the Weekly Featured Expression runs, `{"name": "...", "date": "YYYY-MM-DD", "url": "https://bourbon.fairclouds.com/#..."}`. Otherwise `null`.
 - **`missing`**: names of any part you could not fill today because the source was down (for example `["sightings"]`). An empty list means everything was checked. An empty array with nothing in `missing` means "checked, nothing found".
@@ -128,7 +133,7 @@ The values below are examples of the format only, not facts.
 
 ## 5. Text to paste into Grok's daily task
 
-> **Data file (required, after the report is published and emailed):** Follow `redesign/GROK_DATA.md` every run. Do this step last, only after the report is published and the email is sent. From the published page only (no new research), write `data/today.json` in the schema in section 2: sightings with full bottle names as on the label, events (releases, lotteries, raffles), new releases, label filings, prices, open rumors, and the featured expression on Wednesdays. Unknown values are `null`; every row has its real source link; no people's names or handles. Run `python3 redesign/check_data.py data/today.json`. If it passes, copy it to `data/YYYY-MM-DD.json` and commit only those two files in a separate commit named "Data YYYY-MM-DD". If it fails twice, commit nothing. Never change the report, the email, `index.html`, `admin.html`, the archive or any template for this step. Add one line to your run summary: "Data: written (counts)" or "Data: not written (reason)".
+> **Data file (required, after the report is published and emailed):** Follow `redesign/GROK_DATA.md` every run. Do this step last, only after the report is published and the email is sent. From the published page only (no new research), write `data/today.json` in the schema in section 2: full bottle names as on the label everywhere (expand a short name only when it always means one product; never add an age, expression or other detail the source didn't state), sightings, events (releases, lotteries, raffles), new releases, label filings, prices, open rumors, and the featured expression on Wednesdays. Unknown values are `null`; every row has its real source link; no people's names or handles. Run `python3 redesign/check_data.py data/today.json`. If it passes, copy it to `data/YYYY-MM-DD.json` and commit only those two files in a separate commit named "Data YYYY-MM-DD". If it fails twice, commit nothing. Never change the report, the email, `index.html`, `admin.html`, the archive or any template for this step. Add one line to your run summary: "Data: written (counts)" or "Data: not written (reason)".
 
 ## 6. Trial (once, before going live)
 
