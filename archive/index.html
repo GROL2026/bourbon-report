@@ -1,18 +1,15 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-
 <title>Bourbon Report – Past reports</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="The daily Ohio bourbon report: where to look today, this week's dates, new releases and the news that matters.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@500&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 
 <style>
-/* Layout: phone = one column with a sticky label band on top.
-   Computer (1000px+) = label band becomes a left sidebar, cards spread into 2–3 columns. */
 :root{
   --bg:#f3f3ef; --surface:#ffffff; --ink:#1e1a15; --muted:#675f55; --line:#e1ddd5;
   --amber:#9c540a; --amber-soft:#f5e6d1;
@@ -22,6 +19,7 @@
   --display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
   --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --fs:16px; --fs-sm:14px;
   color-scheme:light;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
@@ -38,202 +36,174 @@
   --warn:#f2907f; --warn-soft:#3a1d18; color-scheme:dark}
 
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--body)}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.5 var(--body)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--head-bg)}
 a{color:var(--amber);overflow-wrap:anywhere}
-.wrap{width:100%;max-width:720px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+p{margin:0 0 10px}
+ul{margin:0 0 10px;padding-left:20px}
+li{margin:4px 0}
 
-/* Header band (phone) */
+/* Two text sizes besides headings */
+.s,.note,.meta,.legend,.sub,.by,.src,.sec-head span,.tag,.chip,.spec,.maker,.lbl,.rel-foot,.when,time,.read-h,.region-h span,.cat,summary.more-s,.jump summary,.jump a,.side a,.brand .date,footer{font-size:var(--fs-sm)}
+
+/* Sticky header (title + date + one Jump-to menu) */
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--head-bg);color:var(--head-ink)}
-header .wrap{padding-block:10px 0}
-.brand{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
-.brand h1{font:700 1.6rem/1 var(--display);letter-spacing:.04em;text-transform:uppercase;margin:0}
-.brand .date{font:500 .78rem var(--mono);color:var(--head-muted);white-space:nowrap;text-transform:uppercase}
-nav{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
-nav::-webkit-scrollbar{display:none}
-nav a{flex:none;font:600 .85rem var(--body);color:var(--head-ink);text-decoration:none;border:1px solid var(--head-line);border-radius:999px;padding:5px 12px}
-nav a:hover{background:var(--head-hover)}
-.side-extra{display:none}
-a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.bar{display:flex;align-items:center;gap:12px;max-width:752px;margin:0 auto;padding:10px max(16px,env(safe-area-inset-left,0px))}
+.brand{flex:1;display:flex;align-items:baseline;gap:10px;min-width:0}
+.brand h1{font:700 1.5rem/1 var(--display);letter-spacing:.04em;text-transform:uppercase;margin:0;white-space:nowrap}
+.brand .date{font-family:var(--mono);font-weight:500;color:var(--head-muted);text-transform:uppercase;white-space:nowrap}
+.jump{position:relative}
+.jump summary{list-style:none;cursor:pointer;font-weight:600;color:var(--head-ink);border:1px solid var(--head-line);border-radius:999px;padding:5px 14px;white-space:nowrap}
+.jump summary::-webkit-details-marker{display:none}
+.jump summary::after{content:" ▾"}
+.jump[open] summary{background:var(--head-hover)}
+.jump nav{position:absolute;right:0;top:calc(100% + 8px);width:230px;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px #0004;padding:6px}
+.jump nav a{display:block;padding:9px 12px;border-radius:6px;color:var(--ink);text-decoration:none;font-weight:600}
+.jump nav a:hover{background:var(--amber-soft)}
 
-main .wrap{padding-block:16px 40px;display:flex;flex-direction:column;gap:30px}
-.meta{font-size:.85rem;color:var(--muted);margin:0}
-.tools{display:flex;gap:8px;flex-wrap:wrap}
-.tools button{font:600 .8rem var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer}
+/* Page: one column; sidebar only on wide screens (flex, not grid) */
+.page{display:flex;justify-content:center;gap:32px;padding:0 max(16px,env(safe-area-inset-left,0px))}
+.side{display:none}
+main{width:100%;max-width:720px;min-width:0;padding-bottom:32px}
+@media (min-width:1000px){
+  .jump{display:none}
+  .bar{max-width:994px}
+  .side{display:block;flex:0 0 210px;position:sticky;top:72px;align-self:flex-start;padding-top:24px}
+  .side b{display:block;font-weight:700;font-size:var(--fs-sm);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:8px}
+  .side a{display:block;padding:6px 10px;border-left:3px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600}
+  .side a:hover{border-color:var(--amber);color:var(--amber)}
+}
 
-/* Today card */
-.today{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
-.today h2{margin:0 0 12px}
-.today ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
-.today li{display:grid;grid-template-columns:66px minmax(0,1fr);gap:10px;align-items:start}
-.when{font:500 .72rem/1.3 var(--mono);text-transform:uppercase;background:var(--amber-soft);color:var(--amber);border-radius:6px;padding:4px 6px;text-align:center}
-.when.urgent{background:var(--warn-soft);color:var(--warn)}
-.counts{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
-.counts b{color:var(--ink);font-variant-numeric:tabular-nums}
+/* Top of page */
+.meta{color:var(--muted);margin:18px 0 6px}
+.greet{margin:0 0 8px}
 
 /* Sections */
-section{scroll-margin-top:112px;display:flex;flex-direction:column;gap:10px;min-width:0}
-h2{font:700 1.35rem/1.1 var(--display);letter-spacing:.03em;text-transform:uppercase;margin:0;text-wrap:balance}
-h3{font:700 .95rem var(--display);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:8px 0 0}
-.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.sec-head span{font-size:.8rem;color:var(--muted)}
-.note{font-size:.85rem;color:var(--muted);font-style:italic;margin:0}
+section{margin:28px 0 0;scroll-margin-top:64px}
+section > h2, .sec-head h2{font:700 1.6rem/1.1 var(--display);letter-spacing:.02em;text-transform:uppercase;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--amber);color:var(--ink)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;border-bottom:2px solid var(--amber);margin:0 0 10px;padding-bottom:6px}
+.sec-head h2{border:0;margin:0;padding:0}
+.sec-head span{color:var(--muted)}
+h3{font:700 1.2rem/1.2 var(--display);letter-spacing:.02em;text-transform:uppercase;margin:18px 0 8px;color:var(--ink)}
+#look section{margin:0}
+#look section .sec-head h2{font:700 1.2rem/1.2 var(--display)}
+#look section .sec-head{border-bottom:1px solid var(--line)}
+.note{color:var(--muted)}
+.card,.box{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin:0 0 10px}
+.read{background:var(--amber-soft);border-radius:8px;padding:10px 12px;margin:0 0 10px}
+.read p:last-child{margin-bottom:0}
 
-/* Pills & chips */
-.pill{display:inline-block;font:700 .64rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;border-radius:4px;padding:4px 6px;vertical-align:2px;white-space:nowrap}
-.pill.new{background:var(--new-soft);color:var(--new)}
-.pill.old{background:var(--old-soft);color:var(--old)}
-.pill.rumor{background:var(--warn-soft);color:var(--warn)}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{font-size:.82rem;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
-.spec{font:500 .74rem var(--mono);color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:2px 6px;text-transform:uppercase}
-.spec.proof{color:var(--amber);border-color:var(--amber)}
+/* Folds (all closed by default) */
+details > summary{cursor:pointer}
+details.card > summary{list-style:none;padding:10px 12px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 12px}
+details.card > summary::-webkit-details-marker{display:none}
+details.card > summary .title{font-weight:700}
+details.card > summary .sub{color:var(--muted)}
+details.card .body{padding:0 12px 10px}
+.list{display:block}
+.list.two{display:block}
+details.fold{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin:10px 0 0}
+details.fold > summary{padding:10px 12px;font-weight:700}
+details.fold > .in{padding:0 12px 10px}
 
-/* Lists & grids */
-.list{display:flex;flex-direction:column;gap:8px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px;align-items:start}
-.regions{display:flex;flex-direction:column;gap:12px}
+/* Tags */
+.tag{display:inline-block;font-weight:700;letter-spacing:.04em;line-height:1.2;padding:2px 7px;border-radius:4px;vertical-align:1px;margin-right:4px;white-space:nowrap}
+.tag.new{background:var(--new-soft);color:var(--new)}
+.tag.act{background:var(--amber);color:#fff}
+.tag.watch{background:var(--amber-soft);color:var(--amber)}
+.tag.skip{background:var(--old-soft);color:var(--old)}
+.tag.unc{background:var(--warn-soft);color:var(--warn)}
+.tag.open{background:var(--amber-soft);color:var(--amber)}
+.tag.hit{background:var(--new-soft);color:var(--new)}
+.tag.missed{background:var(--warn-soft);color:var(--warn)}
 
-/* Collapsible cards */
-details.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;min-width:0}
-details.card>summary{list-style:none;cursor:pointer;padding:12px 40px 12px 14px;position:relative}
-details.card>summary::-webkit-details-marker{display:none}
-details.card>summary::after{content:"";position:absolute;right:16px;top:20px;width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .15s}
-details.card[open]>summary::after{transform:rotate(-135deg);top:24px}
-.card .title{font-weight:700;line-height:1.3}
-.card .sub{font-size:.88rem;color:var(--muted);margin-top:3px}
-.card .body{padding:0 14px 14px;display:flex;flex-direction:column;gap:10px;font-size:.95rem}
-.card .body p{margin:0}
-.card .body ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
-.why{background:var(--amber-soft);border-radius:8px;padding:10px 12px}
-.why b{color:var(--amber)}
-.src{font-size:.8rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px}
-.src::before{content:"Sources";font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:.7rem;align-self:center}
+/* 1. Today in brief */
+.legend{color:var(--muted);margin:0 0 10px}
+.aws{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.aws > div{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.aws .tag{flex:none;min-width:62px;text-align:center;margin-top:2px}
 
-/* Release cards */
-.rel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;min-width:0}
-.rel-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
-.rel-top>div:first-child{min-width:0}
-.rel .maker{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
-.rel .name{font-weight:700;line-height:1.25}
-.price{text-align:right;flex:none}
-.price .amt{font:700 1.15rem/1 var(--display);font-variant-numeric:tabular-nums}
-.price .lbl{font-size:.66rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-top:2px}
-.rel .desc{font-size:.88rem;margin:0}
-.rel-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;font-size:.84rem;color:var(--muted);border-top:1px solid var(--line);padding-top:8px}
-.oh-yes{color:var(--new);font-weight:600}
-.oh-no,.oh-unk{color:var(--muted)}
-.rel .src{border:0}
+/* 2. Where to look today: sightings grid (grid #1) */
+.regions{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px}
+.region{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.region-h{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:4px;margin-bottom:6px}
+.region-h span{color:var(--muted)}
+.stop{padding:6px 0;border-bottom:1px dashed var(--line)}
+.stop:last-child{border-bottom:0}
+.stop-h{display:flex;justify-content:space-between;gap:8px}
+.stop-h time{color:var(--muted);white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0}
+.stop .chips{display:block;margin:0}
+.stop .chip{background:none;padding:0;border-radius:0;font-size:var(--fs)}
+.stop .chip:not(:last-child)::after{content:", "}
+.chip,.spec{background:var(--old-soft);border-radius:4px;padding:1px 7px}
+.by{color:var(--muted)}
 
-/* Sightings */
-.region{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.region-h{display:flex;justify-content:space-between;align-items:baseline;padding:10px 14px;background:var(--amber-soft)}
-.region-h b{font:700 1rem var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--amber)}
-.region-h span{font-size:.8rem;color:var(--muted)}
-.stop{padding:10px 14px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
-.region-h+.stop{border-top:0}
-.stop-h{display:flex;justify-content:space-between;gap:10px}
-.stop-h b{line-height:1.3}
-.stop-h time{font:500 .72rem var(--mono);color:var(--muted);white-space:nowrap;text-transform:uppercase}
-.stop .by{font-size:.78rem;color:var(--muted)}
-.stop.empty{color:var(--muted);font-size:.9rem}
+/* 3. This week */
+.days{list-style:none;padding:0;margin:0}
+.days li{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);margin:0}
+.days li:last-child{border-bottom:0}
+.when{flex:none;width:52px;font-family:var(--mono);font-weight:500;color:var(--muted);text-transform:uppercase;line-height:1.25}
+.when.today{color:var(--warn)}
+.days .what > span{display:block}
+.lot{padding:8px 0;border-bottom:1px solid var(--line)}
+.lot:last-child{border-bottom:0}
 
-/* Calendar */
-.cal{background:var(--surface);border:1px solid var(--line);border-radius:12px}
-.day{display:grid;grid-template-columns:58px minmax(0,1fr);border-top:1px solid var(--line)}
-.day:first-child{border-top:0}
-.day .d{padding:12px 0 12px 12px;font-family:var(--display);line-height:1;text-transform:uppercase}
-.day .d small{display:block;font-size:.75rem;letter-spacing:.08em;color:var(--muted)}
-.day .d strong{font-size:1.5rem;font-variant-numeric:tabular-nums}
-.day .d em{display:block;font-style:normal;font-size:.7rem;letter-spacing:.08em;color:var(--muted);margin-top:2px}
-.day.is-today .d strong{color:var(--amber)}
-.day ul{list-style:none;margin:0;padding:10px 14px 10px 4px;display:flex;flex-direction:column;gap:8px;font-size:.92rem}
-.day li .w{display:block;font-size:.8rem;color:var(--muted)}
+/* 4. New releases grid (grid #2) */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px}
+.rel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:4px}
+.rel-top{display:block}
+.maker{color:var(--muted)}
+.name{font-weight:700}
+.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px}
+.amt{font-weight:700;color:var(--amber)}
+.lbl{color:var(--muted)}
+.rel-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;color:var(--muted);margin-top:auto}
+.oh-yes{color:var(--new)} .oh-no{color:var(--muted)}
+.rel details summary{color:var(--amber);font-weight:600}
+.rel details[open] summary{margin-bottom:4px}
 
-/* Lotteries */
-.lot{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}
-.lot-h{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
-.ohio{flex:none;font:700 .68rem var(--body);letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:4px 9px;white-space:nowrap}
-.ohio.y{background:var(--new-soft);color:var(--new)}
-.ohio.n{background:var(--old-soft);color:var(--old)}
-.ohio.u{background:var(--amber-soft);color:var(--amber)}
-.lot .bot{font-size:.9rem;margin:0}
-.lot .dl{font-size:.85rem;color:var(--muted);margin:0}
-.lot .dl b{color:var(--ink)}
+/* 5. Headlines: single column everywhere */
+.hl{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 10px}
+.hl .hl-title{font:700 var(--fs)/1.35 var(--body);text-transform:none;letter-spacing:0;margin:6px 0 4px}
+.hl .hl-sum{margin:0 0 6px}
+.hl details > summary{color:var(--amber);font-weight:600}
+.hl details[open] > summary{margin-bottom:8px}
+.read-h{display:flex;flex-wrap:wrap;gap:2px 12px;color:var(--muted);margin-bottom:4px}
+.read-h b{color:var(--ink)}
+.flip b{color:var(--amber)}
+.src a{margin-right:10px}
 
-/* Behind the report */
-.kv{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;padding-block:8px;border-top:1px solid var(--line)}
-.kv:first-child{border-top:0;padding-top:0}
-.kv b{font-size:.9rem}
-.kv span{font-size:.88rem;color:var(--muted)}
+/* 6. Briefly */
+.briefly{padding-left:20px}
+.briefly li{margin:0 0 8px}
+.cat{color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-right:4px}
 
-footer{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+/* 8. Rumor ledger */
+.lrow{padding:8px 0;border-bottom:1px solid var(--line)}
+.lrow:last-child{border-bottom:0}
+.lrow p{margin:2px 0 0}
+.tally{font-weight:600}
+
+/* Print-only title band (the sticky header is hidden on paper) */
+.print-head{display:none}
+footer{color:var(--muted);border-top:1px solid var(--line);margin-top:32px;padding-top:12px}
 footer p{margin:0 0 6px}
 
-/* Tablet */
-@media (min-width:700px){
-  .regions{display:block;columns:2;column-gap:12px}
-  .region{break-inside:avoid;margin-bottom:12px}
+@media print{
+  header,.side{display:none!important}
+  .print-head{display:flex;justify-content:space-between;align-items:baseline;background:var(--head-bg);color:var(--head-ink);padding:12px 16px;border-radius:8px}
+  .print-head h1{font:700 2rem/1 var(--display);letter-spacing:.04em;text-transform:uppercase;margin:0}
+  .print-head span{font-family:var(--mono);color:var(--head-muted);font-size:var(--fs-sm);text-transform:uppercase}
+  body{background:#fff}
+  .page{padding:0}
+  main{max-width:none}
+  section{break-inside:auto}
+  .hl,.rel,.aws > div,.lrow,.lot,.days li,.stop{break-inside:avoid}
+  h2,h3,.sec-head{break-after:avoid}
+  #releases{break-before:page}
 }
-
-/* Computer: sidebar + wide content */
-@media (min-width:1000px){
-  body::before{display:none}
-  .shell{display:grid;grid-template-columns:230px minmax(0,1fr);min-height:100vh}
-  header{top:0;height:100vh;overflow-y:auto}
-  header .wrap{padding:28px 20px;max-width:none;display:flex;flex-direction:column;gap:18px}
-  .brand{flex-direction:column;align-items:flex-start;gap:6px}
-  .brand h1{font-size:2rem;line-height:.95}
-  nav{flex-direction:column;overflow:visible;padding:0;gap:2px}
-  nav a{border:0;border-radius:6px;padding:7px 10px;font-size:.92rem}
-  .side-extra{display:block;font-size:.8rem;color:var(--head-muted);line-height:1.45;border-top:1px solid var(--head-line);padding-top:14px}
-  main .wrap{max-width:1180px;margin:0;padding:28px 40px 60px;gap:38px}
-  section{scroll-margin-top:24px}
-  h2{font-size:1.6rem}
-  .today{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:0 28px;padding:20px 22px}
-  .today h2{grid-column:1/-1}
-  .counts{flex-direction:column;margin:0;padding:0 0 0 22px;border-top:0;border-left:1px solid var(--line);gap:10px}
-  .counts span{display:flex;flex-direction:column;line-height:1.2}
-  .counts b{font:700 1.7rem/1 var(--display)}
-  .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
-  .regions{columns:3}
-  .cal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
-  .cal .day{border-top:1px solid var(--line)}
-  .cal .day:nth-child(-n+2){border-top:0}
-  .cal .day:nth-child(odd){border-right:1px solid var(--line)}
-}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-
-/* ===== v2: analysis layer (added to v1, nothing above changed) ===== */
-.vd{display:inline-block;font:700 .64rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;border-radius:4px;padding:4px 6px;vertical-align:2px;white-space:nowrap}
-.vd.act{background:var(--new-soft);color:var(--new)}
-.vd.watch{background:var(--amber-soft);color:var(--amber)}
-.vd.skip{background:var(--old-soft);color:var(--old)}
-.vd.know{background:var(--bg);color:var(--muted);border:1px solid var(--line)}
-.pill.miss{background:var(--warn-soft);color:var(--warn)}
-.pill.open{background:var(--amber-soft);color:var(--amber)}
-.pill.hit{background:var(--new-soft);color:var(--new)}
-.lead{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:14px;padding:16px 18px;gap:12px}
-.lead h2{margin:0}
-.lead p{margin:0}
-.dwi{display:flex;flex-direction:column;gap:8px}
-.dwi>div{display:grid;grid-template-columns:62px minmax(0,1fr);gap:10px;align-items:start;font-size:.95rem}
-.how{font-size:.85rem;color:var(--muted)}
-.how summary{cursor:pointer;font-weight:600}
-.how p{margin:6px 0 0}
-.read{border-left:3px solid var(--amber);padding:2px 0 2px 12px;display:flex;flex-direction:column;gap:8px}
-.read p{margin:0}
-.read-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font-size:.78rem;color:var(--muted)}
-.read-h b{font:700 .95rem var(--display);letter-spacing:.07em;text-transform:uppercase;color:var(--amber)}
-.read .flip{font-size:.88rem;color:var(--muted)}
-.read .flip b{color:var(--ink)}
-.lrow{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}
-.lrow-h{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
-.lrow .by-line{font-size:.8rem;color:var(--muted)}
-.lrow p{margin:0;font-size:.92rem}
-.tally{font-size:.9rem}
 
 .arch-search{width:100%;font:inherit;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink)}
 .arch-month{margin:0 0 8px;font:700 1.4rem var(--display);letter-spacing:.02em;text-transform:uppercase}
@@ -261,12 +231,14 @@ footer p{margin:0 0 6px}
 </header>
 <main><div class="wrap">
 <div>
-  <div class="sec-head"><h2>Archive</h2><span>18 reports</span></div>
+  <div class="sec-head"><h2>Archive</h2><span>20 reports</span></div>
   <p class="note">Search by bottle, distillery, store or topic. Prices, stock and dates are as of each report&rsquo;s own day and are not updated.</p>
 </div>
 <input id="q" class="arch-search" type="search" placeholder="Search past reports (Weller, Blanton&rsquo;s...)" aria-label="Search past reports" autocomplete="off">
 <p id="none" class="arch-empty">No past report mentions that.</p>
 <section class="arch-month-block"><h2 class="arch-month">December 2026</h2><div class="arch-list">
+<a class="arch-row" href="/archive/2026-12-19/" data-k="  northeast | central | southwest | northwest &amp; other | slb drinks | it&#x27;s bourbon night | my bourbon journey | bourbon bill | durbins bourbon | bourbon barkeep | spirited reviews | tribute decanter 2026 | birthday bourbon (2026) | president&#x27;s choice bourbon &amp; rye | the 117 series: warehouse l | dragon&#x27;s milk origin humidor | old fashioned mountain corn 10-yr bib &amp; three feathers | santa&#x27;s reward (2026) | fireside straight bourbon “rocket fuel” | colorado avalanche &amp; minnesota wild high rye bourbons | champion selection x new york knicks | e.h. taylor small batch | stagg | penelope toasted | penelope estate | blanton&#x27;s | old forester special release (9 am event) | weller 12 (canton, east liverpool) | weller full proof (norton) | old forester president&#x27;s choice (16 ne stores) | old charter century oak &amp; 1792 12 yr (ge warren) | pride of anderson county (ge md cuyahoga falls) | knob creek 12 (strongsville, lakewood) | blanton&#x27;s single barrel | blanton&#x27;s gold | old fitzgerald bib | penelope estate 10 yr | weller antique 107 | eagle rare | henry mckenna 10 | knob creek 12 (ge md powell &amp; columbus) | russell&#x27;s reserve sb private selection (kroger marion) | old forester president&#x27;s choice (bexley, mt vernon) | old charter century oak | pride of anderson county | shenk&#x27;s sour mash | wb saffell (hyde park) | old forester president&#x27;s choice (10 sw stores) | 1792 12 yr (kroger englewood, staggerlee&#x27;s) | knob creek 12 (amelia, cincinnati) | old charter century oak (port clinton) | 1792 aged 12 years (perrysburg) | old forester president&#x27;s choice (bowling green, lima, findlay, fremont, st. marys, tiffin, norwalk) | old forester president&#x27;s choice | old forester | new holland spirits | buffalo trace distillery | fathertime bourbon | mile high spirits | woody creek distillers | maker&#x27;s mark | 78 stores | 55 stores | 28 stores | 27 stores | 202k subscribers · 1 new video | 115k subscribers · 2 new videos | 16.5k subscribers · 1 new video | 6.1k subscribers · 3 new videos | 4.38k subscribers · 1 new video | 2.16k subscribers · 1 new video | 1.83k subscribers · 1 new video"><span class="d">Sat Dec 19</span><span class="s"></span><span class="p">PDF version also available</span></a>
+<a class="arch-row" href="/archive/2026-12-18/" data-k="  northeast | central | southwest | northwest &amp; other | slb drinks | it&#x27;s bourbon night | the scotchy bourbon boys | my bourbon journey | the bourbon note | bourbon bytes | spirited reviews | bourbon lens | tribute decanter 2026 | birthday bourbon 2026 | president&#x27;s choice bourbon &amp; president&#x27;s choice rye | stagg (batch 26e) | champion selection × new york knicks private selection | single barrel 2026 collection — obsk | heartland heirloom vol. 1 (brown-pusey house) | 5-year single barrel (16th anniversary) | private stock barrel proof kansas city whiskey | 13-yr bourbon &amp; 12-yr wheat (cognac cask finish) | e.h. taylor small batch | blanton&#x27;s | penelope | weller antique | blanton&#x27;s single barrel | colonel e.h. taylor small batch | eagle rare 10 year | weller special reserve | woodford reserve masters collection | knob creek 12 year old bourbon whiskey | 1792 aged 12 years | old charter oak finest oak | corazon expresiones artisanal blanco | old forester single barrel rye barrel proof | weller antique 107 | eagle rare | buffalo trace | john j. bowman single barrel | eagle rare 10 | old forester (ohlq special release) | maker&#x27;s mark | four roses | give 270 × bespoken spirits | mississippi river distilling / artisan grain | j. rieger &amp; co. | dancing goat distillery | 21 stores | 1 store | 11 stores | 9 stores | 202k subscribers · 1 new video | 115k subscribers · 2 new videos | 77.4k subscribers · 1 new video | 16.5k subscribers · 1 new video | 8.24k subscribers · 1 new video | 4.13k subscribers · 1 new video | 1.83k subscribers · 2 new videos | 651 subscribers · 1 new video"><span class="d">Fri Dec 18</span><span class="s"></span><span class="p">PDF version also available</span></a>
 <a class="arch-row" href="/archive/2026-12-17/" data-k="today&#x27;s stock flags are a snapshot of ohlq&#x27;s website, not shelf checks. the winter lottery winners are expected friday per earlier ohlq facebook posts, and ohlq&#x27;s own site still says only &#x27;soon&#x27;. watch eight ohio stores flag allocated bottles this morning, led by e.h. taylor small batch at three stores and blanton&#x27;s at two act saturday&#x27;s old forester release: ohlq emails its list, and reddit regulars swap notes on how many bottles stores might get unconfirmed know columbus&#x27;s middle west spirits files a 95% wheat straight whiskey label, plus a refreshed pumpernickel rye new watch eight ohio stores flag allocated bottles this morning, led by e.h. taylor small batch at three stores and blanton&#x27;s at two | carried over act saturday&#x27;s old forester release: ohlq emails its list, and reddit regulars swap notes on how many bottles stores might get | new unconfirmed know columbus&#x27;s middle west spirits files a 95% wheat straight whiskey label, plus a refreshed pumpernickel rye | carried over watch lottery watch: ohlq is still verifying winter lottery entries, with friday the day hopefuls are circling | new watch raffle deadline day: commonwealth causes closes at 6 pm tonight with 366 of 1,500 tickets sold, and virginia&#x27;s lottery ends at midnight | new skip foreigner turns 50 with backstage bourbon, a 65% corn, 30% rye kentucky bourbon for $89.99 online | northeast | central | southwest | northwest &amp; other | ohlq exclusive: old forester one-day release | ohlq lottery status | ohlq events | ohlq exclusives and luxury collection | ohlq emails and social | ohlq coming soon | rumors and chatter | old forester / brown-forman | buffalo trace / sazerac | middle west spirits (columbus, oh) | maker&#x27;s mark / suntory global spirits | four branches bourbon | carried over ohlq old forester release (dec 19) | carried over ohlq winter lottery prices (for winners) | new ohlq luxury collection, american whiskey | new charity raffle tickets | new new national bottle | new a u.s.-india trade deal, but bourbon&#x27;s tariff relief is still unknown | new four branches reaches $700,000 in veteran giving | new when barrel time doesn&#x27;t count | slb drinks | bourbon junkies | it&#x27;s bourbon night | the bourbon note | this is my bourbon podcast | tortured bourbon | new unconfirmed middle west spirits winter wheat straight wheat whiskey (columbus, oh) | new unconfirmed middle west spirits pumpernickel rye straight rye whiskey (columbus, oh) | new unconfirmed ashtree &quot;toasted blue corn&quot; kentucky straight bourbon, single barrel | new unconfirmed barrel thief series 7-year kentucky bourbon and 12-year american whiskey (michigan) | new unconfirmed two below small batch &quot;pechuga-style&quot; bourbon specialty whiskey (colorado) | carried over unconfirmed highland park 13 year old single malt | new saturday game plan | new before you drive | old forester tribute decanter (2026) | old forester birthday bourbon (2026) | old forester president&#x27;s choice bourbon and president&#x27;s choice "><span class="d">Thu Dec 17</span><span class="s">Today&#x27;s stock flags are a snapshot of OHLQ&#x27;s website, not shelf checks. The Winter lottery winners are expected Friday per earlier OHLQ Facebook posts, and OHLQ&#x27;s own site still says only &#x27;soon&#x27;.</span><span class="p">PDF version also available</span></a>
 <a class="arch-row" href="/archive/2026-12-16/" data-k="the old forester release is the one official item that gives you something to act on. ohlq confirmed a one-day sale for saturday, dec 19 at 9:00 a.m. act ohlq announces a one-day old forester release for saturday, dec 19, at 9 am, with tribute, birthday bourbon and both president&#x27;s choice bottles watch lottery watch: ohlq is still verifying winter lottery entries, and a reddit thread full of hopefuls points to friday for winners act raffle crunch: commonwealth causes sales nearly doubled in a day ahead of thursday&#x27;s 6 pm close, and hope for youth runs to sunday new act ohlq announces a one-day old forester release for saturday, dec 19, at 9 am, with tribute, birthday bourbon and both president&#x27;s choice bottles | carried over watch lottery watch: ohlq is still verifying winter lottery entries, and a reddit thread full of hopefuls points to friday for winners | new act raffle crunch: commonwealth causes sales nearly doubled in a day ahead of thursday&#x27;s 6 pm close, and hope for youth runs to sunday | new watch dayton wakes up: air city wine &amp; liquor lit up four in-stock flags this morning, and two more stores flagged weller special reserve | new unconfirmed know label watch: highland park files a 13-year malt, old potrero files barrel no. 001 of a single-barrel malted rye, and uncle nearest files two wine-cask finishes | new skip maker&#x27;s mark toasts the knicks&#x27; title with a 110.1-proof private selection at $74.99, but only in new york, new jersey and connecticut | new know ohio chatter: shoppers debate willett rye picks from single barrel saturday that are still on a nearby shelf, with one quoting $220 for the 8-year | northeast | central | southwest | northwest &amp; other | ohlq exclusive: old forester one-day release | ohlq lottery status | ohlq events | ohlq exclusives and luxury collection | ohlq emails and social | ohlq coming soon | rumors and chatter | old forester / brown-forman | buffalo trace / sazerac | maker&#x27;s mark / suntory global spirits | willett | pursuit spirits | kings county | new ohlq old forester release (dec 19) | carried over ohlq winter lottery prices (for winners) | new ohlq luxury collection, american whiskey | new charity raffle tickets | new new national bottles | new india frees bulk scotch shipments, but the tariff fight goes on | new a louisville barrel-pick tour wins a world title | new flavored bourbon keeps spreading | carried over kentucky bourbon festival doubles up in 2027 | carried over uncle nearest founders indicted; empire merchants to close | slb drinks | bourbon junkies | it&#x27;s bourbon night | the bourbon note | bourbon barkeep | this is my bourbon podcast | tortured bourbon | bourbon lens | new unconfirmed highland park 13 year old single malt scotch | new unconfirmed old potrero single barrel reserve rye, barrel op-001 | new unconfirmed uncle nearest champagne cask finish and madeira cask finish | new unconfirmed subtle spirits &quot;parakeet&quot; single barrel straight bourbon | carrie"><span class="d">Wed Dec 16</span><span class="s">The Old Forester release is the one official item that gives you something to act on. OHLQ confirmed a one-day sale for Saturday, Dec 19 at 9:00 a.m.</span><span class="p">PDF version also available</span></a>
 <a class="arch-row" href="/archive/2026-12-15/" data-k="ohlq&#x27;s winter lottery closed last night, and ohlq&#x27;s facebook posts from dec 6 and 7 say winners come friday, dec 18. one deadline you can still use is the commonwealth causes raffle on thursday. know ohlq&#x27;s winter bottle lottery is closed: entries are being verified, and ohlq&#x27;s posts say winners come friday, dec 18 know buffalo trace graduates old fashioned mountain corn and three feathers into stand-alone releases at the gift shop this month skip just across the river: stagg and king of kentucky 17 turned up at the party source monday evening, and commenters were calling the stagg gone by 5:30 pm carried over know ohlq&#x27;s winter bottle lottery is closed: entries are being verified, and ohlq&#x27;s posts say winners come friday, dec 18 | new know buffalo trace graduates old fashioned mountain corn and three feathers into stand-alone releases at the gift shop this month | new skip just across the river: stagg and king of kentucky 17 turned up at the party source monday evening, and commenters were calling the stagg gone by 5:30 pm | carried over act raffle week rolls on: project evergreen draws today, commonwealth causes closes thursday, and hope for youth runs to sunday | new unconfirmed know label watch: new riff files two aged single malts for its newport distillery-only series, including an 11-year sherry-then-new-oak malt | new know trade watch: the u.s. and india announce a trade agreement, and the spirits industry is hoping for lower whiskey tariffs | new unconfirmed watch ohio chatter: reddit regulars expect a quiet stretch until february, while one poster says he heard of one more drop before christmas | northeast | central | southwest | northwest &amp; other | ohlq lottery status | ohlq events | ohlq exclusives and luxury collection | ohlq emails and social | ohlq coming soon | rumors and chatter | buffalo trace / sazerac | new riff | kentucky senator spirits | kings county | old forester / brown-forman | sempreon (formerly mgp ingredients) | new buffalo trace gift-shop revivals | carried over ohlq winter lottery prices (for winners) | new ohlq luxury collection, american whiskey | new charity raffle tickets | new new national bottles | new u.s.-india trade deal could ease whiskey tariffs | new kentucky bourbon festival doubles up in 2027 | new mgp ingredients is now sempreon | carried over empire merchants to close in february 2027 | new unconfirmed new riff distillery exclusive american single malt, &quot;barleywine inspired&quot; (9 years sherry + 2 years new oak) | new unconfirmed new riff distillery exclusive american single malt, &quot;a vatting of our 2023 release&quot; | new unconfirmed minimalist 10 year old straight rye whiskey (detroit) | new unconfirmed crooked water port * peat, barrel series no. 03 | new unconfirmed bass reeves straight bourbon whiskey (mountain spring distillery, mount airy, ga.) | carried over unconfirmed russell&#x27;s reserve single rickhouse, kentucky straight rye (camp nelson f, floor 5) | new waiting on friday&#x27;s lottery results | new north"><span class="d">Tue Dec 15</span><span class="s">OHLQ&#x27;s Winter lottery closed last night, and OHLQ&#x27;s Facebook posts from Dec 6 and 7 say winners come Friday, Dec 18. One deadline you can still use is the Commonwealth Causes raffle on Thursday.</span><span class="p">PDF version also available</span></a>

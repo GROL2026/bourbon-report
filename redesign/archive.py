@@ -32,7 +32,7 @@ ROBOTS = "<!-- archive-robots --><meta name=\"robots\" content=\"noindex,follow\
 BAR_START, BAR_END = "<!-- archive-bar -->", "<!-- /archive-bar -->"
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",
           "August", "September", "October", "November", "December"]
-TITLE_RE = re.compile(r"<title>\s*Bourbon Report\s*[–-]\s*\w+,\s+(\w+)\s+(\d{1,2}),\s+(\d{4})\s*</title>")
+TITLE_RE = re.compile(r"<title>\s*Bourbon Report\s*[–—·|-]\s*\w+,\s+(\w+)\s+(\d{1,2}),\s+(\d{4})\s*</title>")
 
 
 # ---------- helpers ----------
