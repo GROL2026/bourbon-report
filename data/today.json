@@ -1,0 +1,1160 @@
+{
+  "schema": "bourbon-report-data/1",
+  "report_date": "2026-12-19",
+  "generated_et": "2026-12-19T09:36:57-05:00",
+  "sightings": [
+    {
+      "store": "Joe D's Beverage",
+      "city": "North Royalton",
+      "region": "Northeast",
+      "seen_at": "2026-12-18T07:11:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "Stagg",
+          "batch": null
+        },
+        {
+          "name": "Penelope Toasted",
+          "batch": null
+        },
+        {
+          "name": "Penelope Estate",
+          "batch": null
+        },
+        {
+          "name": "Blanton's",
+          "batch": null
+        }
+      ],
+      "source_type": "photo",
+      "source_url": "https://x.com/ohiowhiskey/status/2133897855244853484",
+      "carried_over": false
+    },
+    {
+      "store": "Buehler's",
+      "city": "Medina",
+      "region": "Northeast",
+      "seen_at": "2026-12-19T05:04:00-05:00",
+      "bottles": [
+        {
+          "name": "Old Forester Special Release",
+          "batch": null
+        }
+      ],
+      "source_type": "post",
+      "source_url": "https://x.com/MarkPuente/status/2134228300323316071",
+      "carried_over": false
+    },
+    {
+      "store": "Giant Eagle",
+      "city": "Canton",
+      "region": "Northeast",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Weller 12",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Giant Eagle",
+      "city": "East Liverpool",
+      "region": "Northeast",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Weller 12",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "ACME",
+      "city": "Norton",
+      "region": "Northeast",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Weller Full Proof",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "16 NE OHLQ Event Stores",
+      "city": null,
+      "region": "Northeast",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Old Forester President's Choice",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Giant Eagle",
+      "city": "Warren",
+      "region": "Northeast",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Old Charter Century Oak",
+          "batch": null
+        },
+        {
+          "name": "1792 Aged 12 Years",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Giant Eagle Market District",
+      "city": "Cuyahoga Falls",
+      "region": "Northeast",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Pride of Anderson County",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Strongsville / Lakewood stores",
+      "city": "Strongsville / Lakewood",
+      "region": "Northeast",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Knob Creek 12",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Beverage Warehouse",
+      "city": "Columbus",
+      "region": "Central",
+      "seen_at": "2026-12-18T15:03:00-05:00",
+      "bottles": [
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        }
+      ],
+      "source_type": "post",
+      "source_url": "https://www.bottlehuntohio.com/sightings?source=user",
+      "carried_over": false
+    },
+    {
+      "store": "Marysville Bodega",
+      "city": "Marysville",
+      "region": "Central",
+      "seen_at": "2026-12-18T08:43:00-05:00",
+      "bottles": [
+        {
+          "name": "Stagg",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Gold",
+          "batch": null
+        },
+        {
+          "name": "Old Fitzgerald Bottled in Bond",
+          "batch": null
+        },
+        {
+          "name": "Penelope Estate 10 Yr",
+          "batch": null
+        },
+        {
+          "name": "Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare",
+          "batch": null
+        },
+        {
+          "name": "Henry McKenna 10",
+          "batch": null
+        }
+      ],
+      "source_type": "photo",
+      "source_url": "https://x.com/ohiowhiskey/status/2133921017789833426",
+      "carried_over": false
+    },
+    {
+      "store": "Giant Eagle Market District",
+      "city": "Powell",
+      "region": "Central",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Knob Creek 12",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Giant Eagle Market District",
+      "city": "Columbus",
+      "region": "Central",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Knob Creek 12",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Kroger",
+      "city": "Marion",
+      "region": "Central",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Russell's Reserve Single Barrel Private Selection",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Bexley / Mt Vernon stores",
+      "city": "Bexley / Mt Vernon",
+      "region": "Central",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Old Forester President's Choice",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Fine Wine & Spirits",
+      "city": "Cincinnati",
+      "region": "Southwest",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Old Charter Century Oak",
+          "batch": null
+        },
+        {
+          "name": "Pride of Anderson County",
+          "batch": null
+        },
+        {
+          "name": "Shenk's Sour Mash",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Hyde Park Wine",
+      "city": "Cincinnati",
+      "region": "Southwest",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Old Charter Century Oak",
+          "batch": null
+        },
+        {
+          "name": "Pride of Anderson County",
+          "batch": null
+        },
+        {
+          "name": "Shenk's Sour Mash",
+          "batch": null
+        },
+        {
+          "name": "WB Saffell",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "10 SW Event Stores",
+      "city": null,
+      "region": "Southwest",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Old Forester President's Choice",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Kroger",
+      "city": "Englewood",
+      "region": "Southwest",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "1792 Aged 12 Years",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Staggerlee's",
+      "city": "Englewood",
+      "region": "Southwest",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "1792 Aged 12 Years",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Amelia / Cincinnati stores",
+      "city": "Amelia / Cincinnati",
+      "region": "Southwest",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Knob Creek 12",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Bassett's Market",
+      "city": "Port Clinton",
+      "region": "Northwest",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Old Charter Century Oak",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Kroger",
+      "city": "Perrysburg",
+      "region": "Northwest",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "1792 Aged 12 Years",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "7 NW / Midwest Event Stores",
+      "city": null,
+      "region": "Northwest",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Old Forester President's Choice",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Bellaire Party Center",
+      "city": "Bellaire",
+      "region": "Southeast",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Old Forester President's Choice",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Kroger",
+      "city": "Belpre",
+      "region": "Southeast",
+      "seen_at": "2026-12-19T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Old Forester President's Choice",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    }
+  ],
+  "events": [
+    {
+      "type": "ohlq_release",
+      "title": "OHLQ Old Forester Special Release",
+      "date": "2026-12-19",
+      "time_et": "09:00",
+      "deadline": null,
+      "bottles": [
+        "Old Forester Tribute Decanter 2026",
+        "Old Forester Birthday Bourbon 2026",
+        "Old Forester President's Choice Bourbon",
+        "Old Forester President's Choice Rye"
+      ],
+      "limit": "1 bottle per customer per transaction",
+      "ohio_eligible": "yes",
+      "status": "official",
+      "source_url": "https://www.ohlq.com/events-calendar/old-forester-special-release-december-2026"
+    },
+    {
+      "type": "store_event",
+      "title": "Boom Boom Bourbon Bottle Signing (Giant Eagle, Youngstown)",
+      "date": "2026-12-19",
+      "time_et": "10:00",
+      "deadline": null,
+      "bottles": [
+        "Boom Boom Bourbon Reserve Edition"
+      ],
+      "limit": null,
+      "ohio_eligible": "yes",
+      "status": "official",
+      "source_url": "https://www.ohlq.com/events-calendar/ray-mancini-bottle-signing-youngstown-giant-eagle"
+    },
+    {
+      "type": "store_event",
+      "title": "OHLQ Elijah Craig Engraving & Tasting (World Wines and Liquor, Mentor)",
+      "date": "2026-12-19",
+      "time_et": "13:00",
+      "deadline": null,
+      "bottles": [
+        "Elijah Craig"
+      ],
+      "limit": null,
+      "ohio_eligible": "yes",
+      "status": "official",
+      "source_url": "https://www.ohlq.com/events-calendar/elijah-craig-engraving-tasting-events-mentor"
+    },
+    {
+      "type": "distillery_release",
+      "title": "J. Rieger Private Stock Barrel Proof 10 Yr (Kansas City distillery only)",
+      "date": "2026-12-19",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [
+        "J. Rieger Private Stock Barrel Proof 10 Yr"
+      ],
+      "limit": null,
+      "ohio_eligible": "no",
+      "status": "official",
+      "source_url": "https://chasingtheunicornpodcast.com/bourbon-release-calendar/"
+    },
+    {
+      "type": "lottery",
+      "title": "Concord ABC (NC) in-person lottery",
+      "date": "2026-12-19",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [],
+      "limit": null,
+      "ohio_eligible": "no",
+      "status": "official",
+      "source_url": "https://chasingtheunicornpodcast.com/bourbon-release-calendar/"
+    },
+    {
+      "type": "other",
+      "title": "Utah DABS 3rd-Saturday drop",
+      "date": "2026-12-19",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [],
+      "limit": null,
+      "ohio_eligible": "no",
+      "status": "official",
+      "source_url": "https://chasingtheunicornpodcast.com/bourbon-release-calendar/"
+    },
+    {
+      "type": "raffle",
+      "title": "HOPE for Youth Foundation Pappy Raffles close",
+      "date": "2026-12-20",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [
+        "Pappy Van Winkle's Family Reserve 23 Year",
+        "Pappy Van Winkle's Family Reserve 20 Year"
+      ],
+      "limit": null,
+      "ohio_eligible": "unknown",
+      "status": "official",
+      "source_url": "https://hfyf.org/pappy/"
+    },
+    {
+      "type": "lottery",
+      "title": "Idaho State Liquor Division Pappy & BTAC Lottery closes",
+      "date": "2026-12-21",
+      "time_et": null,
+      "deadline": "2026-12-22T01:59:00-05:00",
+      "bottles": [
+        "Pappy Van Winkle",
+        "BTAC"
+      ],
+      "limit": null,
+      "ohio_eligible": "no",
+      "status": "official",
+      "source_url": "https://idaholiquor.com/current-lottery/"
+    },
+    {
+      "type": "raffle",
+      "title": "Give270 “Whiskey Wednesdays / Pappy Palooza” Round 21 finale",
+      "date": "2026-12-23",
+      "time_et": "20:00",
+      "deadline": null,
+      "bottles": [
+        "Pappy Van Winkle's Family Reserve 23 Year",
+        "Pappy Van Winkle's Family Reserve 20 Year",
+        "Pappy Van Winkle's Family Reserve 15 Year",
+        "Old Rip Van Winkle 10 Year"
+      ],
+      "limit": null,
+      "ohio_eligible": "unknown",
+      "status": "official",
+      "source_url": "https://give270.org/whiskey-wednesdays-raffle/"
+    },
+    {
+      "type": "lottery",
+      "title": "Idaho State Liquor Division begins emailing purchase links to Pappy & BTAC lottery winners",
+      "date": "2027-01-05",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [
+        "Pappy Van Winkle",
+        "BTAC"
+      ],
+      "limit": null,
+      "ohio_eligible": "no",
+      "status": "official",
+      "source_url": "https://idaholiquor.com/current-lottery/"
+    },
+    {
+      "type": "other",
+      "title": "Sotheby's live auction of the 320-bottle William A. Richardson Whiskey Collection (New York)",
+      "date": "2027-01-23",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [],
+      "limit": null,
+      "ohio_eligible": "unknown",
+      "status": "official",
+      "source_url": "https://www.fredminnick.com/2026/12/18/sothebys-announces-most-valuable-american-whiskey-auction-ever/"
+    }
+  ],
+  "new_releases": [
+    {
+      "producer": "Old Forester",
+      "name": "Old Forester Tribute Decanter 2026",
+      "proof": 115,
+      "age_years": 12,
+      "size_ml": 700,
+      "batch": null,
+      "style": null,
+      "price": 299.99,
+      "price_type": "OHLQ",
+      "release_date": "2026-12-19",
+      "in_ohio": "on_shelves",
+      "source_url": "https://www.ohlq.com/events-calendar/old-forester-special-release-december-2026"
+    },
+    {
+      "producer": "Old Forester",
+      "name": "Old Forester Birthday Bourbon 2026",
+      "proof": 97,
+      "age_years": 11,
+      "size_ml": 700,
+      "batch": null,
+      "style": null,
+      "price": 199.99,
+      "price_type": "OHLQ",
+      "release_date": "2026-12-19",
+      "in_ohio": "on_shelves",
+      "source_url": "https://www.ohlq.com/events-calendar/old-forester-special-release-december-2026"
+    },
+    {
+      "producer": "Old Forester",
+      "name": "Old Forester President's Choice Bourbon",
+      "proof": null,
+      "age_years": null,
+      "size_ml": 700,
+      "batch": null,
+      "style": "Single Barrel",
+      "price": 249.99,
+      "price_type": "OHLQ",
+      "release_date": "2026-12-19",
+      "in_ohio": "on_shelves",
+      "source_url": "https://www.ohlq.com/events-calendar/old-forester-special-release-december-2026"
+    },
+    {
+      "producer": "Old Forester",
+      "name": "Old Forester President's Choice Rye",
+      "proof": null,
+      "age_years": null,
+      "size_ml": 700,
+      "batch": null,
+      "style": "Single Barrel",
+      "price": 249.99,
+      "price_type": "OHLQ",
+      "release_date": "2026-12-19",
+      "in_ohio": "on_shelves",
+      "source_url": "https://www.ohlq.com/events-calendar/old-forester-special-release-december-2026"
+    },
+    {
+      "producer": "Old Forester",
+      "name": "Old Forester The 117 Series: Warehouse L",
+      "proof": 95,
+      "age_years": null,
+      "size_ml": 375,
+      "batch": null,
+      "style": null,
+      "price": 65,
+      "price_type": "MSRP",
+      "release_date": null,
+      "in_ohio": "unknown",
+      "source_url": "https://breakingbourbon.com/review/old-forester-the-117-series-warehouse-l"
+    },
+    {
+      "producer": "New Holland Spirits",
+      "name": "Dragon's Milk Origin Humidor",
+      "proof": 105,
+      "age_years": null,
+      "size_ml": 750,
+      "batch": null,
+      "style": "Cognac / Sherry / Amburana finished blend",
+      "price": 110,
+      "price_type": "MSRP",
+      "release_date": null,
+      "in_ohio": "unknown",
+      "source_url": "https://breakingbourbon.com/review/dragons-milk-origin-humidor"
+    },
+    {
+      "producer": "Buffalo Trace Distillery",
+      "name": "Old Fashioned Mountain Corn",
+      "proof": 100,
+      "age_years": 10,
+      "size_ml": 750,
+      "batch": null,
+      "style": "Bottled in Bond corn whiskey",
+      "price": 34.99,
+      "price_type": "MSRP",
+      "release_date": "2026-12-17",
+      "in_ohio": "no",
+      "source_url": "https://www.breakingbourbon.com/bourbon-whiskey-press-releases/buffalo-trace-distillery-expands-its-historic-whiskey-portfolio-with-old-fashioned-mountain-corn-and-three-feathers"
+    },
+    {
+      "producer": "Buffalo Trace Distillery",
+      "name": "Three Feathers",
+      "proof": 100,
+      "age_years": null,
+      "size_ml": 375,
+      "batch": null,
+      "style": null,
+      "price": 49.99,
+      "price_type": "MSRP",
+      "release_date": "2026-12-17",
+      "in_ohio": "no",
+      "source_url": "https://www.breakingbourbon.com/bourbon-whiskey-press-releases/buffalo-trace-distillery-expands-its-historic-whiskey-portfolio-with-old-fashioned-mountain-corn-and-three-feathers"
+    },
+    {
+      "producer": "Fathertime Bourbon",
+      "name": "Fathertime Bourbon Santa's Reward (2026)",
+      "proof": 116.6,
+      "age_years": 17,
+      "size_ml": 750,
+      "batch": null,
+      "style": "Secondary-oak finish",
+      "price": 1000,
+      "price_type": "MSRP",
+      "release_date": null,
+      "in_ohio": "unknown",
+      "source_url": "https://breakingbourbon.com/review/fathertime-bourbon-santas-reward-2026"
+    },
+    {
+      "producer": "Mile High Spirits",
+      "name": "Fireside Straight Bourbon “Rocket Fuel”",
+      "proof": null,
+      "age_years": 9,
+      "size_ml": 750,
+      "batch": null,
+      "style": null,
+      "price": 100,
+      "price_type": "MSRP",
+      "release_date": null,
+      "in_ohio": "unknown",
+      "source_url": "https://breakingbourbon.com/review/fireside-straight-bourbon-rocket-fuel"
+    },
+    {
+      "producer": "Woody Creek Distillers",
+      "name": "Woody Creek Distillers Colorado Avalanche High Rye Bourbon",
+      "proof": 94,
+      "age_years": null,
+      "size_ml": 750,
+      "batch": null,
+      "style": "High rye",
+      "price": 49.99,
+      "price_type": "MSRP",
+      "release_date": null,
+      "in_ohio": "no",
+      "source_url": "https://www.fredminnick.com/2026/12/18/woody-creek-distillers-releases-two-nhl-affiliated-bourbons/"
+    },
+    {
+      "producer": "Woody Creek Distillers",
+      "name": "Woody Creek Distillers Minnesota Wild High Rye Bourbon",
+      "proof": 94,
+      "age_years": null,
+      "size_ml": 750,
+      "batch": null,
+      "style": "High rye",
+      "price": 49.99,
+      "price_type": "MSRP",
+      "release_date": null,
+      "in_ohio": "no",
+      "source_url": "https://www.fredminnick.com/2026/12/18/woody-creek-distillers-releases-two-nhl-affiliated-bourbons/"
+    },
+    {
+      "producer": "Maker's Mark",
+      "name": "Maker's Mark Champion Selection x New York Knicks",
+      "proof": 110.1,
+      "age_years": null,
+      "size_ml": 750,
+      "batch": null,
+      "style": "Private Selection",
+      "price": 74.99,
+      "price_type": "MSRP",
+      "release_date": null,
+      "in_ohio": "no",
+      "source_url": "https://www.fredminnick.com/2026/12/17/makers-mark-releases-collaboration-with-new-york-knicks/"
+    }
+  ],
+  "label_filings": [
+    {
+      "brand": "Hardin's Creek",
+      "name": "Hardin's Creek Base of the Warehouse 11 Year Bourbon",
+      "approved_date": null,
+      "ttb_id": null,
+      "ohio_related": false,
+      "source_url": "https://doubleoak.app/releases"
+    },
+    {
+      "brand": "Hardin's Creek",
+      "name": "Hardin's Creek Center of the Warehouse 11 Year Bourbon",
+      "approved_date": null,
+      "ttb_id": null,
+      "ohio_related": false,
+      "source_url": "https://doubleoak.app/releases"
+    },
+    {
+      "brand": "Hardin's Creek",
+      "name": "Hardin's Creek Top of the Warehouse 11 Year Bourbon",
+      "approved_date": null,
+      "ttb_id": null,
+      "ohio_related": false,
+      "source_url": "https://doubleoak.app/releases"
+    },
+    {
+      "brand": "Old Overholt",
+      "name": "Overholt Monongahela Rye",
+      "approved_date": null,
+      "ttb_id": null,
+      "ohio_related": false,
+      "source_url": "https://doubleoak.app/releases"
+    },
+    {
+      "brand": "Knob Creek",
+      "name": "Knob Creek Blender's Edition 9 Year",
+      "approved_date": null,
+      "ttb_id": null,
+      "ohio_related": false,
+      "source_url": "https://doubleoak.app/releases"
+    },
+    {
+      "brand": "Maker's Mark",
+      "name": "Maker's Mark Limited Holiday Edition",
+      "approved_date": null,
+      "ttb_id": null,
+      "ohio_related": false,
+      "source_url": "https://doubleoak.app/releases"
+    },
+    {
+      "brand": "Old Forester",
+      "name": "Old Forester 117 Series Vintage Oak Finish",
+      "approved_date": null,
+      "ttb_id": null,
+      "ohio_related": false,
+      "source_url": "https://doubleoak.app/releases"
+    },
+    {
+      "brand": "Jim Beam",
+      "name": "Jim Beam Time Honored 17 Year",
+      "approved_date": null,
+      "ttb_id": null,
+      "ohio_related": false,
+      "source_url": "https://doubleoak.app/releases"
+    },
+    {
+      "brand": "Jim Beam",
+      "name": "Jim Beam Time Honored 13 Year",
+      "approved_date": null,
+      "ttb_id": null,
+      "ohio_related": false,
+      "source_url": "https://doubleoak.app/releases"
+    },
+    {
+      "brand": "Jim Beam",
+      "name": "Jim Beam Time Honored 11 Year",
+      "approved_date": null,
+      "ttb_id": null,
+      "ohio_related": false,
+      "source_url": "https://doubleoak.app/releases"
+    },
+    {
+      "brand": "Black Maple Hill",
+      "name": "Black Maple Hill 15 Year Small Batch 3L",
+      "approved_date": null,
+      "ttb_id": null,
+      "ohio_related": false,
+      "source_url": "https://doubleoak.app/releases"
+    },
+    {
+      "brand": "Jim Gaffigan",
+      "name": "Jim Gaffigan 35 Year Career Straight Bourbon",
+      "approved_date": null,
+      "ttb_id": null,
+      "ohio_related": false,
+      "source_url": "https://doubleoak.app/releases"
+    }
+  ],
+  "prices": [
+    {
+      "bottle": "Old Forester Tribute Decanter 2026",
+      "price": 299.99,
+      "kind": "ohlq_list",
+      "date": "2026-12-19",
+      "source_url": "https://www.ohlq.com/events-calendar/old-forester-special-release-december-2026"
+    },
+    {
+      "bottle": "Old Forester Birthday Bourbon 2026",
+      "price": 199.99,
+      "kind": "ohlq_list",
+      "date": "2026-12-19",
+      "source_url": "https://www.ohlq.com/events-calendar/old-forester-special-release-december-2026"
+    },
+    {
+      "bottle": "Old Forester President's Choice Bourbon",
+      "price": 249.99,
+      "kind": "ohlq_list",
+      "date": "2026-12-19",
+      "source_url": "https://www.ohlq.com/events-calendar/old-forester-special-release-december-2026"
+    },
+    {
+      "bottle": "Old Forester President's Choice Rye",
+      "price": 249.99,
+      "kind": "ohlq_list",
+      "date": "2026-12-19",
+      "source_url": "https://www.ohlq.com/events-calendar/old-forester-special-release-december-2026"
+    },
+    {
+      "bottle": "Blade and Bow 30 Year Cask Strength",
+      "price": 2499.98,
+      "kind": "ohlq_list",
+      "date": "2026-12-19",
+      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
+    },
+    {
+      "bottle": "Rare Character Fortuna 17 Year",
+      "price": 699.99,
+      "kind": "ohlq_list",
+      "date": "2026-12-19",
+      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
+    },
+    {
+      "bottle": "Rare Character 5 Year Anniversary",
+      "price": 699.99,
+      "kind": "ohlq_list",
+      "date": "2026-12-19",
+      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
+    },
+    {
+      "bottle": "Rare Character Black Maple Hill 11 Year Rye",
+      "price": 199.99,
+      "kind": "ohlq_list",
+      "date": "2026-12-19",
+      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
+    },
+    {
+      "bottle": "Heaven Hill Grain to Glass Wheated Specialty Edition",
+      "price": 129.99,
+      "kind": "ohlq_list",
+      "date": "2026-12-19",
+      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
+    },
+    {
+      "bottle": "Peerless Toasted Rye",
+      "price": 104.99,
+      "kind": "ohlq_list",
+      "date": "2026-12-19",
+      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
+    },
+    {
+      "bottle": "Middle West Service Bar Private Blend",
+      "price": 99.99,
+      "kind": "ohlq_list",
+      "date": "2026-12-19",
+      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
+    },
+    {
+      "bottle": "Jack Daniel's Single Barrel Coy Hill Rye",
+      "price": 89.99,
+      "kind": "ohlq_list",
+      "date": "2026-12-19",
+      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
+    },
+    {
+      "bottle": "Still Austin Bottled in Bond White Corn",
+      "price": 84.99,
+      "kind": "ohlq_list",
+      "date": "2026-12-19",
+      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
+    },
+    {
+      "bottle": "High Bank Double Oaked Bourbon",
+      "price": 69.99,
+      "kind": "ohlq_list",
+      "date": "2026-12-19",
+      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
+    },
+    {
+      "bottle": "Joseph Magnus Cigar Blend",
+      "price": 199.99,
+      "kind": "ohlq_list",
+      "date": "2026-12-19",
+      "source_url": "https://www.ohlq.com/liquor/luxury-collection"
+    },
+    {
+      "bottle": "Jefferson's Marian McLain",
+      "price": 300.0,
+      "kind": "ohlq_list",
+      "date": "2026-12-19",
+      "source_url": "https://www.ohlq.com/liquor/luxury-collection"
+    },
+    {
+      "bottle": "Remus Repeal Reserve Trilogy Pack",
+      "price": 479.98,
+      "kind": "ohlq_list",
+      "date": "2026-12-19",
+      "source_url": "https://www.ohlq.com/liquor/luxury-collection"
+    },
+    {
+      "bottle": "Barrell Gray Label Seagrass",
+      "price": 119.99,
+      "kind": "ohlq_markdown",
+      "date": "2026-12-19",
+      "source_url": "https://www.ohlq.com/liquor/luxury-collection"
+    }
+  ],
+  "rumors": [
+    {
+      "id": "r23",
+      "claim": "About 36 bottles at each participating location for OHLQ's Dec 19 Old Forester Special Release",
+      "first_printed": "2026-12-19",
+      "status": "open"
+    },
+    {
+      "id": "r24",
+      "claim": "Saturday OHLQ allocated-drop agencies have Stagg, Weller Antique, Weller SR, Eagle Rare 10, Blanton's, E.H. Taylor Small Batch, Penelope Estate, and Old Fitzgerald BiB 7 Year",
+      "first_printed": "2026-12-19",
+      "status": "open"
+    },
+    {
+      "id": "r25",
+      "claim": "TTB COLA label approvals: Hardin's Creek Base of the Warehouse 11 Year Bourbon, Overholt Monongahela Rye, Knob Creek Blender's Edition 9 Year, Black Maple Hill 15 Year Small Batch 3L, and Old Forester 117 Series Vintage Oak Finish",
+      "first_printed": "2026-12-19",
+      "status": "open"
+    },
+    {
+      "id": "r3",
+      "claim": "An OHLQ QR-code entry for Weller Millennium, from one shopper",
+      "first_printed": "2026-12-02",
+      "status": "open"
+    },
+    {
+      "id": "r5",
+      "claim": "Jack Daniel's Tanyard Hill Rye sold in Monday's bonus drop at some stores, one bottle each, though not on OHLQ's list",
+      "first_printed": "2026-12-08",
+      "status": "open"
+    },
+    {
+      "id": "r6",
+      "claim": "About 67,000 bottles went out in the Dec 7 bonus release",
+      "first_printed": "2026-12-08",
+      "status": "open"
+    },
+    {
+      "id": "r7",
+      "claim": "Eagle Rare 12 is coming to Ohio 'sooner than you think'",
+      "first_printed": "2026-12-10",
+      "status": "open"
+    },
+    {
+      "id": "r8",
+      "claim": "OHLQ pulled Old Charter Oak Finest Oak from its app Wednesday morning",
+      "first_printed": "2026-12-10",
+      "status": "open"
+    },
+    {
+      "id": "r9",
+      "claim": "This week's OHLQ drops include Buckner's 13, New Riff Winter Whiskey, Barrell Seagrass and Cigar Blend, Willett Wheated 8 and Rare Hare 30",
+      "first_printed": "2026-12-10",
+      "status": "open"
+    },
+    {
+      "id": "r10",
+      "claim": "One more OHLQ surprise drop before Christmas",
+      "first_printed": "2026-12-14",
+      "status": "open"
+    },
+    {
+      "id": "r11",
+      "claim": "Russell's Reserve Single Rickhouse rye (Camp Nelson F, floor 5) as a 2027 limited release",
+      "first_printed": "2026-12-14",
+      "status": "open"
+    },
+    {
+      "id": "r12",
+      "claim": "New Riff distillery-exclusive American single malts, including an 11-year sherry-then-new-oak malt",
+      "first_printed": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "r13",
+      "claim": "Nothing notable from OHLQ other than Stagg until in-person raffle events around February",
+      "first_printed": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "r14",
+      "claim": "Old Forester Tribute Decanter shows 'unavailable from supplier' in OHLQ's listings",
+      "first_printed": "2026-12-16",
+      "status": "open"
+    },
+    {
+      "id": "r15",
+      "claim": "Highland Park 13 Year Old single malt (108 proof filed)",
+      "first_printed": "2026-12-16",
+      "status": "open"
+    },
+    {
+      "id": "r16",
+      "claim": "Middle West Spirits Winter Wheat, a 95% wheat straight wheat whiskey (Columbus, Ohio)",
+      "first_printed": "2026-12-17",
+      "status": "open"
+    },
+    {
+      "id": "r17",
+      "claim": "Stores got two cases of President's Choice (bourbon or rye) in an earlier drop and one case of Birthday Bourbon last December",
+      "first_printed": "2026-12-17",
+      "status": "open"
+    },
+    {
+      "id": "r18",
+      "claim": "Some Ohio stores could pair Stagg (batch 26E) with Saturday's Old Forester special release",
+      "first_printed": "2026-12-18",
+      "status": "open"
+    },
+    {
+      "id": "r20",
+      "claim": "Dragon's Milk Origin Mox Jet (fernet-barrel, 100 pf) and Mox Sapphire (Madeira, 100 pf) Magic: The Gathering editions, plus club-only Solstice and XXO",
+      "first_printed": "2026-12-18",
+      "status": "open"
+    },
+    {
+      "id": "r21",
+      "claim": "Gentleman's Cut 'Eighteen' (Steph Curry) 18-year Tennessee straight bourbon (103.2 pf, 4 barrels / 800 bottles)",
+      "first_printed": "2026-12-18",
+      "status": "open"
+    },
+    {
+      "id": "r22",
+      "claim": "Fortuna Wheated Straight Bourbon 10 Years Old (114 pf, bottled by Rare Character)",
+      "first_printed": "2026-12-18",
+      "status": "open"
+    }
+  ],
+  "featured_expression": null,
+  "missing": []
+}
