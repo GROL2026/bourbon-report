@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-20",
+  "channels": [
+    {"name":"SLB Drinks","handle":"@slbdrinks","url":"https://www.youtube.com/@slbdrinks","channelId":"UClFDjrx4rfeR4Dsi44ZzZMw","subs":"202K","rank":1,"category":"bourbon","hosts":["Trenton"],"crawlTargets":["https://patreon.com/slbdrinks","https://instagram.com/slbdrinks","https://www.facebook.com/slbdrinks","https://slbdrinks.com","https://slbcares.org/"]},
+    {"name":"It's Bourbon Night","handle":"@ItsBourbonNight","url":"https://www.youtube.com/@ItsBourbonNight","channelId":"UCuaWfZ9zdiH_io26xWbsprg","subs":"115K","rank":2,"category":"bourbon","hosts":["Chad (stage name), Chad (stage name)"],"crawlTargets":["https://www.patreon.com/itsbourbonnight","https://www.facebook.com/itsbourbonnight","https://www.instagram.com/itsbourbonnight/","https://www.twitter.com/itsbourbonnight","https://www.amazon.com/shop/itsbourbonnight","https://www.whiskeyambitions.com"]},
+    {"name":"Durbins Bourbon","handle":"@DurbinsBourbon","url":"https://www.youtube.com/@DurbinsBourbon","channelId":"UCV9kMN51QaLDkqP6yuIoGKA","subs":"4.38K","rank":3,"category":"bourbon","hosts":["Joe","Summer"],"crawlTargets":["https://www.instagram.com/durbinsbourbon/","https://www.facebook.com/Durbins-Bourbon-128348674511660/"]},
+    {"name":"BourbonBattalion69","handle":"@BourbonBattalion69","url":"https://www.youtube.com/@BourbonBattalion69","channelId":"UCbXfpNKNKjbEnU7rMUZ4liA","subs":"268","rank":4,"category":"bourbon","hosts":[],"crawlTargets":["https://linktr.ee/bourbonbattalion"]},
+    {"name":"Chasing the Unicorn: Bourbon & American Whiskey","handle":"@ChasingtheUnicornPodcast","url":"https://www.youtube.com/@ChasingtheUnicornPodcast","channelId":"UCToHl525b-fbgMM_VSeRoGw","subs":"59","rank":5,"category":"bourbon","hosts":["Franklin"],"crawlTargets":["https://chasingtheunicornpodcast.com","https://www.facebook.com/chasingtheunicornpodcast","https://www.tiktok.com/@chasingtheunicornpodcast","https://www.instagram.com/chasingtheunicornpodcast","https://open.spotify.com/show/1IZS2wXY7nAUcL9akukblE"]}
+  ],
+  "broaderWhiskeyInWindow": [
+    {"channel":"Spirited Reviews","videoId":"WjTJSictuhg","title":"Bunnahabhain 12 Year Cask Strength 2026 | The Best Release Yet?!","ageHours":17},
+    {"channel":"Mixx Tank Productions","videoId":"tP8ELgQYRRg","ageHours":9},
+    {"channel":"Mixx Tank Productions","videoId":"lnaATUhsiYY","ageHours":35},
+    {"channel":"Whiskey Tribe","videoId":"0rv6ky_LE_U","title":"Every Mobster Ordered This Scotch by Name","ageHours":20},
+    {"channel":"Fred Minnick","videoId":"_uv-5prF4Po","title":"THE Story of My First Collab: Rum The Jewels","ageHours":45},
+    {"channel":"The Scotchy Bourbon Boys","videoId":"Q6lHcsFUBb8","ageHours":13}
+  ],
+  "videos": [
+    {"id":"BdfGrTh-cE0","channel":"@slbdrinks","url":"https://www.youtube.com/watch?v=BdfGrTh-cE0","publishDate":"2026-12-18T05:00:29-08:00","title":"The Absolute BEST Allocated Bourbons of 2026","results":{"5":"Russell's Reserve 13 Year 45th Anniversary","4":"Knob Creek 12 Year Cask Strength","3":"Silverthorn 14 Year Georgia single barrel","2":"Peerless Henry Craver Tenure 117.6 proof","1":"Wild Turkey 16 Year gold foil"}},
+    {"id":"IhufClxyJPg","channel":"@ItsBourbonNight","url":"https://www.youtube.com/watch?v=IhufClxyJPg","publishDate":"2026-12-19T13:00:01-08:00","title":"We Get Double the Oak on Day 19 of the Whiskey Tour of America!","results":{"bottle":"Dixon Dedman 2x (spelling unconfirmed), Kentucky bourbon","proof":92,"verdict":"lukewarm"}},
+    {"id":"076m0JjCc18","channel":"@ItsBourbonNight","url":"https://www.youtube.com/watch?v=076m0JjCc18","publishDate":"2026-12-18T13:00:32-08:00","title":"Today Takes Us Back To KY for a BiB! Day 18 of the Whiskey Tour of America","results":{"bottle":"Pin Hook 2026 release Kentucky straight bourbon","proof":100,"verdict":"disappointed"}},
+    {"id":"nw3xJdriA2I","channel":"@DurbinsBourbon","url":"https://www.youtube.com/watch?v=nw3xJdriA2I","publishDate":"2026-12-18T21:00:37-08:00","title":"RUSSELS RESERVE RYE SINGLE BARREL NCF","results":{"bottle":"Russell's Reserve single barrel rye NCF","proof":104,"scores":{"Summer":4,"Joe":3.5,"scale":"1-5"}}},
+    {"id":"slpbfWuV8sw","channel":"@BourbonBattalion69","url":"https://www.youtube.com/watch?v=slpbfWuV8sw","publishDate":"2026-12-19T14:11:08-08:00","title":"This Whiskey of the Year Blind THREW ME OFF!","results":{"bottle":"Penelope 18 Year American Light Whiskey","proof":139,"score":"95/100"}},
+    {"id":"34ReRZ_sYSk","channel":"@ChasingtheUnicornPodcast","url":"https://www.youtube.com/watch?v=34ReRZ_sYSk","publishDate":"2026-12-19T03:00:06-08:00","title":"An Ex-Apple Employee's Farm Beat Jameson And Hennessy","results":{"type":"news roundup"}}
+  ]
+}
