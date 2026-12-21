@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-21",
+  "partial": true,
+  "partialReason": "transcripts unavailable in built-in browser",
+  "channels": [
+    {"name": "The Bourbon Note", "handle": "@TheBourbonNote", "url": "https://www.youtube.com/@TheBourbonNote", "subs": "8.25K", "rank": 5, "category": "bourbon"},
+    {"name": "Mixx Tank", "handle": "@MixxTankProductions", "url": "https://www.youtube.com/@MixxTankProductions", "subs": "69.7K", "rank": null, "category": "broader whiskey"},
+    {"name": "Spirited Reviews", "handle": "@SpiritedReviews", "url": "https://www.youtube.com/@SpiritedReviews", "subs": "1.84K", "rank": null, "category": "broader spirits"},
+    {"name": "Whiskey Tribe", "handle": "@WhiskeyTribe", "url": "https://www.youtube.com/@WhiskeyTribe", "subs": "548K", "rank": null, "category": "broader whiskey"}
+  ],
+  "videos": [
+    {"id": "PaZuwV64QjY", "url": "https://www.youtube.com/watch?v=PaZuwV64QjY", "channel": "@TheBourbonNote", "publishDate": "2026-12-21T03:33:08-08:00", "title": "Sagamore Spirits High Rye Bourbon: REVIEW!", "results": null, "transcript": "unavailable"},
+    {"id": "dohpuUcFgL0", "url": "https://www.youtube.com/watch?v=dohpuUcFgL0", "channel": "@MixxTankProductions", "publishDate": "2026-12-20T17:51:09-08:00", "title": "ELFANOL || 2026 ADVENT DAY 20", "results": null},
+    {"id": "tP8ELgQYRRg", "url": "https://www.youtube.com/watch?v=tP8ELgQYRRg", "channel": "@MixxTankProductions", "publishDate": "2026-12-19T18:47:37-08:00", "title": "INFLUENZA D- || 2026 ADVENT DAY 19", "results": null},
+    {"id": "WjTJSictuhg", "url": "https://www.youtube.com/watch?v=WjTJSictuhg", "channel": "@SpiritedReviews", "publishDate": "2026-12-19T11:00:24-08:00", "title": "Bunnahabhain 12 Year Cask Strength 2026 | The Best Release Yet?!", "results": null},
+    {"id": "0rv6ky_LE_U", "url": "https://www.youtube.com/watch?v=0rv6ky_LE_U", "channel": "@WhiskeyTribe", "publishDate": "2026-12-19T08:00:15-08:00", "title": "Every Mobster Ordered This Scotch by Name", "results": null}
+  ],
+  "hosts": {"TheBourbonNote": "unconfirmed", "MixxTankProductions": ["Matt"]},
+  "socials_crawl_targets": {
+    "TheBourbonNote": ["https://www.patreon.com/theBourbonNote", "https://thebourbonnote.creator-spring.com/", "Instagram @theBourbonNote", "Instagram @mostlybourbon", "mailto:theBourbonNote@gmail.com"],
+    "MixxTankProductions": ["https://www.instagram.com/mixxtank", "https://www.instagram.com/adhdwhiskey", "https://www.patreon.com/adhdwhiskey"]
+  },
+  "channelsChecked": 34,
+  "unverified": ["@passorpour"]
+}
