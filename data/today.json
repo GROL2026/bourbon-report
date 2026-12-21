@@ -1,13 +1,13 @@
 {
   "schema": "bourbon-report-data/1",
-  "report_date": "2026-12-20",
-  "generated_et": "2026-12-20T08:23:00-05:00",
+  "report_date": "2026-12-21",
+  "generated_et": "2026-12-21T08:27:00-05:00",
   "sightings": [
     {
       "store": "1 Stop Liquor and Beverage",
       "city": "Cleveland",
       "region": "Northeast",
-      "seen_at": "2026-12-20T08:05:00-05:00",
+      "seen_at": "2026-12-20T08:00:00-05:00",
       "bottles": [
         {
           "name": "Eagle Rare 10 Year",
@@ -19,28 +19,13 @@
       "carried_over": false
     },
     {
-      "store": "A&C Beverage",
-      "city": "Youngstown",
-      "region": "Northeast",
-      "seen_at": "2026-12-19T09:00:00-05:00",
-      "bottles": [
-        {
-          "name": "Old Forester Special Release",
-          "batch": null
-        }
-      ],
-      "source_type": "post",
-      "source_url": "https://www.ohlq.com/events-calendar/old-forester-special-release-december-2026",
-      "carried_over": false
-    },
-    {
       "store": "Cheers",
       "city": "Toledo",
       "region": "Northwest",
-      "seen_at": "2026-12-20T08:04:00-05:00",
+      "seen_at": "2026-12-20T08:00:00-05:00",
       "bottles": [
         {
-          "name": "W.L. Weller Antique 107",
+          "name": "Weller Antique",
           "batch": null
         }
       ],
@@ -52,7 +37,7 @@
       "store": "Arrow Wine & Spirits",
       "city": "Mason",
       "region": "Southwest",
-      "seen_at": "2026-12-20T07:59:00-05:00",
+      "seen_at": "2026-12-20T08:00:00-05:00",
       "bottles": [
         {
           "name": "W.L. Weller Special Reserve",
@@ -64,58 +49,57 @@
       "carried_over": false
     },
     {
-      "store": "2 Ohio OHLQ stores",
+      "store": "Unspecified OHLQ store",
       "city": "Unknown",
       "region": "Statewide",
-      "seen_at": "2026-12-20T08:05:00-05:00",
+      "seen_at": "2026-12-20T07:40:00-05:00",
       "bottles": [
         {
-          "name": "Colonel E.H. Taylor Small Batch",
-          "batch": null
-        },
-        {
-          "name": "Blanton's Single Barrel",
+          "name": "Old Forester Birthday Bourbon",
           "batch": null
         }
       ],
-      "source_type": "stock_flag",
-      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "source_type": "post",
+      "source_url": "https://www.reddit.com/r/OhioLiquor/comments/1ypdqd6/daily_discussion_sunday_122026/",
       "carried_over": false
     }
   ],
   "events": [
     {
-      "type": "raffle",
-      "title": "HOPE for Youth Foundation Pappy Van Winkle 20-Year Raffle",
-      "date": "2026-12-20",
-      "time_et": "17:00",
-      "deadline": "2026-12-20T17:00:00-05:00",
+      "type": "store_event",
+      "title": "Bulleit Bourbon Single Barrel Signing & Tasting with Chef Christian Gill",
+      "date": "2026-12-23",
+      "time_et": "14:00",
+      "deadline": null,
       "bottles": [
-        "Pappy Van Winkle's Family Reserve 20 Year"
+        "Bulleit Bourbon Single Barrel"
       ],
-      "limit": "1,000 tickets max",
-      "ohio_eligible": "unknown",
+      "limit": "Must purchase bottle at Jungle Jim's International Market OHLQ location for signing",
+      "ohio_eligible": "yes",
       "status": "official",
-      "source_url": "https://hfyf.org/product/pappy-van-winkle-20-yr-old-bourbon-raffle-2026/"
+      "source_url": "https://www.ohlq.com/events-calendar/christian-gill-signing-and-tasting-fairfield-jungle-jims"
     },
     {
       "type": "raffle",
-      "title": "Bourbon for BackStoppers Charity Raffle",
-      "date": "2026-12-21",
-      "time_et": "17:00",
-      "deadline": "2026-12-21T15:00:00-05:00",
+      "title": "Carroll County Habitat Making Spirits Bright Bourbon Raffle 2026",
+      "date": "2026-12-30",
+      "time_et": "16:00",
+      "deadline": "2026-12-27T23:59:00-05:00",
       "bottles": [
-        "Old Rip Van Winkle 10 Year",
-        "Van Winkle Special Reserve 12 Year",
-        "Pappy Van Winkle's Family Reserve 15 Year",
-        "Pappy Van Winkle's Family Reserve 20 Year",
-        "Pappy Van Winkle's Family Reserve 23 Year",
-        "Van Winkle Family Reserve Rye"
+        "Pappy Van Winkle 12 Year",
+        "Maker's Mark Private Selection",
+        "Bardstown Single Barrel",
+        "W.L. Weller Special Reserve",
+        "Weller Antique 107",
+        "Weller 12 Year",
+        "Weller Full Proof",
+        "Weller Single Barrel",
+        "Weller CYPB"
       ],
-      "limit": null,
+      "limit": "2,000 tickets maximum ($50 each or 3 for $125)",
       "ohio_eligible": "unknown",
       "status": "official",
-      "source_url": "https://stlheronetwork.com/bourbon-for-backstoppers-raffle-2026/"
+      "source_url": "https://cchabitat.org/about/events/top-shelf-bourbon-raffle/"
     },
     {
       "type": "lottery",
@@ -124,8 +108,12 @@
       "time_et": null,
       "deadline": "2026-12-22T01:59:00-05:00",
       "bottles": [
-        "Pappy Van Winkle Collection",
-        "Buffalo Trace Antique Collection"
+        "Pappy Van Winkle 23 Year",
+        "Pappy Van Winkle 20 Year",
+        "Pappy Van Winkle 15 Year",
+        "Van Winkle Family Reserve Rye 13 Year",
+        "Van Winkle Special Reserve 12 Year",
+        "Old Rip Van Winkle 10 Year"
       ],
       "limit": null,
       "ohio_eligible": "no",
@@ -133,142 +121,154 @@
       "source_url": "https://idaholiquor.com/current-lottery/"
     },
     {
-      "type": "raffle",
-      "title": "Give 270 Whiskey Wednesdays Final Drawing",
-      "date": "2026-12-23",
+      "type": "lottery",
+      "title": "OHLQ Winter 2026 Bottle Lottery (Winners Posted)",
+      "date": "2026-12-18",
       "time_et": null,
       "deadline": null,
       "bottles": [
-        "Pappy Van Winkle",
-        "W.L. Weller"
-      ],
-      "limit": null,
-      "ohio_eligible": "unknown",
-      "status": "official",
-      "source_url": "https://give270.org/"
-    },
-    {
-      "type": "raffle",
-      "title": "Carroll County Habitat for Humanity Making Spirits Bright Bourbon Raffle",
-      "date": "2026-12-30",
-      "time_et": "16:00",
-      "deadline": "2026-12-27T23:59:00-05:00",
-      "bottles": [
+        "Colonel E.H. Taylor Bottled in Bond",
+        "Eagle Rare 17 Year",
+        "George T. Stagg",
+        "Sazerac Rye 18 Year",
+        "Thomas H. Handy",
+        "William Larue Weller",
+        "Old Rip Van Winkle 10 Year",
         "Van Winkle Special Reserve 12 Year",
-        "W.L. Weller Special Reserve",
-        "W.L. Weller Antique 107",
-        "W.L. Weller 12 Year",
-        "W.L. Weller Full Proof",
-        "W.L. Weller Single Barrel",
-        "W.L. Weller C.Y.P.B."
+        "Van Winkle Family Reserve Rye 13 Year",
+        "Pappy Van Winkle 15 Year",
+        "Pappy Van Winkle 20 Year",
+        "Pappy Van Winkle 23 Year"
       ],
-      "limit": "2,000 tickets max",
-      "ohio_eligible": "unknown",
+      "limit": "1 bottle per winner",
+      "ohio_eligible": "yes",
       "status": "official",
-      "source_url": "https://cchabitat.org/about/events/top-shelf-bourbon-raffle/"
+      "source_url": "https://www.ohlq.com/ohio-bottle-lotteries/winners/winter-bottle-lottery-2026-winners"
     }
   ],
   "new_releases": [
     {
-      "producer": "Buffalo Trace Distillery",
-      "name": "Old Fashioned Mountain Corn Kentucky Straight Corn Whiskey",
-      "proof": 100,
-      "age_years": 10,
+      "producer": "Old Forester",
+      "name": "Old Forester The 117 Series: Warehouse L Kentucky Straight Bourbon Whisky",
+      "proof": 95,
+      "age_years": null,
+      "size_ml": 375,
+      "batch": null,
+      "style": "Bourbon",
+      "price": 64.99,
+      "price_type": "MSRP",
+      "release_date": "2026-12-04",
+      "in_ohio": "no",
+      "source_url": "https://www.prnewswire.com/news-releases/old-forester-taps-historic-warehouse-l-for-newest-117-series-expression-302957307.html"
+    },
+    {
+      "producer": "Michter's",
+      "name": "Michter's 25 Year Kentucky Straight Bourbon",
+      "proof": 116.2,
+      "age_years": 25,
+      "size_ml": 750,
+      "batch": "2026",
+      "style": "Bourbon",
+      "price": 1500,
+      "price_type": "MSRP",
+      "release_date": "2026-12-01",
+      "in_ohio": "unknown",
+      "source_url": "https://kybourbon.com/industry-news/kybourbon-michters-to-release-bottling-of-25-year-bourbon-for-the-first-time-in-three-years/"
+    },
+    {
+      "producer": "Give 270 & Bespoken Spirits",
+      "name": "Heartland Heirloom Collection Vol. 1: Brown-Pusey House Bourbon",
+      "proof": 131,
+      "age_years": null,
+      "size_ml": null,
+      "batch": "Vol. 1",
+      "style": "Finished Bourbon",
+      "price": 124.99,
+      "price_type": "Retail",
+      "release_date": "2026-12-18",
+      "in_ohio": "no",
+      "source_url": "https://thewhiskeywash.com/whiskey-news/give-270-launches-bourbon-for-historic-brown-pusey-house/"
+    },
+    {
+      "producer": "Reservoir Distillery & Smithfield",
+      "name": "Smithfield Smokehouse Reserve Bourbon Whiskey with Bacon",
+      "proof": null,
+      "age_years": null,
       "size_ml": 750,
       "batch": null,
-      "style": "Corn Whiskey",
-      "price": 34.99,
-      "price_type": "Distillery shop",
-      "release_date": null,
-      "in_ohio": "no",
-      "source_url": "https://www.fredminnick.com/2026/12/14/buffalo-trace-adds-two-historic-brands-as-stand-alone-releases/"
-    },
-    {
-      "producer": "Buffalo Trace Distillery",
-      "name": "Three Feathers Whiskey",
-      "proof": 100,
-      "age_years": 10,
-      "size_ml": 375,
-      "batch": "2026",
-      "style": "Blended Straight Whiskey",
-      "price": 49.99,
-      "price_type": "Distillery shop",
-      "release_date": null,
-      "in_ohio": "no",
-      "source_url": "https://www.fredminnick.com/2026/12/14/buffalo-trace-adds-two-historic-brands-as-stand-alone-releases/"
-    },
-    {
-      "producer": "James B. Beam Distilling Co.",
-      "name": "Booker's Bourbon The Roundtable Batch",
-      "proof": 124,
-      "age_years": 7.33,
-      "size_ml": 750,
-      "batch": "2026-04",
-      "style": "Kentucky Straight Bourbon",
-      "price": 99.99,
+      "style": "Flavored Bourbon",
+      "price": 69.99,
       "price_type": "MSRP",
-      "release_date": null,
+      "release_date": "2026-12-18",
       "in_ohio": "unknown",
-      "source_url": "https://thebourbonculture.com/whiskey-news/bookers-roundtable-batch/"
-    },
-    {
-      "producer": "Still Austin Whiskey Co.",
-      "name": "Still Austin Tanager Cigar Blend Bourbon",
-      "proof": 105.3,
-      "age_years": 7,
-      "size_ml": 750,
-      "batch": "2026",
-      "style": "Straight Bourbon",
-      "price": 150,
-      "price_type": "MSRP",
-      "release_date": null,
-      "in_ohio": "unknown",
-      "source_url": "https://thedailypour.com/whiskey/bourbon/still-austin-tanager-cigar-blend-2026-release/"
-    },
-    {
-      "producer": "A. Smith Bowman Distillery",
-      "name": "Abraham Bowman Special Release #28 Sherry Finished Whiskey",
-      "proof": 118,
-      "age_years": 12,
-      "size_ml": 750,
-      "batch": "#28",
-      "style": "Sherry Finished Bourbon",
-      "price": 80,
-      "price_type": "MSRP",
-      "release_date": null,
-      "in_ohio": "no",
-      "source_url": "https://www.artfullybourbon.com/news/abraham-bowman-sherry-finished-whiskey"
+      "source_url": "https://hpj.com/2026/12/18/distillery-releases-bourbon/"
     }
   ],
   "label_filings": [
     {
-      "brand": "Buffalo Trace",
-      "name": "Buffalo Trace Experimental Collection",
-      "approved_date": "2026-12-14",
-      "ttb_id": null,
+      "brand": "Knob Creek",
+      "name": "Knob Creek Straight Bourbon Whisky Blends",
+      "approved_date": "2026-12-15",
+      "ttb_id": "26345001000174",
       "ohio_related": false,
-      "source_url": "https://whiskeynetwork.net/2026/12/ttb-label-approvals-12-14-2026/"
+      "source_url": "https://pre-pour.com/l/knob-creek-26345001000174/"
     },
     {
-      "brand": "Belle Meade",
-      "name": "Belle Meade Bourbon",
-      "approved_date": "2026-12-14",
+      "brand": "Overholt",
+      "name": "Overholt Straight Rye Whisky",
+      "approved_date": "2026-12-15",
       "ttb_id": null,
       "ohio_related": false,
-      "source_url": "https://whiskeynetwork.net/2026/12/ttb-label-approvals-12-14-2026/"
+      "source_url": "https://pre-pour.com/all/"
     },
     {
-      "brand": "Springbank",
-      "name": "Springbank 16 Year",
-      "approved_date": "2026-12-14",
+      "brand": "Maker's Mark",
+      "name": "Maker's Mark Straight Bourbon Whisky",
+      "approved_date": "2026-12-15",
       "ttb_id": null,
       "ohio_related": false,
-      "source_url": "https://whiskeynetwork.net/2026/12/ttb-label-approvals-12-14-2026/"
+      "source_url": "https://pre-pour.com/all/"
+    },
+    {
+      "brand": "Hudson Whiskey",
+      "name": "Hudson Whiskey New York Grain Bourbon",
+      "approved_date": "2026-12-15",
+      "ttb_id": null,
+      "ohio_related": false,
+      "source_url": "https://pre-pour.com/all/"
     }
   ],
   "prices": [
     {
-      "bottle": "Old Forester Tribute Decanter 2026",
+      "bottle": "Barrell Gray Label Seagrass",
+      "price": 119.99,
+      "kind": "ohlq_markdown",
+      "date": "2026-12-21",
+      "source_url": "https://www.ohlq.com/liquor/luxury-collection"
+    },
+    {
+      "bottle": "Macallan Harmony Collection 4",
+      "price": 169.99,
+      "kind": "ohlq_markdown",
+      "date": "2026-12-21",
+      "source_url": "https://www.ohlq.com/liquor/luxury-collection"
+    },
+    {
+      "bottle": "Benrinnes Special Release",
+      "price": 287.99,
+      "kind": "ohlq_markdown",
+      "date": "2026-12-21",
+      "source_url": "https://www.ohlq.com/liquor/luxury-collection"
+    },
+    {
+      "bottle": "WhistlePig 18 Year Rye",
+      "price": 399.99,
+      "kind": "ohlq_list",
+      "date": "2026-12-21",
+      "source_url": "https://www.ohlq.com/liquor/luxury-collection"
+    },
+    {
+      "bottle": "Old Forester Tribute Decanter",
       "price": 299.99,
       "kind": "ohlq_list",
       "date": "2026-12-19",
@@ -294,167 +294,139 @@
       "kind": "ohlq_list",
       "date": "2026-12-19",
       "source_url": "https://www.ohlq.com/events-calendar/old-forester-special-release-december-2026"
-    },
-    {
-      "bottle": "Willett Family Estate 27 Year Bourbon Binny's Beverage Depot Private Barrel Selection (Barrel 473)",
-      "price": 101100,
-      "kind": "auction_bid",
-      "date": "2026-12-20",
-      "source_url": "https://www.unicornauctions.com/auction/225c1d3c-5c31-4aae-9fd7-327c6baf1b6e/lot/5299a8b4-29ce-4e9f-b443-1e997387c6d5"
-    },
-    {
-      "bottle": "Widow Jane The Vaults",
-      "price": 199.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-20",
-      "source_url": "https://www.ohlq.com/liquor/luxury-collection"
-    },
-    {
-      "bottle": "WhistlePig The Boss Hog XII Feather & Flame",
-      "price": 599.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-20",
-      "source_url": "https://www.ohlq.com/liquor/luxury-collection"
-    },
-    {
-      "bottle": "W.L. Weller Millennium 2026 Uncut & Unfiltered",
-      "price": 5000,
-      "kind": "ohlq_list",
-      "date": "2026-12-20",
-      "source_url": "https://www.ohlq.com/liquor/luxury-collection"
     }
   ],
   "rumors": [
     {
       "id": "r3",
       "claim": "An OHLQ QR-code entry for Weller Millennium, from one shopper",
-      "first_printed": "2026-12-02",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r5",
       "claim": "Jack Daniel's Tanyard Hill Rye sold in Monday's bonus drop at some stores, one bottle each, though not on OHLQ's list",
-      "first_printed": "2026-12-08",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r6",
       "claim": "About 67,000 bottles went out in the Dec 7 bonus release",
-      "first_printed": "2026-12-08",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r7",
       "claim": "Eagle Rare 12 is coming to Ohio 'sooner than you think'",
-      "first_printed": "2026-12-10",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r8",
       "claim": "OHLQ pulled Old Charter Oak Finest Oak from its app Wednesday morning",
-      "first_printed": "2026-12-10",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r9",
       "claim": "This week's OHLQ drops include Buckner's 13, New Riff Winter Whiskey, Barrell Seagrass and Cigar Blend, Willett Wheated 8 and Rare Hare 30",
-      "first_printed": "2026-12-10",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r10",
       "claim": "One more OHLQ surprise drop before Christmas",
-      "first_printed": "2026-12-14",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r11",
       "claim": "Russell's Reserve Single Rickhouse rye (Camp Nelson F, floor 5) as a 2027 limited release",
-      "first_printed": "2026-12-14",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r12",
       "claim": "New Riff distillery-exclusive American single malts, including an 11-year sherry-then-new-oak malt",
-      "first_printed": "2026-12-15",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r13",
       "claim": "Nothing notable from OHLQ other than Stagg until in-person raffle events around February",
-      "first_printed": "2026-12-15",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r14",
       "claim": "Old Forester Tribute Decanter shows 'unavailable from supplier' in OHLQ's listings",
-      "first_printed": "2026-12-16",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r15",
       "claim": "Highland Park 13 Year Old single malt (108 proof filed)",
-      "first_printed": "2026-12-16",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r16",
       "claim": "Middle West Spirits Winter Wheat, a 95% wheat straight wheat whiskey (Columbus, Ohio)",
-      "first_printed": "2026-12-17",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r17",
       "claim": "Stores got two cases of President's Choice (bourbon or rye) in an earlier drop and one case of Birthday Bourbon last December",
-      "first_printed": "2026-12-17",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r18",
       "claim": "Some Ohio stores could pair Stagg (batch 26E) with Saturday's Old Forester special release",
-      "first_printed": "2026-12-18",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r20",
       "claim": "Dragon's Milk Origin Mox Jet (fernet-barrel, 100 pf) and Mox Sapphire (Madeira, 100 pf) Magic: The Gathering editions, plus club-only Solstice and XXO",
-      "first_printed": "2026-12-18",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r21",
       "claim": "Gentleman's Cut 'Eighteen' (Steph Curry) 18-year Tennessee straight bourbon (103.2 pf, 4 barrels / 800 bottles)",
-      "first_printed": "2026-12-18",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r22",
       "claim": "Fortuna Wheated Straight Bourbon 10 Years Old (114 pf, bottled by Rare Character)",
-      "first_printed": "2026-12-18",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r23",
       "claim": "About 36 bottles at each participating location for OHLQ's Dec 19 Old Forester Special Release",
-      "first_printed": "2026-12-19",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r24",
       "claim": "Saturday OHLQ allocated-drop agencies have Stagg, Weller Antique, Weller SR, Eagle Rare 10, Blanton's, E.H. Taylor Small Batch, Penelope Estate, and Old Fitzgerald BiB 7 Year",
-      "first_printed": "2026-12-19",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r25",
       "claim": "TTB COLA label approvals: Hardin's Creek Base of the Warehouse 11 Year Bourbon, Overholt Monongahela Rye, Knob Creek Blender's Edition 9 Year, Black Maple Hill 15 Year Small Batch 3L, and Old Forester 117 Series Vintage Oak Finish",
-      "first_printed": "2026-12-19",
+      "first_printed": "2026-12-21",
       "status": "open"
     },
     {
       "id": "r26",
       "claim": "TTB COLA label approvals (Dec 14): Buffalo Trace Experimental Collection (45% ABV / 90 proof) and Belle Meade Bourbon (50.0% ABV / 100 proof)",
-      "first_printed": "2026-12-20",
+      "first_printed": "2026-12-21",
       "status": "open"
     }
   ],
