@@ -1,6 +1,6 @@
 # Extra facts: instructions for Grok
 
-**Version 1.0 · goes with `redesign/report-template-v3.html`**
+**Version 1.1 · goes with `redesign/report-template-v3.html`**
 
 Each morning Claude checks a short list of extra sources and saves what it found in one file. You do **not** check those sources yourself. Your job: see that the file is fresh, add its facts to your own, check them like any other fact, and say what you did.
 
@@ -33,7 +33,7 @@ Each item has:
 1. At the start of your run, read `redesign/extra_facts.json` fresh from `main`. Do not reuse an earlier copy.
 2. **Freshness check.** If `date` is today (ET), go on. If it is another date, or the file is missing or broken, skip it and use nothing from it.
 3. **Remove repeats.** If a past report already printed the item and nothing changed, leave it out.
-4. **Check each remaining item.** Open its link. If you can confirm the facts, use them. If you cannot open the page or it says something else, leave the item out and note it in your run summary.
+4. **Check each remaining item.** Open its link. If you can confirm the facts, use them. If you cannot open the page or it says something else, leave the item out and note it in your run summary. If the page's own words do not state one detail (for example, only a link hints at it), leave that detail out and tell Wayne, so Claude can correct the file.
 5. **Add the items to `redesign/facts.json`** before you run `analyze.py`, with the same facts, links and source types. Keep the `x-` id. You decide `kind` and badges by your usual rules.
 6. If your own research disagrees with an item, record both facts with both links.
 7. Print each item in the section it names. An item becomes a headline only if it earns it under your normal rules.

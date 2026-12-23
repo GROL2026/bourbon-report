@@ -64,13 +64,13 @@
       "topic": "auction",
       "section": "briefly",
       "first_seen": "2026-12-22",
-      "title": "Rare Van Winkle bottles sold for less than in January",
+      "title": "Hammer prices for three rare Van Winkle bottles are down",
       "facts": [
-        "Whisky Advocate's December 18 auction update reports a Van Winkle Special Reserve 1985 18 year old (Binny's) at a $63,600 hammer price through Unicorn Auctions, down 25% from January.",
-        "It reports a Van Winkle Family Reserve 18 year old (Park Avenue Liquor Shop) at a $28,000 hammer price at Sotheby's, down 44%.",
-        "It reports an Old Rip Van Winkle 18 year old Blue Smoke at a $19,000 hammer price at Sotheby's, down 37%."
+        "Whisky Advocate's December 18 auction update reports a $63,600 hammer price for a Van Winkle Special Reserve 1985 18 year old for Binny's, down 25%.",
+        "It reports a $28,000 hammer price for a Van Winkle Family Reserve 18 year old for Park Avenue Liquor Shop, down 44%.",
+        "It reports a $19,000 hammer price for an Old Rip Van Winkle 18 year old Blue Smoke, down 37%."
       ],
-      "not_stated": ["sale dates", "whether buyer's fees are included"],
+      "not_stated": ["auction house for each bottle", "what each percentage is compared with", "sale dates", "whether buyer's fees are included"],
       "sources": [{"label": "Whisky Advocate", "url": "https://whiskyadvocate.com/whisky-auction-results-for-december-2026", "type": "news"}]
     }
   ],
