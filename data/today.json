@@ -1,14 +1,33 @@
 {
   "schema": "bourbon-report-data/1",
-  "report_date": "2026-12-22",
-  "generated_et": "2026-12-22T08:26:00-05:00",
+  "report_date": "2026-12-23",
+  "generated_et": "2026-12-23T08:40:36-05:00",
   "sightings": [
     {
-      "store": "Multiple OHLQ stores",
-      "city": "Cleveland",
+      "store": "Chalet Premier",
+      "city": "North Lima",
       "region": "Northeast",
-      "seen_at": "2026-12-22T08:05:00-05:00",
+      "seen_at": "2026-12-23T08:00:00-05:00",
       "bottles": [
+        {
+          "name": "W.L. Weller Special Reserve",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Elyria Liquor & Beverage",
+      "city": "Elyria",
+      "region": "Northeast",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
         {
           "name": "W.L. Weller Antique 107",
           "batch": null
@@ -16,9 +35,70 @@
         {
           "name": "Blanton's Single Barrel",
           "batch": null
-        },
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "GS Spirits",
+      "city": "Eastlake",
+      "region": "Northeast",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
         {
           "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Gino's Drive Thru",
+      "city": "Youngstown",
+      "region": "Northeast",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Mantua Gas and Beverage",
+      "city": "Mantua",
+      "region": "Northeast",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
           "batch": null
         },
         {
@@ -31,11 +111,15 @@
       "carried_over": false
     },
     {
-      "store": "Multiple OHLQ stores",
+      "store": "Milano's",
       "city": "Avon",
       "region": "Northeast",
-      "seen_at": "2026-12-22T08:05:00-05:00",
+      "seen_at": "2026-12-23T08:00:00-05:00",
       "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
         {
           "name": "W.L. Weller Antique 107",
           "batch": null
@@ -44,44 +128,6 @@
           "name": "Blanton's Single Barrel",
           "batch": null
         },
-        {
-          "name": "Colonel E.H. Taylor Small Batch",
-          "batch": null
-        }
-      ],
-      "source_type": "stock_flag",
-      "source_url": "https://bottlehuntohio.com/sightings",
-      "carried_over": false
-    },
-    {
-      "store": "Multiple OHLQ stores",
-      "city": "Northfield",
-      "region": "Northeast",
-      "seen_at": "2026-12-22T08:05:00-05:00",
-      "bottles": [
-        {
-          "name": "W.L. Weller Antique 107",
-          "batch": null
-        },
-        {
-          "name": "Blanton's Single Barrel",
-          "batch": null
-        },
-        {
-          "name": "Colonel E.H. Taylor Small Batch",
-          "batch": null
-        }
-      ],
-      "source_type": "stock_flag",
-      "source_url": "https://bottlehuntohio.com/sightings",
-      "carried_over": false
-    },
-    {
-      "store": "Multiple OHLQ stores",
-      "city": "Wooster",
-      "region": "Northeast",
-      "seen_at": "2026-12-22T08:05:00-05:00",
-      "bottles": [
         {
           "name": "Eagle Rare 10 Year",
           "batch": null
@@ -92,11 +138,15 @@
       "carried_over": false
     },
     {
-      "store": "Multiple OHLQ stores",
-      "city": "Yankee Lake",
+      "store": "Mr. C'S Beverage",
+      "city": "Cleveland",
       "region": "Northeast",
-      "seen_at": "2026-12-22T08:05:00-05:00",
+      "seen_at": "2026-12-23T08:00:00-05:00",
       "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
         {
           "name": "Eagle Rare 10 Year",
           "batch": null
@@ -104,6 +154,989 @@
       ],
       "source_type": "stock_flag",
       "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "One Stop Liquor",
+      "city": "Akron",
+      "region": "Northeast",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Proof Liquor Company",
+      "city": "Strongsville",
+      "region": "Northeast",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Ross Wine And Liquor",
+      "city": "Bay Village",
+      "region": "Northeast",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Shoreway Beverage",
+      "city": "Sheffield Lake",
+      "region": "Northeast",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Silver Spirits Liquor Agency",
+      "city": "Akron",
+      "region": "Northeast",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Tony's Wine Barrel",
+      "city": "Akron",
+      "region": "Northeast",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Warren Village Beverage",
+      "city": "Cleveland",
+      "region": "Northeast",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Chalet Premier",
+      "city": "North Lima",
+      "region": "Northeast",
+      "seen_at": "2026-12-22T08:43:00-05:00",
+      "bottles": [
+        {
+          "name": "Stagg",
+          "batch": "26E"
+        },
+        {
+          "name": "Eagle Rare 10",
+          "batch": null
+        },
+        {
+          "name": "Old Fitzgerald 7",
+          "batch": null
+        },
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "Blanton's",
+          "batch": null
+        }
+      ],
+      "source_type": "post",
+      "source_url": "https://x.com/ohiowhiskey/status/2135370586129854736",
+      "carried_over": false
+    },
+    {
+      "store": "Proof Liquor",
+      "city": "Strongsville",
+      "region": "Northeast",
+      "seen_at": "2026-12-22T15:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Stagg",
+          "batch": null
+        }
+      ],
+      "source_type": "photo",
+      "source_url": "https://www.facebook.com/groups/2272048596401136/posts/4573600809579225",
+      "carried_over": false
+    },
+    {
+      "store": "Bexley Liquor Agency",
+      "city": "Columbus",
+      "region": "Central",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Buehler's",
+      "city": "Coshocton",
+      "region": "Central",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Buehler's",
+      "city": "Galion",
+      "region": "Central",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Horseshoe Drive Thru",
+      "city": "Danville",
+      "region": "Central",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Lexington Beverage Center",
+      "city": "Mansfield",
+      "region": "Central",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Plain City Wine & Spirits",
+      "city": "Plain City",
+      "region": "Central",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Weiland's Market",
+      "city": "Columbus",
+      "region": "Central",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Air City Wine & Liquor",
+      "city": "Dayton",
+      "region": "Southwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        },
+        {
+          "name": "Woodford Reserve Masters Collection",
+          "batch": null
+        },
+        {
+          "name": "Old Forester Single Barrel Rye Barrel Proof",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Back's Deli & Drive Thru",
+      "city": "Harrison",
+      "region": "Southwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Beaver Valley Wine & Spirits",
+      "city": "Beavercreek",
+      "region": "Southwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Beckett Wine & Liquor",
+      "city": "West Chester",
+      "region": "Southwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Belmont Party Supply",
+      "city": "Dayton",
+      "region": "Southwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Brentwood Spirits",
+      "city": "Cincinnati",
+      "region": "Southwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Central Liquors",
+      "city": "Cincinnati",
+      "region": "Southwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Delhi Liquor",
+      "city": "Cincinnati",
+      "region": "Southwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Engel's Carryout",
+      "city": "Cleves",
+      "region": "Southwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Giant Liquor",
+      "city": "Kettering",
+      "region": "Southwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Gina's Liquor",
+      "city": "Dayton",
+      "region": "Southwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Jungle Jim's",
+      "city": "Cincinnati",
+      "region": "Southwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Keg 'n Cork Beverage Center",
+      "city": "Springfield",
+      "region": "Southwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Liquor Quick",
+      "city": "Trenton",
+      "region": "Southwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Noonan's Party Connection",
+      "city": "Hamilton",
+      "region": "Southwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Sharonville Liquor & Wine",
+      "city": "Sharonville",
+      "region": "Southwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "The Wine List",
+      "city": "West Chester",
+      "region": "Southwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Special Reserve",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Vandalia Carry Out",
+      "city": "Vandalia",
+      "region": "Southwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Beverage Barn",
+      "city": "Findlay",
+      "region": "Northwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Gel's Supermarket",
+      "city": "Saint Henry",
+      "region": "Northwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Miller's Market",
+      "city": "Norwalk",
+      "region": "Northwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "St. Marys Liquor",
+      "city": "Saint Marys",
+      "region": "Northwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Woodbury Market",
+      "city": "Millbury",
+      "region": "Northwest",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "W.L. Weller Special Reserve",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Ritchies Village Liquor",
+      "city": "Piketon",
+      "region": "Southeast",
+      "seen_at": "2026-12-23T08:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Colonel E.H. Taylor Small Batch",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        },
+        {
+          "name": "Eagle Rare 10 Year",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Not named",
+      "city": null,
+      "region": "Statewide",
+      "seen_at": "2026-12-22T10:50:00-05:00",
+      "bottles": [
+        {
+          "name": "Elijah Craig Barrel Proof",
+          "batch": "H-40"
+        }
+      ],
+      "source_type": "photo",
+      "source_url": "https://x.com/ohiowhiskey/status/2135402674354815385",
       "carried_over": false
     }
   ],
@@ -141,17 +1174,29 @@
     },
     {
       "type": "lottery",
-      "title": "Nashville Barrel Company 20-Year Bourbon Single Barrel Drawing",
+      "title": "Nashville Barrel Co. 20-Year Bourbon Single-Barrel Drawing",
       "date": "2026-12-12",
       "time_et": null,
       "deadline": null,
       "bottles": [
-        "Nashville Barrel Company 20-Year Single Barrel Bourbon"
+        "Nashville Barrel Co. 20-Year Bourbon Single Barrel"
       ],
-      "limit": "1 bottle per person",
+      "limit": "At most one bottle per person",
       "ohio_eligible": "yes",
       "status": "official",
-      "source_url": "https://nashvillebarrelco.com/20-year-lottery"
+      "source_url": "https://nashvillebarrelco.com/20-year-lottery/rules"
+    },
+    {
+      "type": "raffle",
+      "title": "Habitat for Humanity of Carroll County (MD) Making Spirits Bright Bourbon Raffle",
+      "date": "2026-12-30",
+      "time_et": "16:00",
+      "deadline": "2026-12-27T23:59:00-05:00",
+      "bottles": [],
+      "limit": "2,000 tickets total",
+      "ohio_eligible": "unknown",
+      "status": "official",
+      "source_url": "https://cchabitat.org/about/events/top-shelf-bourbon-raffle/"
     },
     {
       "type": "raffle",
@@ -161,26 +1206,12 @@
       "deadline": null,
       "bottles": [
         "Four Roses 16-Year Kentucky Strong",
-        "Elmer T. Lee Single Barrel Bourbon"
+        "Elmer T. Lee"
       ],
       "limit": "1,500 tickets total",
       "ohio_eligible": "yes",
       "status": "official",
       "source_url": "https://commonwealthcauses.org/bourbon/"
-    },
-    {
-      "type": "raffle",
-      "title": "Carroll County Habitat Making Spirits Bright Bourbon Raffle 2026",
-      "date": "2026-12-30",
-      "time_et": "16:00",
-      "deadline": "2026-12-27T23:59:00-05:00",
-      "bottles": [
-        "Van Winkle Special Reserve 12 Year"
-      ],
-      "limit": "2,000 tickets total",
-      "ohio_eligible": "no",
-      "status": "official",
-      "source_url": "https://cchabitat.org/about/events/top-shelf-bourbon-raffle/"
     },
     {
       "type": "raffle",
@@ -191,212 +1222,199 @@
       "bottles": [
         "Pappy Van Winkle's Family Reserve 15 Year",
         "Van Winkle Special Reserve 12 Year",
-        "George T. Stagg"
+        "Old Rip Van Winkle 10 Year",
+        "George T. Stagg",
+        "Jack Daniel's 12",
+        "Blanton's Gold",
+        "W.L. Weller 12 Year",
+        "W.L. Weller Antique 107"
       ],
       "limit": "150 tickets total",
-      "ohio_eligible": "no",
+      "ohio_eligible": "unknown",
       "status": "official",
       "source_url": "https://got-your-6-foundation.myshopify.com/products/gy6-x-top-shot-top-shots-in-2027-bourbon-raffle"
     },
     {
       "type": "lottery",
-      "title": "Wake County ABC 2026 Holiday Lottery",
+      "title": "Wake County ABC (NC) 2026 Holiday Lottery",
       "date": null,
       "time_et": null,
       "deadline": "2027-01-15T10:00:00-05:00",
       "bottles": [],
-      "limit": "1 entry per person",
+      "limit": "One entry per person",
       "ohio_eligible": "no",
       "status": "official",
       "source_url": "https://wakeabc.com/lottery/"
     },
     {
+      "type": "lottery",
+      "title": "Orange County ABC (NC) 2027 Annual Specialty/Limited Batch Lottery",
+      "date": "2027-01-01",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [],
+      "limit": null,
+      "ohio_eligible": "no",
+      "status": "official",
+      "source_url": "https://orangeabc.com/specialty-lottery/"
+    },
+    {
       "type": "raffle",
-      "title": "Liquor Junction 2026-2027 Whiskey Family Raffle",
+      "title": "Liquor Junction (MA) Whiskey Raffle 2026-2027",
       "date": "2027-01-28",
       "time_et": null,
       "deadline": "2027-01-24T21:00:00-05:00",
-      "bottles": [
-        "Michter's 25 Year",
-        "Bulleit 95 Rye 20 Year",
-        "Four Roses Limited Edition Small Batch 2026"
-      ],
+      "bottles": [],
       "limit": null,
       "ohio_eligible": "no",
       "status": "official",
       "source_url": "https://www.ljwhiskeyfamily.com/raffle.html"
-    },
-    {
-      "type": "lottery",
-      "title": "Orange County ABC 2027 Annual Specialty Lottery",
-      "date": "2027-01-01",
-      "time_et": null,
-      "deadline": "2027-11-30T23:59:00-05:00",
-      "bottles": [],
-      "limit": "1 entry per person",
-      "ohio_eligible": "no",
-      "status": "official",
-      "source_url": "https://orangeabc.com/specialty-lottery/"
     }
   ],
   "new_releases": [
     {
-      "producer": "Public Barrel",
-      "name": "Tall Tales Vol. 1: S. J. McCord Cigar Blend",
-      "proof": 119.4,
-      "age_years": 8,
-      "size_ml": 750,
-      "batch": "Vol. 1",
-      "style": "Finished Bourbon",
-      "price": 129.99,
-      "price_type": "MSRP",
-      "release_date": "2027-01-01",
-      "in_ohio": "unknown",
-      "source_url": "https://www.fredminnick.com/2026/12/21/public-barrel-marianne-eaves-release-tall-tales-whiskey-collection/"
-    },
-    {
-      "producer": "Chattanooga Whiskey",
-      "name": "2026 Vault Series: Cabernet Cask Finished Rye",
-      "proof": 121.6,
+      "producer": "Watershed Distillery",
+      "name": "Watershed bourbon finished in port wine casks, Batch 003",
+      "proof": null,
       "age_years": null,
-      "size_ml": 375,
-      "batch": "2026 Vault Series",
-      "style": "Finished Rye",
-      "price": 46.99,
+      "size_ml": null,
+      "batch": "Batch 003",
+      "style": "Finished Bourbon",
+      "price": 79.99,
       "price_type": "Distillery shop",
-      "release_date": "2026-12-10",
-      "in_ohio": "no",
-      "source_url": "https://www.breakingbourbon.com/bourbon-whiskey-press-releases/chattanooga-whiskey-cracks-open-its-2026-vault-series-four-single-barrels-five-years-in-silver-oak-cabernet-casks"
-    },
-    {
-      "producer": "Nashville Barrel Company",
-      "name": "Nashville Barrel Company 20-Year Single Barrel Bourbon",
-      "proof": null,
-      "age_years": 20,
-      "size_ml": null,
-      "batch": null,
-      "style": "Bourbon",
-      "price": 499,
-      "price_type": "Retail",
-      "release_date": "2026-12-12",
-      "in_ohio": "unknown",
-      "source_url": "https://nashvillebarrelco.com/20-year-lottery"
-    },
-    {
-      "producer": "Rhythm River Distillery",
-      "name": "Rivertown Whiskey Lineup",
-      "proof": null,
-      "age_years": null,
-      "size_ml": null,
-      "batch": null,
-      "style": "Whiskey",
-      "price": null,
-      "price_type": null,
       "release_date": null,
-      "in_ohio": "unknown",
-      "source_url": "https://thewhiskeywash.com/whiskey-news/the-kentucky-town-that-gave-us-peerless-bourbon-has-a-new-distillery/"
+      "in_ohio": "on_shelves",
+      "source_url": "https://www.watersheddistillery.com/fall-finishing-series-26-port"
     },
     {
-      "producer": "Paul John",
-      "name": "Paul John 2026 Christmas Edition Moscatel Cask Finish Single Malt",
+      "producer": "Watershed Distillery",
+      "name": "Watershed bourbon finished in Great Lakes Christmas Ale barrels, Batch 002",
       "proof": null,
       "age_years": null,
       "size_ml": null,
-      "batch": "2026 Christmas Edition",
-      "style": "Single Malt",
-      "price": null,
-      "price_type": null,
-      "release_date": "2026-12-21",
-      "in_ohio": "unknown",
-      "source_url": "https://thewhiskeywash.com/whiskey-news/paul-john-unveils-2026-christmas-edition-moscatel-cask-finish-single-malt/"
+      "batch": "Batch 002",
+      "style": "Finished Bourbon",
+      "price": 64.99,
+      "price_type": "Distillery shop",
+      "release_date": null,
+      "in_ohio": "ohio_distillery",
+      "source_url": "https://www.watersheddistillery.com/watershed-great-lakes-26"
     },
     {
-      "producer": "Give 270",
-      "name": "Heartland Heirloom Vol. 1: The Brown-Pusey House",
-      "proof": 131,
-      "age_years": 7,
+      "producer": "Minden Mill",
+      "name": "Minden Mill Estate Edition American Single Malt Cigar Batch",
+      "proof": 103.6,
+      "age_years": null,
       "size_ml": null,
-      "batch": "Vol. 1",
-      "style": "Finished Bourbon",
-      "price": 124.99,
-      "price_type": "Retail",
-      "release_date": "2026-12-18",
+      "batch": "Estate Edition",
+      "style": "American Single Malt",
+      "price": 74.99,
+      "price_type": "MSRP",
+      "release_date": null,
       "in_ohio": "no",
-      "source_url": "https://barreldex.com/alerts/"
+      "source_url": "https://thewhiskeywash.com/whiskey-news/minden-mill-estate-edition-three-limited-whiskeys-debut/"
+    },
+    {
+      "producer": "Minden Mill",
+      "name": "Minden Mill Estate Edition Nevada Straight Rye, orange sherry finish",
+      "proof": 100.0,
+      "age_years": null,
+      "size_ml": null,
+      "batch": "Estate Edition",
+      "style": "Finished Rye",
+      "price": 64.99,
+      "price_type": "MSRP",
+      "release_date": null,
+      "in_ohio": "no",
+      "source_url": "https://thewhiskeywash.com/whiskey-news/minden-mill-estate-edition-three-limited-whiskeys-debut/"
+    },
+    {
+      "producer": "Minden Mill",
+      "name": "Minden Mill Estate Edition cask-strength Nevada Blended Whiskey",
+      "proof": 111.6,
+      "age_years": null,
+      "size_ml": null,
+      "batch": "Estate Edition",
+      "style": "Blended Whiskey",
+      "price": 69.99,
+      "price_type": "MSRP",
+      "release_date": null,
+      "in_ohio": "no",
+      "source_url": "https://thewhiskeywash.com/whiskey-news/minden-mill-estate-edition-three-limited-whiskeys-debut/"
     }
   ],
   "label_filings": [
     {
-      "brand": "Rented Acres",
-      "name": "Rented Acres Bourbon",
-      "approved_date": "2026-12-18",
-      "ttb_id": null,
-      "ohio_related": true,
-      "source_url": "https://pre-pour.com/archive/2026-12-14/whiskey/"
-    },
-    {
-      "brand": "Cincinnati Distilling",
-      "name": "Cincinnati Distilling Root Beer Rye",
-      "approved_date": "2026-12-18",
-      "ttb_id": null,
-      "ohio_related": true,
-      "source_url": "https://pre-pour.com/archive/2026-12-14/whiskey/"
-    },
-    {
-      "brand": "Still Austin",
-      "name": "Still Austin Distillery Exclusive Double Oaked Bourbon",
-      "approved_date": "2026-12-17",
+      "brand": "Jack Daniel's",
+      "name": "Jack Daniel's 14 Years Old Batch 3",
+      "approved_date": null,
       "ttb_id": null,
       "ohio_related": false,
-      "source_url": "https://pre-pour.com/archive/2026-12-14/whiskey/"
+      "source_url": "https://spiritus.sh/blog"
     },
     {
-      "brand": "Woodford Reserve",
-      "name": "Woodford Reserve Holiday 2026",
-      "approved_date": "2026-12-17",
+      "brand": "Journey by Cross River",
+      "name": "Journey Continuum",
+      "approved_date": null,
       "ttb_id": null,
       "ohio_related": false,
-      "source_url": "https://pre-pour.com/archive/2026-12-14/whiskey/"
+      "source_url": "https://spiritus.sh/blog"
     },
     {
-      "brand": "Joseph Magnus",
-      "name": "Joseph Magnus Single Barrel Straight Rye Whiskey",
-      "approved_date": "2026-12-18",
+      "brand": "Stranahan's",
+      "name": "Stranahan's Caribbean rum cask Distiller's Experimental Series",
+      "approved_date": null,
       "ttb_id": null,
       "ohio_related": false,
-      "source_url": "https://pre-pour.com/archive/2026-12-14/whiskey/"
+      "source_url": "https://spiritus.sh/blog"
     },
     {
-      "brand": "Rare Character",
-      "name": "Rare Character Tennessee Walker",
-      "approved_date": "2026-12-16",
+      "brand": "Macallan",
+      "name": "Macallan 14 Chromatic No. 8",
+      "approved_date": null,
       "ttb_id": null,
       "ohio_related": false,
-      "source_url": "https://pre-pour.com/archive/2026-12-14/whiskey/"
+      "source_url": "https://spiritus.sh/blog"
     },
     {
-      "brand": "Jim Gaffigan",
-      "name": "Jim Gaffigan A 35 Year Career Single Barrel Bourbon",
-      "approved_date": "2026-12-16",
+      "brand": "Buffalo Trace",
+      "name": "Single Oak Wheated Bourbon",
+      "approved_date": "2026-12-21",
       "ttb_id": null,
       "ohio_related": false,
-      "source_url": "https://pre-pour.com/archive/2026-12-14/whiskey/"
+      "source_url": "https://www.hiproof.com/blogs/label-watch"
     },
     {
-      "brand": "Dark Arts Whiskey House",
-      "name": "Dark Arts Whiskey House Cask Strength",
+      "brand": "New Riff",
+      "name": "New Riff Silver Grove 6 Year Straight Malted Rye",
       "approved_date": "2026-12-18",
       "ttb_id": null,
       "ohio_related": false,
-      "source_url": "https://pre-pour.com/archive/2026-12-14/whiskey/"
+      "source_url": "https://www.hiproof.com/blogs/label-watch"
     },
     {
-      "brand": "Dark Arts Whiskey House",
-      "name": "Dark Arts Whiskey House Straight Rye",
-      "approved_date": "2026-12-18",
+      "brand": "Knob Creek",
+      "name": "Knob Creek Blender's Edition",
+      "approved_date": null,
       "ttb_id": null,
       "ohio_related": false,
-      "source_url": "https://pre-pour.com/archive/2026-12-14/whiskey/"
+      "source_url": "https://chasingtheunicornpodcast.com/labels/"
+    },
+    {
+      "brand": "Cedar Ridge",
+      "name": "Cedar Ridge Shed5 Rye",
+      "approved_date": null,
+      "ttb_id": null,
+      "ohio_related": false,
+      "source_url": "https://chasingtheunicornpodcast.com/labels/"
+    },
+    {
+      "brand": "Garrison Brothers",
+      "name": "Garrison Brothers Madeira Cask Strength",
+      "approved_date": null,
+      "ttb_id": null,
+      "ohio_related": false,
+      "source_url": "https://chasingtheunicornpodcast.com/labels/"
     }
   ],
   "prices": [
@@ -404,120 +1422,113 @@
       "bottle": "Bulleit Bourbon Single Barrel",
       "price": 59.99,
       "kind": "ohlq_list",
-      "date": "2026-12-22",
-      "source_url": "https://www.ohlq.com/events-calendar/christian-gill-signing-and-tasting-fairfield-jungle-jims"
+      "date": "2026-12-23",
+      "source_url": "https://www.ohlq.com/liquor/exclusives?dir=desc&sort=newest"
     },
     {
-      "bottle": "Jack Daniel's Single Barrel Coy Hill Rye",
-      "price": 89.99,
+      "bottle": "Blade and Bow 30 Year Cask Strength",
+      "price": 2499.98,
       "kind": "ohlq_list",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
     },
     {
       "bottle": "Rare Character Fortuna 17 Year Kentucky Straight Bourbon",
       "price": 699.99,
       "kind": "ohlq_list",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
     },
     {
-      "bottle": "Rare Character Black Maple Hill Small Batch 11 Year Rye",
-      "price": 199.99,
+      "bottle": "Jack Daniel's Single Barrel Coy Hill Rye",
+      "price": 89.99,
       "kind": "ohlq_list",
-      "date": "2026-12-22",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Still Austin Bottled in Bond White Corn Bourbon",
-      "price": 84.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-22",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Redwood Empire The Hyperion",
-      "price": 99.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-22",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "13th Colony 113 Maple Finished Bourbon",
-      "price": 62.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-22",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Castle & Key 2026 Experimental Release",
-      "price": 64.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
     },
     {
       "bottle": "High Bank Distillery Double Oaked Bourbon",
       "price": 69.99,
       "kind": "ohlq_list",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
     },
     {
       "bottle": "Middle West Spirits Service Bar Private Blend",
       "price": 99.99,
       "kind": "ohlq_list",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
     },
     {
-      "bottle": "High & Wicked Saints & Scholar 20 Year",
-      "price": 299.99,
+      "bottle": "Barrell Gray Label Seagrass",
+      "price": 119.99,
       "kind": "ohlq_markdown",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source_url": "https://www.ohlq.com/liquor/luxury-collection"
     },
     {
-      "bottle": "Redbreast 21 Year",
-      "price": 349.99,
+      "bottle": "Macallan Harmony Collection 4",
+      "price": 169.99,
       "kind": "ohlq_markdown",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source_url": "https://www.ohlq.com/liquor/luxury-collection"
     },
     {
-      "bottle": "The Glenlivet XXV",
-      "price": 699.99,
+      "bottle": "Dark Arts SBW Small Batch Blend Cask Strength",
+      "price": 159.99,
       "kind": "ohlq_markdown",
-      "date": "2026-12-22",
-      "source_url": "https://www.ohlq.com/liquor/luxury-collection"
+      "date": "2026-12-23",
+      "source_url": "https://www.ohlq.com/liquor/exclusives?dir=desc&sort=newest"
     },
     {
-      "bottle": "Glenmorangie Signet",
-      "price": 249.99,
+      "bottle": "Bulleit Manhattan Cocktail RTD",
+      "price": 17.99,
       "kind": "ohlq_markdown",
-      "date": "2026-12-22",
-      "source_url": "https://www.ohlq.com/liquor/luxury-collection"
-    },
-    {
-      "bottle": "Frey Ranch Bottled in Bond Rye",
-      "price": 35.99,
-      "kind": "ohlq_markdown",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source_url": "https://www.ohlq.com/liquor/whiskey"
     },
     {
-      "bottle": "TX Straight Bourbon",
-      "price": 31.99,
-      "kind": "ohlq_markdown",
-      "date": "2026-12-22",
-      "source_url": "https://www.ohlq.com/liquor/whiskey"
+      "bottle": "Van Winkle Special Reserve 1985 18 year old for Binny's",
+      "price": 63600,
+      "kind": "secondary_sale",
+      "date": "2026-12-18",
+      "source_url": "https://whiskyadvocate.com/whisky-auction-results-for-december-2026"
     },
     {
-      "bottle": "Willett Family Estate 27 Year Binny's Barrel #473",
-      "price": 102400,
+      "bottle": "Van Winkle Family Reserve 18 year old for Park Avenue Liquor Shop",
+      "price": 28000,
+      "kind": "secondary_sale",
+      "date": "2026-12-18",
+      "source_url": "https://whiskyadvocate.com/whisky-auction-results-for-december-2026"
+    },
+    {
+      "bottle": "Old Rip Van Winkle 18 year old Blue Smoke",
+      "price": 19000,
+      "kind": "secondary_sale",
+      "date": "2026-12-18",
+      "source_url": "https://whiskyadvocate.com/whisky-auction-results-for-december-2026"
+    },
+    {
+      "bottle": "Old Forester Birthday Bourbon 2015",
+      "price": 465,
       "kind": "secondary_sale",
       "date": "2026-12-20",
-      "source_url": "https://thewhiskeywash.com/whiskey-news/this-100-bottle-of-bourbon-just-sold-for-102400-at-auction/"
+      "source_url": "https://chasingtheunicornpodcast.com/awib/awib-2026-12-23-still-austin-tanager-cigar-blend-price-150-seven-years/"
+    },
+    {
+      "bottle": "Old Fitzgerald 11 Year Bottled In Bond",
+      "price": 235,
+      "kind": "secondary_sale",
+      "date": "2026-12-20",
+      "source_url": "https://chasingtheunicornpodcast.com/awib/awib-2026-12-23-still-austin-tanager-cigar-blend-price-150-seven-years/"
+    },
+    {
+      "bottle": "William Larue Weller 2019",
+      "price": 975,
+      "kind": "secondary_sale",
+      "date": "2026-12-20",
+      "source_url": "https://chasingtheunicornpodcast.com/awib/awib-2026-12-23-still-austin-tanager-cigar-blend-price-150-seven-years/"
     }
   ],
   "rumors": [
@@ -670,8 +1681,30 @@
       "claim": "January 2027 national releases: Bulleit 95 Rye 20 Year, E.H. Taylor Cured Oak, Heaven Hill Phoenix member allocation, and Jack Daniel's Twice Barreled Heritage Rye",
       "first_printed": "2026-12-22",
       "status": "open"
+    },
+    {
+      "id": "r30",
+      "claim": "Elijah Craig Barrel Proof batch H-40 has landed in Ohio",
+      "first_printed": "2026-12-23",
+      "status": "open"
+    },
+    {
+      "id": "r31",
+      "claim": "Stagg 26E Tuesday Dec 22 drop at Chalet Premier, North Lima: 3 cases Stagg, 1 case ER, 2 cases Old Fitz 7, 4 cases EHT SmB, 4 cases Blanton's",
+      "first_printed": "2026-12-23",
+      "status": "open"
+    },
+    {
+      "id": "r32",
+      "claim": "TTB COLA approvals Dec 19-23 include Jack Daniel's 14 Years Old Batch 3 (barrel proof, filed at 125 proof), Journey Continuum cask-strength bourbon finished in cabernet and port barrels, Stranahan's Caribbean rum cask experimental series (450 bottles), Single Oak Wheated Bourbon (90 proof) and New Riff Silver Grove 6 Year Malted Rye",
+      "first_printed": "2026-12-23",
+      "status": "open"
     }
   ],
-  "featured_expression": null,
+  "featured_expression": {
+    "name": "Very Olde St. Nick",
+    "date": "2026-12-23",
+    "url": "https://bourbon.fairclouds.com/#featured-expression"
+  },
   "missing": []
 }
