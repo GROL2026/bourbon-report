@@ -130,7 +130,15 @@ def fetch_all(token: str, now: datetime):
         start, end = bounds[key]
         params = range_params(start, end)
         try:
-            status, body = call("/api/v0/stats/total", params)
+            try:
+                status, body = call("/api/v0/stats/total", params)
+            except ApiError as err:
+                # GoatCounter seems to answer 404 to the key's first request of the day, then works. Ask once more.
+                if key != "today" or err.status != 404:
+                    raise
+                log_fail("/api/v0/stats/total (trying once more)", params, err)
+                time.sleep(1)
+                status, body = call("/api/v0/stats/total", params)
         except ApiError as err:
             log_fail("/api/v0/stats/total", params, err)
             data["failures"]["total-" + key] = err.status
