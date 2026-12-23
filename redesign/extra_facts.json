@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-22",
+  "generated_et": "2026-12-22T19:03:00-05:00",
+  "items": [
+    {
+      "id": "x-watershed-great-lakes-christmas-ale-b002",
+      "topic": "release",
+      "section": "releases",
+      "first_seen": "2026-12-22",
+      "title": "Watershed bourbon finished in Great Lakes Christmas Ale barrels, Batch 002",
+      "facts": [
+        "Watershed Distillery (Columbus, Ohio) lists a bourbon finished for 9 months in Great Lakes Christmas Ale barrels, Batch 002.",
+        "The price is $64.99 plus tax.",
+        "Watershed calls it Ohio only and lists its bottle shop at 1145 Chesapeake Ave, Suite D, Columbus."
+      ],
+      "not_stated": ["proof", "age", "release date", "bottle count", "whether OHLQ stores carry it"],
+      "sources": [{"label": "Watershed Distillery", "url": "https://www.watersheddistillery.com/watershed-great-lakes-26", "type": "official"}]
+    },
+    {
+      "id": "x-watershed-fall-finishing-port-b003",
+      "topic": "release",
+      "section": "releases",
+      "first_seen": "2026-12-22",
+      "title": "Watershed bourbon finished in port wine casks, Batch 003",
+      "facts": [
+        "Watershed Distillery (Columbus, Ohio) lists a bourbon finished in port wine casks, Batch 003.",
+        "The price is $79.99 plus tax.",
+        "Watershed says it is available now at select OHLQ locations.",
+        "Watershed calls it the first release in its 2026 Fall Finishing Series."
+      ],
+      "not_stated": ["proof", "age", "release date", "bottle count", "which OHLQ locations"],
+      "sources": [{"label": "Watershed Distillery", "url": "https://www.watersheddistillery.com/fall-finishing-series-26-port", "type": "official"}]
+    },
+    {
+      "id": "x-guide-weller-antique-107-2026-12",
+      "topic": "price_guide",
+      "section": "briefly",
+      "first_seen": "2026-12-22",
+      "title": "Price guide estimate: Weller Antique 107",
+      "facts": [
+        "The Bourbon Brown Book, a price guide, lists Weller Antique 107 at $50 retail.",
+        "Its resale estimate is $80 for local pickup or $90 shipped.",
+        "It marks the price trend as down and its advice as wait. Updated December 2026."
+      ],
+      "not_stated": ["number of sales behind the estimate"],
+      "sources": [{"label": "Bourbon Brown Book", "url": "https://thebourbonculture.com/the-bourbon-brown-book/", "type": "tracker"}]
+    },
+    {
+      "id": "x-guide-blantons-single-barrel-2026-11",
+      "topic": "price_guide",
+      "section": "briefly",
+      "first_seen": "2026-12-22",
+      "title": "Price guide estimate: Blanton's Single Barrel (93 proof, US version)",
+      "facts": [
+        "The Bourbon Brown Book, a price guide, lists Blanton's Single Barrel (93 proof, US version) at $65 retail.",
+        "Its resale estimate is $90 for a local deal or $110 shipped.",
+        "It marks the price trend as slightly down and its advice as wait. Updated November 2026."
+      ],
+      "not_stated": ["number of sales behind the estimate"],
+      "sources": [{"label": "Bourbon Brown Book", "url": "https://thebourbonculture.com/the-bourbon-brown-book/", "type": "tracker"}]
+    },
+    {
+      "id": "x-auction-van-winkle-2026-12",
+      "topic": "auction",
+      "section": "briefly",
+      "first_seen": "2026-12-22",
+      "title": "Rare Van Winkle bottles sold for less than in January",
+      "facts": [
+        "Whisky Advocate's December 18 auction update reports a Van Winkle Special Reserve 1985 18 year old (Binny's) at a $63,600 hammer price through Unicorn Auctions, down 25% from January.",
+        "It reports a Van Winkle Family Reserve 18 year old (Park Avenue Liquor Shop) at a $28,000 hammer price at Sotheby's, down 44%.",
+        "It reports an Old Rip Van Winkle 18 year old Blue Smoke at a $19,000 hammer price at Sotheby's, down 37%."
+      ],
+      "not_stated": ["sale dates", "whether buyer's fees are included"],
+      "sources": [{"label": "Whisky Advocate", "url": "https://whiskyadvocate.com/whisky-auction-results-for-december-2026", "type": "news"}]
+    }
+  ],
+  "source_log": [
+    {"source": "Whisky Advocate new releases", "url": "https://whiskyadvocate.com/Tag/New-Releases", "interval_days": 1, "last_ok": "2026-12-22", "result": "ok; newest items already printed in past reports"},
+    {"source": "Whisky Advocate auctions", "url": "https://whiskyadvocate.com/tag/auctions", "interval_days": 7, "last_ok": "2026-12-22", "result": "ok"},
+    {"source": "Bourbon Culture release calendar", "url": "https://thebourbonculture.com/bourbon-release-calendar/", "interval_days": 7, "last_ok": "2026-12-22", "result": "ok; December entries already printed in past reports"},
+    {"source": "Bourbon Brown Book", "url": "https://thebourbonculture.com/the-bourbon-brown-book/", "interval_days": 7, "last_ok": "2026-12-22", "result": "ok; 32 bottles free to read"},
+    {"source": "Watershed Distillery", "url": "https://www.watersheddistillery.com/limited-releases", "interval_days": 7, "last_ok": "2026-12-22", "result": "ok"},
+    {"source": "Cleveland Whiskey", "url": "https://clevelandwhiskey.com/our-whiskey/", "interval_days": 7, "last_ok": "2026-12-22", "result": "ok; no prices on page, nothing marked new"},
+    {"source": "Middle West Spirits", "url": "https://middlewestspirits.com/", "interval_days": 7, "last_ok": null, "result": "age check only"},
+    {"source": "Ohio Legislature HB 160", "url": "https://www.legislature.ohio.gov/legislation/136/hb160", "interval_days": 28, "last_ok": "2026-12-22", "result": "ok; in House committee"}
+  ],
+  "previous_report_check": {"report_date": null, "status": "first file; nothing to check yet"},
+  "seen": {
+    "x-watershed-great-lakes-christmas-ale-b002": "2026-12-22",
+    "x-watershed-fall-finishing-port-b003": "2026-12-22",
+    "x-guide-weller-antique-107-2026-12": "2026-12-22",
+    "x-guide-blantons-single-barrel-2026-11": "2026-12-22",
+    "x-auction-van-winkle-2026-12": "2026-12-22"
+  }
+}
