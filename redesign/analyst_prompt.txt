@@ -72,6 +72,10 @@ HARD RULES
 18. Dates. Keep each fact's own date. Never call earlier data "today". If a store
     list or flag count comes from a prior day's rundown, name that day ("Saturday's
     rundown"). Never say "today" or "this week" unless the fact is dated that way.
+    A ledger row's first_printed is the day WE printed the claim, not the day it was
+    posted. Date a post only from the fact that gives the post's own date. If one
+    account has several posts, match each date to its own post. If no fact gives the
+    post's date, leave the date out.
 19. Source labels. Use the evidence label "Official" only when the fact's source is
     an official body (OHLQ, a state agency, a distillery or brand). A news site, blog,
     forum or retailer is not Official; label it by what it is (Single report, etc.).

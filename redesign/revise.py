@@ -36,7 +36,8 @@ field exactly as it is. Objection kinds:
 - incomplete: the sentence is true but leaves something out. Add what is missing, using only
   facts or grok_corrections that carry a source.
 - cannot_verify: Grok could not confirm it. State only what the facts support, or delete it.
-Use a grok_corrections entry only if it has a source; name that source in the text (rule 22).
+Use a grok_corrections entry only if it has a source; name that source in the text in plain
+words (rule 22), for example "@account on X". Never put a web address in the text.
 Every other rule above still applies. Return the full analysis.json again, same schema."""
 
 

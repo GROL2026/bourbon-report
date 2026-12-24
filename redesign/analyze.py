@@ -120,7 +120,7 @@ def fact_check(facts, out):
 
 
 # ---- deterministic checks and the final gate (code, not Claude) -----------------
-SENT = re.compile(r'(?<=[.!?])\s+(?=[A-Z$0-9"“(])')
+SENT = re.compile(r'(?<=[.!?])\s+(?=[A-Z$0-9"“(@])')
 NUM = re.compile(r"\$?\d[\d,]*\.?\d*%?")
 
 def _nums(text):
