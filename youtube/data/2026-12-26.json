@@ -1,0 +1,25 @@
+{
+ "date":"2026-12-26",
+ "generatedET":"2026-12-26T07:55",
+ "windowHours":48,
+ "channels":[
+  {"name":"SLB Drinks","handle":"@slbdrinks","url":"https://www.youtube.com/@slbdrinks","subs":"202K","rank":1,"category":"bourbon","crawlTargets":["https://patreon.com/slbdrinks","https://slbdrinks.com","https://instagram.com/slbdrinks","https://www.facebook.com/slbdrinks","https://apps.apple.com/us/app/onlydrams/id6446233656","slbdrinks@gmail.com"]},
+  {"name":"Bourbon Junkies","handle":"@BourbonJunkies","url":"https://www.youtube.com/@BourbonJunkies","subs":"143K","rank":2,"category":"bourbon","crawlTargets":["https://patreon.com/bourbonjunkies","https://discord.gg/tpp7NyBvdQ","http://www.bourbonjunk.com","http://instagram.com/BourbonJunkies","https://www.facebook.com/groups/2040101716104283/","Bourbonjunk@gmail.com"]},
+  {"name":"The Bourbon Note","handle":"@TheBourbonNote","url":"https://www.youtube.com/@TheBourbonNote","subs":"8.26K","rank":3,"category":"bourbon","crawlTargets":["https://www.patreon.com/theBourbonNote","https://thebourbonnote.creator-spring.com/","Instagram @theBourbonNote, @mostlybourbon","theBourbonNote@gmail.com"]},
+  {"name":"Bourbon Bill","handle":"@BourbonBill","url":"https://www.youtube.com/@BourbonBill","subs":"6.12K","rank":4,"category":"bourbon","crawlTargets":["https://www.patreon.com/BourbonBill","Bourbonandbill@gmail.com"]},
+  {"name":"Beyond The Barrel Bourbon","handle":"@BeyondTheBarrelBourbon","url":"https://www.youtube.com/@BeyondTheBarrelBourbon","subs":"942","rank":5,"category":"bourbon","crawlTargets":["Discord (QR in videos)"]},
+  {"name":"Mixx Tank","handle":"@MixxTankProductions","subs":"69.7K","category":"broader whiskey","note":"Advent Days 24 and 25 in window"},
+  {"name":"Whiskey Vault","handle":"@WhiskeyVault","subs":"445K","category":"broader whiskey","note":"Bushmills 27 Year video 44h ago"}
+ ],
+ "videos":[
+  {"id":"n7qBig0afmQ","url":"https://www.youtube.com/watch?v=n7qBig0afmQ","channel":"@slbdrinks","publishDate":"2026-12-25T05:00:27-08:00","title":"An SLB Christmas Story","results":"Holiday message and tribute to friend John; short taste of unnamed ~$300 bottle (oak, Luxardo cherry, molasses)"},
+  {"id":"slBwwJ1yEkA","url":"https://www.youtube.com/watch?v=slBwwJ1yEkA","channel":"@BourbonJunkies","publishDate":"2026-12-24T09:15:14-08:00","title":"Badvent! Day 24! Another Headshot!?","results":"Wild Turkey Austin Nichols gold foil 16yr, 134 proof, straight bourbon not finished (garbled, verify); top-3 of year"},
+  {"id":"O4W0OFJP63k","url":"https://www.youtube.com/watch?v=O4W0OFJP63k","channel":"@TheBourbonNote","publishDate":"2026-12-24T05:47:02-08:00","title":"Is Elijah Craig Barrel Proof Back?! ECBP H-40: REVIEW!","results":"ECBP H40, 12yr 8mo, 124.4 proof; positive, nutty, some tannic heat; no score"},
+  {"id":"Bfs5ThrOcpQ","url":"https://www.youtube.com/watch?v=Bfs5ThrOcpQ","channel":"@BourbonBill","publishDate":"2026-12-24T07:30:33-08:00","title":"River Roots 20yr Knob Creek Cask Strength Christmas Bottle 2026","results":"104.66 proof, ~$300; beats Knob Creek 21 2025 and Heaven Hill 22; neck and neck with Lineage Batch 2"},
+  {"id":"zm2vIBrE73k","url":"https://www.youtube.com/watch?v=zm2vIBrE73k","channel":"@BourbonBill","publishDate":"2026-12-24T07:00:36-08:00","title":"Bourbon Bill Advent Dec 24th- 25th 2026 Finale","results":"Belfour pecan finish ~86 proof; Green River 7yr 140 proof; Willett Family Estate 14yr 128.4 proof ~$600"},
+  {"id":"5LagFKOGlyc","url":"https://www.youtube.com/watch?v=5LagFKOGlyc","channel":"@BeyondTheBarrelBourbon","publishDate":"2026-12-25T10:00:25-08:00","title":"Still Austin Blue Corn Aged 7 Years Review","results":"100 proof BiB, 83/84 tips; own blend ~87"},
+  {"id":"yOEDfftd9c4","url":"https://www.youtube.com/watch?v=yOEDfftd9c4","channel":"@BeyondTheBarrelBourbon","publishDate":"2026-12-24T10:00:17-08:00","title":"Still Austin Tanager 2026 Review","results":"105.3 proof; 88 and 89 tips"}
+ ],
+ "hosts":{"@slbdrinks":["Trenton","father (name unconfirmed)"],"@BourbonJunkies":["Dan","Sean","Brandon (samples)"],"@TheBourbonNote":["Ben"],"@BourbonBill":["Bill","Rita"],"@BeyondTheBarrelBourbon":["Eric","Phil"]},
+ "unverifiedChannels":["@BourbonLab","@WhiskeynWhisky","@Bourbonbutnotwhiskey"]
+}
