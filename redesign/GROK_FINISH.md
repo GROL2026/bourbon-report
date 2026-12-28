@@ -1,6 +1,6 @@
 # Finish step: Claude's final edit, new format, then send
 
-**Version 4.1 · Dec 28, 2026** (4.1: edit limit raised to 250 and never silent, printed source addresses cleaned automatically, Claude can now fix tags in lists). This replaces how the report is laid out, published and emailed. Your research, sources, accuracy rules, analysis step and second check do not change.
+**Version 4.2 · Dec 28, 2026** (4.2: "No news today" is set by code, dates in older rumors can be corrected, a brief row can carry two tags. 4.1: edit limit raised to 250 and never silent, printed source addresses cleaned automatically, Claude can now fix tags in lists). This replaces how the report is laid out, published and emailed. Your research, sources, accuracy rules, analysis step and second check do not change.
 
 **The old layout must never be published or emailed again.** You write a draft. Claude edits it and builds the web page, the PDF and the email. You check Claude's changes, then publish and send.
 
@@ -38,7 +38,8 @@
 - Do not edit anything in `redesign/v4/` or `assets/v4/`. Do not commit `redesign/draft.html` or `redesign/v4/out/`.
 - Never print or commit the API key.
 - ACT needs a posted deadline an Ohio reader can use. Otherwise WATCH, everywhere the item appears.
-- In the rumor ledger, a rumor with nothing new says "No news today."
+- In the rumor ledger, the code adds "No news today." to every open rumor unless its note contains today's date. So when a rumor **does** have news, start its note with the date, for example "Dec 29: OHLQ listed it at $64.99." Adding that date is the one change you may make to a ledger note Claude wrote. Otherwise leave the note short; do not write that nothing was found.
+- `finish.py` prints a line that starts "rumor ledger:" and names the rumors that show news today. Check that list against your facts.
 - No notes about our own process on the page: no Gmail, "signed in", "read this morning", "our facts" or "the excerpt".
 - Where older files disagree with this one (layout, email body, v1 fallback), this file wins.
 

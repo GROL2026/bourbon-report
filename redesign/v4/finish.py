@@ -106,6 +106,27 @@ def banned(text):
     if re.search(r"[<>{}]", text): return "markup"
     if re.search("[\U0001F300-\U0001FAFF\u2600-\u27BF]", text): return "emoji"
 
+WD = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
+DATE = re.compile(r"(?:\b(Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day,? )?\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? (\d{1,2})\b(?!\d)")
+def as_date(m, near):
+    """The date a match means, in the year that puts it closest to `near`."""
+    mon = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"].index(m[2].lower()) + 1; best = None
+    for y in (near.year - 1, near.year, near.year + 1):
+        try: x = datetime.date(y, mon, int(m[3]))
+        except ValueError: continue
+        if best is None or abs((x - near).days) < abs((best - near).days): best = x
+    return best
+def wrong_weekday(text, near):
+    for m in DATE.finditer(text):
+        x = as_date(m, near)
+        if x is None or (m[1] and WD[x.weekday()] != m[1].lower() + "day"): return m[0]
+def new_dates(text, src):
+    """Month-and-day dates in text that the draft never mentions."""
+    have = {(m[2].lower(), int(m[3])) for m in DATE.finditer(src)} | {(datetime.date.fromisoformat(x).strftime("%b").lower(), int(x[8:])) for x in re.findall(r"\b20\d\d-\d\d-\d\d\b", src)}
+    have |= {(m[1].lower(), int(m[2])) for m in re.finditer(r"\b(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC) (\d{1,2})\b", src)}
+    return [m[0] for m in DATE.finditer(text) if (m[2].lower(), int(m[3])) not in have]
+# Sentences in a rumor note that only say we found nothing.
+EMPTY = re.compile(r"\b(?:today['’]s|our|today) facts\b|\bno new facts\b|\bno facts (?:on|about)\b|\bnot addressed in\b", re.I)
 MAX_EDITS, MAX_TAGS = 250, 40
 TAGS = {"new": "NEW", "act": "ACT", "watch": "WATCH", "skip": "SKIP", "unc": "UNCONFIRMED"}
 
@@ -125,6 +146,7 @@ class Draft:
                 if n.parent.name == "a": continue
                 t = re.sub(r"\s*Source: (https?://\S+)", lambda m: "" if m[1].rstrip("/.,") in links else m[0], str(n))
                 if t != str(n): n.replace_with(NavigableString(t)); s.cleaned += 1
+        s.ledger_notes = s.fix_ledger()
         s.nodes = [n for n in s.main.find_all(string=True) if n.strip() and n.parent.name not in ("style", "script")]
         s.text = norm(s.main.get_text(" ")); s.orig = s.text
         s.ids = [x["id"] for x in s.main.select("[id]")]
@@ -141,6 +163,27 @@ class Draft:
         if not names: return []
         near = " ".join(b for b in s.blocks if words_of(b) & set(names))
         return [n for n in re.findall(r"\$?\d[\d,.:]*\d|\d", text) if n.strip("$") not in ("18", "20") and not re.search(r"(?<![\d.,:])" + re.escape(n.strip("$")) + r"(?![\d]|[.,:]\d)", near)]
+    def fix_ledger(s):
+        """Every open rumor with nothing new says "No news today." first. Grok marks real news by putting today's date in the note."""
+        n, today = 0, re.compile(rf"\b{s.day:%b}[a-z]*\.? {s.day.day}\b(?!\d)|{s.day}")
+        for row in s.main.select("#ledger .lrow"):
+            if not row.select_one(".tag.open") or row.select_one(".tag.new"): continue
+            p = row.select_one("p.s") or row.find("p")
+            if p is None: continue
+            t = norm(p.get_text()); parts = t.split(" · ")
+            f = re.search(r"First printed (\d{4}-\d{2}-\d{2})", t)
+            if len(parts) < 2 or not f or f[1] == str(s.day): continue
+            note = parts[-1] if len(parts) > 2 else ""
+            if today.search(note) or note.lower().startswith("no news today"): continue
+            keep = [q for q in re.split(r"(?<=[.;])\s+", note) if q and not EMPTY.search(q)]
+            rest = " ".join(keep).strip(" ;"); rest = rest[:1].upper() + rest[1:]
+            if rest and rest[-1] not in ".!?": rest += "."
+            new = " · ".join(parts[:-1] if len(parts) > 2 else parts) + " · " + norm("No news today. " + rest)
+            if p.find("a"):                                             # keep links: only add the words in front of the note
+                last = [x for x in p.find_all(string=True) if " · " in str(x)][-1]; a, b = str(last).rsplit(" · ", 1); last.replace_with(NavigableString(a + " · No news today. " + b))
+            else: p.string = new
+            n += 1
+        return n
     def listing(s):
         out, here = [], None
         for i, n in enumerate(s.nodes):
@@ -167,10 +210,18 @@ class Draft:
             if len(m) != 1: return no("text not found exactly once in that line")
             f = m[0]
         if n.find_parent(id="dram") is not None or n.find_parent(id="drops") is not None: return no("ready-made section, not edited")
-        b = banned(r) or (new_facts(r, s.orig) and "adds something not in the draft: " + ", ".join(new_facts(r, s.orig)))
+        box0 = n.find_parent(class_="lrow"); chk = r
+        if box0 is not None:                                             # a rumor row may turn "Saturday" into its date: near the day it was first printed
+            fp = re.search(r"First printed (\d{4}-\d{2}-\d{2})", box0.get_text(" "))
+            if fp:
+                base = datetime.date.fromisoformat(fp[1])
+                chk = DATE.sub(lambda m: ";" if (x := as_date(m, base)) and abs((x - base).days) <= 10 else m[0], r)
+        b = banned(r) or (new_facts(chk, s.orig) and "adds something not in the draft: " + ", ".join(new_facts(chk, s.orig)))
+        if not b and new_dates(chk, s.orig): b = "date is not in the draft: " + ", ".join(new_dates(chk, s.orig))
+        if not b and wrong_weekday(r, s.day): b = "weekday and date do not match: " + wrong_weekday(r, s.day)
         if b: return no(b)
         box = n.find_parent(class_=["rel", "lot", "hl", "stop", "lrow"]) or n.find_parent("li") or n.parent
-        extra = [k for k in re.findall(r"\$?\d[\d,.:]*\d|\d", r) if k not in f and k not in norm(box.get_text(" "))]
+        extra = [k for k in re.findall(r"\$?\d[\d,.:]*\d|\d", chk) if k not in f and k not in norm(box.get_text(" "))]
         if extra and s.borrowed(" ".join(extra), box.get_text(" ")): return no("number belongs to something else in the draft: " + ", ".join(extra))
         if len(r) > len(f) + 200: return no("replacement much longer than the original")
         t = cur.replace(f, r, 1); t = re.sub(r"[ \t]{2,}", " ", t)
@@ -190,7 +241,7 @@ class Draft:
         if re.fullmatch(r"h\d+", w):
             a = s.main.find(id=w); box = a.find("div") if a else None
         elif re.fullmatch(r"brief\d+", w):
-            rows = s.main.select(".aws > div"); i = int(w[5:]); box = rows[i] if i < len(rows) else None; want = want[:1]
+            rows = s.main.select(".aws > div"); i = int(w[5:]); box = rows[i] if i < len(rows) else None; want = [t for t in want if t != "unc"][:1] + (["unc"] if "unc" in want else [])
         else: box = None
         old = box.select(":scope > .tag") if box else []
         if not old: return s.dropped.append({"find": w, "replace": " ".join(want), "reason": "no tag there to change"})
@@ -271,6 +322,7 @@ def check_items(g, d):
                     if t not in hrefs: bad[part] = "link to a place that is not on the page: " + t
                     continue
                 n = banned(t) or (part != "question" and new_facts(t, src) and "not in the draft: " + ", ".join(new_facts(t, src)))
+                n = n or (new_dates(t, src) and "date is not in the draft: " + ", ".join(new_dates(t, src))) or (wrong_weekday(t, d.day) and "weekday and date do not match: " + wrong_weekday(t, d.day))
                 if n: bad[part] = n
             for item in ([v] if isinstance(v, dict) else v if isinstance(v, list) else []):
                 about = item["name"] if part == "bottle" else " ".join(t for t in walk(item) if not t.startswith("#"))
@@ -319,9 +371,9 @@ def email(d, g, pdf_name):
     b = m.find(id="brief"); lead = b.select_one(".read p") if b else None; rows = b.select(".aws > div") if b else []
     x = H("Today in brief") + (f'<p style="{P}">{rich(lead)}</p>' if lead else "")
     for r in rows:
-        k = next((c for c in r.select_one(".tag")["class"] if c in C), "watch"); s2 = r.find_all("span", recursive=False)[-1]
-        x += f'<p style="{P};border-top:1px solid #dccdb8;padding-top:12px">{tag(k)}<br><span style="display:block;padding-top:7px">{rich(s2)}</span></p>'; 
-    out.append(row(x)); txt += ["TODAY IN BRIEF", norm(lead.get_text(" ")) if lead else ""] + [f"[{norm(r.select_one('.tag').get_text())}] {norm(r.find_all('span', recursive=False)[-1].get_text(' '))}" for r in rows] + [""]
+        ks = [c for t in r.select(":scope > .tag") for c in t["class"] if c in C] or ["watch"]; s2 = r.find_all("span", recursive=False)[-1]
+        x += f'<p style="{P};border-top:1px solid #dccdb8;padding-top:12px">{"".join(tag(k) for k in ks)}<br><span style="display:block;padding-top:7px">{rich(s2)}</span></p>'; 
+    out.append(row(x)); txt += ["TODAY IN BRIEF", norm(lead.get_text(" ")) if lead else ""] + [f"[{' '.join(norm(t.get_text()) for t in r.select(':scope > .tag'))}] {norm(r.find_all('span', recursive=False)[-1].get_text(' '))}" for r in rows] + [""]
     dr = m.find(id="drops"); x = H("Where to look today"); t2 = ["WHERE TO LOOK TODAY"]
     if dr and dr.select_one(".read p"):
         x += f'<p style="{P}">{rich(dr.select_one(".read p"))}</p>'; t2.append(norm(dr.select_one(".read p").get_text(" ")))
@@ -406,7 +458,7 @@ def main():
     saved = (OUT / "claude_reply.json").read_text(encoding="utf-8") if reject and (OUT / "claude_reply.json").exists() else None
     if reject and not saved: say("FAIL", "nothing to reject yet; run without --reject first"); return 1
     shutil.rmtree(OUT, ignore_errors=True); OUT.mkdir()
-    d = Draft(args[0]); say("OK", f"draft read: {d.date}, {len(d.nodes)} lines of text" + (f"; removed {d.cleaned} printed web addresses that are already links" if d.cleaned else ""))
+    d = Draft(args[0]); say("OK", f"draft read: {d.date}, {len(d.nodes)} lines of text" + (f"; removed {d.cleaned} printed web addresses that are already links" if d.cleaned else "") + (f"; set 'No news today' on {d.ledger_notes} rumors" if d.ledger_notes else ""))
     gone = [i for i in ("brief", "look", "week", "releases", "headlines", "briefly", "ledger") if not d.main.find(id=i)]
     if len(gone) > 2: say("FAIL", "this is not a v3 draft; sections missing: " + ", ".join(gone) + ". Build the draft from redesign/report-template-v3.html"); return 1
     try:
@@ -461,6 +513,8 @@ def main():
         if need not in page: say("FAIL", "the page is missing " + need); return 1
     if len(page) < 40000: say("FAIL", "the page is too small"); return 1
     say("OK", f"web page built ({len(page):,} characters)")
+    left = [norm(x.select_one("b").get_text())[:70] for x in d.main.select("#ledger .lrow") if x.select_one(".tag.open") and not x.select_one(".tag.new") and (f := re.search(r"First printed (\S+)", x.get_text(" "))) and f[1] != str(d.day) and "No news today" not in x.get_text(" ")]
+    say("OK", f"rumor ledger: {len(left)} open rumors show news today" + (": " + " | ".join(left) if left else ""))
     em, tx = email(d, g, pdf_name); (OUT / "email.html").write_text(em, encoding="utf-8"); (OUT / "email.txt").write_text(tx, encoding="utf-8")
     say("OK" if len(em.encode()) < 100000 else "WARN", f"email built ({len(em.encode()) // 1024} KB; Gmail cuts off over 102 KB)")
     pr = OUT / "print.html"; pr.write_text(print_page(page), encoding="utf-8"); pdf = make_pdf(pr, OUT / "report.pdf")

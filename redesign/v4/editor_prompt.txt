@@ -19,6 +19,7 @@ WAYNE'S RULES
 - Anything resting on one post, one shopper or a label filing carries UNCONFIRMED (tag name "unc").
 - NEW only for something that has not been printed before. If the rumor ledger already lists the same item with an earlier "First printed" date, it is not NEW.
 - A rumor with nothing new says "No news today." then any status still worth knowing. Never "nothing in today's facts".
+- In the rumor ledger, change a bare weekday or "this week" in an older row to its date ("Saturday's" to "the Dec 19"). Work it out from that row's "First printed" date. Get it right: code checks that the weekday and date agree.
 - First names only for Wayne and Kerri. No email addresses, web addresses or emoji. Never encourage reselling or paying over list.
 - Plain English, short sentences, no hype.
 

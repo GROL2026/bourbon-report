@@ -34,6 +34,10 @@ def drop_h2(x):
     h=x.find('h2'); h and h.extract(); return x
 # ---- brief
 b=drop_h2(sec('brief')); lead=b.select_one('.read') or b.select_one('p'); aws=b.select_one('.aws') or ''
+for _r in (aws.select(':scope > div') if aws else []):          # tags share one column, however many there are
+    _t=_r.select(':scope > .tag')
+    if _t:
+        _w=s.new_tag('span'); _w['class']='tgs'; _t[0].insert_before(_w); [_w.append(x.extract()) for x in _t]
 LEG=[('new','NEW','first time in our reports'),('act','ACT','do it, there is a deadline'),('watch','WATCH','may matter soon'),('skip','SKIP','not useful in Ohio'),('unc','UNCONFIRMED','not official yet')]
 legend='<div class="legend">'+''.join(f'<span class="g"><span class="tag {c}">{t}</span>{d}</span>' for c,t,d in LEG)+'<span class="g">No tag = reported before.</span></div>'
 # ---- drops
