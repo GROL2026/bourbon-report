@@ -106,6 +106,7 @@ def banned(text):
     if re.search(r"[<>{}]", text): return "markup"
     if re.search("[\U0001F300-\U0001FAFF\u2600-\u27BF]", text): return "emoji"
 
+MAX_EDITS, MAX_TAGS = 250, 40
 TAGS = {"new": "NEW", "act": "ACT", "watch": "WATCH", "skip": "SKIP", "unc": "UNCONFIRMED"}
 
 class Draft:
@@ -117,6 +118,13 @@ class Draft:
         d = re.search(r"\w+day, \w+ \d{1,2}, \d{4}", s.soup.title.get_text() if s.soup.title else "") or re.search(r"\w+day, \w+ \d{1,2}, \d{4}", s.main.get_text(" "))
         if not d: raise SystemExit("the draft has no date")
         s.date = d[0]; s.day = datetime.datetime.strptime(s.date, "%A, %B %d, %Y").date()
+        s.cleaned = 0
+        for lot in s.main.select(".lot"):
+            links = {a["href"].rstrip("/") for a in lot.select("a[href]")}
+            for n in list(lot.find_all(string=True)):
+                if n.parent.name == "a": continue
+                t = re.sub(r"\s*Source: (https?://\S+)", lambda m: "" if m[1].rstrip("/.,") in links else m[0], str(n))
+                if t != str(n): n.replace_with(NavigableString(t)); s.cleaned += 1
         s.nodes = [n for n in s.main.find_all(string=True) if n.strip() and n.parent.name not in ("style", "script")]
         s.text = norm(s.main.get_text(" ")); s.orig = s.text
         s.ids = [x["id"] for x in s.main.select("[id]")]
@@ -137,7 +145,7 @@ class Draft:
         out, here = [], None
         for i, n in enumerate(s.nodes):
             if n.parent.get("class") and "tag" in n.parent["class"]: 
-                out.append(f"   [tag {norm(n)}]"); continue
+                out.append(f"   [tag {norm(n)}]" + (f" (tag{i})" if n.find_parent("li") or n.find_parent(class_=["rel", "lot"]) else "")); continue
             p = n.find_parent(attrs={"id": True})
             if p is not None and p.get("id") != here:
                 here = p["id"]; out.append(f"--- #{here}")
@@ -170,6 +178,14 @@ class Draft:
         s.edits.append({"was": norm(f), "now": norm(r) or "(removed)", "why": why})
     def retag(s, x):
         w, want, why = str(x.get("where", "")).lstrip("#"), [t for t in x.get("set", []) if t in TAGS], norm(x.get("why", ""))
+        if re.fullmatch(r"tag\d+", w):                      # one tag on a list item, release or raffle; an empty set removes it
+            i = int(w[3:]); n = s.nodes[i] if i < len(s.nodes) else None; t = n.parent if n is not None else None
+            if t is None or "tag" not in (t.get("class") or []) or not (t.find_parent("li") or t.find_parent(class_=["rel", "lot"])):
+                return s.dropped.append({"find": w, "replace": " ".join(want), "reason": "no tag there to change"})
+            was, box = norm(t.get_text()), t.find_parent(["li", "article"]) or t.parent.parent
+            if want: t["class"] = ["tag", want[0]]; n.replace_with(TAGS[want[0]])
+            else: t.extract()
+            s.edits.append({"was": f"{was}: {norm(box.get_text(' '))[:90]}", "now": TAGS[want[0]] if want else "(tag removed)", "why": why}); return
         if not want: return
         if re.fullmatch(r"h\d+", w):
             a = s.main.find(id=w); box = a.find("div") if a else None
@@ -390,7 +406,7 @@ def main():
     saved = (OUT / "claude_reply.json").read_text(encoding="utf-8") if reject and (OUT / "claude_reply.json").exists() else None
     if reject and not saved: say("FAIL", "nothing to reject yet; run without --reject first"); return 1
     shutil.rmtree(OUT, ignore_errors=True); OUT.mkdir()
-    d = Draft(args[0]); say("OK", f"draft read: {d.date}, {len(d.nodes)} lines of text")
+    d = Draft(args[0]); say("OK", f"draft read: {d.date}, {len(d.nodes)} lines of text" + (f"; removed {d.cleaned} printed web addresses that are already links" if d.cleaned else ""))
     gone = [i for i in ("brief", "look", "week", "releases", "headlines", "briefly", "ledger") if not d.main.find(id=i)]
     if len(gone) > 2: say("FAIL", "this is not a v3 draft; sections missing: " + ", ".join(gone) + ". Build the draft from redesign/report-template-v3.html"); return 1
     try:
@@ -403,7 +419,11 @@ def main():
         system = (HERE / "editor_prompt.txt").read_text(encoding="utf-8")
         user = f"Today is {d.date}.\nAnchors you may link to: " + " ".join("#" + i for i in d.ids) + " #sightings\n\nDRAFT\n" + d.listing()
         reply = saved or call_claude(system, user); r = json.loads(reply[reply.index("{"):reply.rindex("}") + 1])
-        jobs = [(d.edit, x) for x in (r.get("edits") or [])[:60]] + [(d.retag, x) for x in (r.get("tags") or [])[:12]]
+        ne, nt = r.get("edits") or [], r.get("tags") or []
+        jobs = [(d.edit, x) for x in ne[:MAX_EDITS]] + [(d.retag, x) for x in nt[:MAX_TAGS]]
+        for x in ne[MAX_EDITS:] + nt[MAX_TAGS:]:
+            d.dropped.append({"find": str(x.get("find") or x.get("where")), "replace": str(x.get("replace") or x.get("set")), "reason": "over the limit of edits for one day"})
+        if len(ne) > MAX_EDITS or len(nt) > MAX_TAGS: say("WARN", f"Claude proposed {len(ne)} edits and {len(nt)} tag changes; the limits are {MAX_EDITS} and {MAX_TAGS}. The rest are listed as refused")
         for i, (fn, x) in enumerate(jobs, 1):
             if str(i) in reject: d.dropped.append({"find": str(x.get("find") or x.get("where")), "replace": str(x.get("replace") or x.get("set")), "reason": "vetoed by Grok"}); continue
             k = len(d.edits); fn(x)

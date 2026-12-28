@@ -1,6 +1,6 @@
 # Finish step: Claude's final edit, new format, then send
 
-**Version 4 · Dec 28, 2026.** This replaces how the report is laid out, published and emailed. Your research, sources, accuracy rules, analysis step and second check do not change.
+**Version 4.1 · Dec 28, 2026** (4.1: edit limit raised to 250 and never silent, printed source addresses cleaned automatically, Claude can now fix tags in lists). This replaces how the report is laid out, published and emailed. Your research, sources, accuracy rules, analysis step and second check do not change.
 
 **The old layout must never be published or emailed again.** You write a draft. Claude edits it and builds the web page, the PDF and the email. You check Claude's changes, then publish and send.
 

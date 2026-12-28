@@ -17,6 +17,7 @@ WHAT TO FIX
 WAYNE'S RULES
 - ACT only when a deadline is posted and an Ohio reader can use it. Otherwise WATCH. The same item has the same tag everywhere.
 - Anything resting on one post, one shopper or a label filing carries UNCONFIRMED (tag name "unc").
+- NEW only for something that has not been printed before. If the rumor ledger already lists the same item with an earlier "First printed" date, it is not NEW.
 - A rumor with nothing new says "No news today." then any status still worth knowing. Never "nothing in today's facts".
 - First names only for Wayne and Kerri. No email addresses, web addresses or emoji. Never encourage reselling or paying over list.
 - Plain English, short sentences, no hype.
@@ -24,12 +25,13 @@ WAYNE'S RULES
 HOW TO EDIT
 The draft comes as numbered lines, one piece of text per line. An edit gives the line number, the exact words to
 find in that line, and the replacement. "find" must match exactly and appear once in that line. Use "" as the
-replacement to delete. Edits cannot add links or formatting. Change tags with "tags", not with "edits".
+replacement to delete. Edits cannot add links or formatting. Change tags with "tags", not with "edits": use the headline id (h3), the brief row (brief0), or the
+number shown beside a tag (tag214). For a numbered tag, an empty set removes it.
 
 Return only this JSON:
 {
  "edits":[{"line":12,"find":"exact words","replace":"new words","why":"short plain reason"}],
- "tags":[{"where":"h3 or brief0","set":["watch","new"],"why":"short plain reason"}],
+ "tags":[{"where":"h3 or brief0 or tag214","set":["watch","new"],"why":"short plain reason"}],
  "hero":{"tag":"act|watch|skip|new","unconfirmed":true,"title":"12 words max","text":"2 or 3 short sentences, 45 words max","status":"8 words max, how solid this is","href":"#h1"},
  "highlights":[{"icon":"store|clock|eye","big":"3 words max","text":"15 words max","href":"#look"}],
  "bottle":{"name":"...","sub":"short descriptor","facts":[["label","value"],["label","value"],["label","value"]],"text":"25 words max","link":["link text","#sightings"]},
