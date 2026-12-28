@@ -20,10 +20,10 @@ SRC = "https://www.bottlehuntohio.com/delivery-days"
 
 # Hard region rules from the spec. A city in exactly one list uses that list.
 LISTS = {
- "Northeast": "Youngstown, Lyndhurst, Beachwood, Stow, Rocky River, Chardon, Willoughby, South Euclid, Alliance, Ashtabula, Brooklyn, Canfield, Canton, Painesville, Brunswick, Chesterland, Middleburg Heights, Amherst, Louisville, Middlefield, Mentor-on-the-Lake, Richfield, Niles, Rootstown, North Canton, Parma, North Olmsted, Pickerington, North Ridgeville, Geneva, Garfield Heights, Lancaster, Gahanna, Madison, Hudson, Norton, Cuyahoga Falls, Mentor, Berea, Concord, Cleveland Heights, Port Clinton",
- "Central": "Columbus, Delaware, Hilliard, Dublin, Canal Winchester, Whitehall, Galloway, Marysville, Fostoria, Logan, Fremont, Urbana, Reynoldsburg, Newark, Sidney, Gahanna, Zanesville, Cambridge",
- "Southwest": "Blue Ash, Lebanon, London, Washington Court House, Fairfield, Cincinnati, Englewood, Hebron, Monroe, Holland, Pataskala, Pickerington, Piqua, Norwood, Portsmouth, Crestline, Springfield",
- "Northwest & Other": "Minster, Oregon, Swanton, Toledo, Bowling Green, Athens, Belpre, Amelia, Dayton",
+ "Northeast": "Youngstown, Lyndhurst, Beachwood, Stow, Rocky River, Chardon, Willoughby, South Euclid, Alliance, Ashtabula, Brooklyn, Canfield, Canton, Painesville, Brunswick, Chesterland, Middleburg Heights, Amherst, Louisville, Middlefield, Mentor-on-the-Lake, Richfield, Niles, Rootstown, North Canton, Parma, North Olmsted, North Ridgeville, Geneva, Garfield Heights, Madison, Hudson, Norton, Cuyahoga Falls, Mentor, Berea, Concord, Cleveland Heights",
+ "Central": "Columbus, Delaware, Hilliard, Dublin, Canal Winchester, Whitehall, Galloway, Marysville, Fostoria, Logan, Urbana, Reynoldsburg, Newark, Sidney, Zanesville, Cambridge, Lancaster, Gahanna, Pickerington, Hebron, Pataskala, London",
+ "Southwest": "Blue Ash, Lebanon, Washington Court House, Fairfield, Cincinnati, Englewood, Monroe, Piqua, Norwood, Crestline, Springfield, Dayton, Amelia",
+ "Northwest & Other": "Minster, Oregon, Swanton, Toledo, Bowling Green, Athens, Belpre, Holland, Fremont, Port Clinton, Portsmouth",
 }
 ORDER = list(LISTS)
 CITY = collections.defaultdict(set)
