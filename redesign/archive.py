@@ -79,19 +79,21 @@ def shorten(s, n=230):
 
 def extract(h):
     """Pull a one-paragraph summary, top headlines and search keywords."""
-    lead = re.search(r'<section id="read".*?<p>(.*?)</p>', h, re.S)
+    v4 = "/assets/v4/" in h
+    lead = (re.search(r'<div class="hero">.*?</h2>\s*<p>(.*?)</p>', h, re.S) if v4 else None) or \
+        re.search(r'<section id="(?:read|brief)".*?<p>(.*?)</p>', h, re.S)
     hs = re.search(r'<section id="headlines".*?</section>', h, re.S)
     titles = []
     if hs:
-        for m in re.finditer(r'<div class="title">(.*?)</div>', hs.group(0), re.S):
-            t = re.sub(r"^(New|Carried over|Unconfirmed)\s+", "", text_of(m.group(1)))
+        for m in re.finditer(r'<div class="title">(.*?)</div>|<h3 class="hl-title">(.*?)</h3>', hs.group(0), re.S):
+            t = re.sub(r"^(New|Carried over|Unconfirmed)\s+", "", text_of(m.group(1) or m.group(2)))
             if t:
                 titles.append(t)
     summary = text_of(lead.group(1)) if lead else (titles[0] if titles else "")
     words, seen = [], set()
     for pat in (r'<div class="title">(.*?)</div>', r'<div class="name">(.*?)</div>',
                 r'<span class="chip">(.*?)</span>', r'<div class="maker">(.*?)</div>',
-                r'<div class="lot-h"><b>(.*?)</b>', r'<div class="sub">(.*?)</div>'):
+                r'<h3 class="hl-title">(.*?)</h3>', r'<div class="lot-h"><b>(.*?)</b>', r'<div class="sub">(.*?)</div>'):
         for m in re.finditer(pat, h, re.S):
             t = text_of(m.group(1)).lower()
             if t and t not in seen:
@@ -99,7 +101,7 @@ def extract(h):
                 words.append(t)
     kw = " | ".join(words)[:2400]
     return {"summary": shorten(summary), "top": titles[:3], "kw": kw,
-            "layout": "v2" if lead else "v1"}
+            "layout": "v4" if v4 else "v2" if lead else "v1"}
 
 
 def load_manifest():
@@ -165,37 +167,36 @@ def put_bar(h, d):
 
 
 # ---------- archive index ----------
-INDEX_CSS = """
-.arch-search{width:100%;font:inherit;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink)}
-.arch-month{margin:0 0 8px;font:700 1.4rem var(--display);letter-spacing:.02em;text-transform:uppercase}
-.arch-list{display:flex;flex-direction:column;gap:8px}
-.arch-row{display:grid;grid-template-columns:5.2rem minmax(0,1fr);gap:4px 14px;padding:12px 14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none}
-.arch-row:hover{border-color:var(--amber)}
-.arch-row .d{font:600 .8rem var(--mono);color:var(--amber);text-transform:uppercase;line-height:1.35}
-.arch-row .s{font-size:.95rem}
-.arch-row .t{grid-column:2;font-size:.82rem;color:var(--muted)}
-.arch-row .p{grid-column:2;font-size:.8rem}
-.arch-empty{display:none;color:var(--muted);font-style:italic}
+INDEX_HEAD = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bourbon Report – Past reports</title>
+<meta name="description" content="Every past issue of the Bourbon Report, searchable by bottle, distillery, store or topic.">
+<link rel="icon" href="/assets/v4/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Libre+Franklin:wght@400;600;700&display=swap">
+<script data-goatcounter="https://bourbonfairclouds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F7F0E5,#1a1411);--card:light-dark(#fffaf1,#271e18);--ink:light-dark(#211A16,#f3e8d8);--soft:light-dark(#64544a,#bda994);--line:light-dark(#dccdb8,#46372c);--link:light-dark(#8a431b,#eda462);--head:Gloock,Georgia,serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",system-ui,sans-serif}
+a{color:var(--link)}.top{background:radial-gradient(ellipse 60% 130% at 50% 40%,#4a2f1f,#211A16 75%);text-align:center;padding:16px}.top img{width:min(70vw,280px);height:auto;display:block;margin:auto}
+nav{background:#38251B;text-align:center;padding:4px 12px}nav a{display:inline-block;color:#F7F0E5;font-weight:600;padding:12px 14px;text-decoration:none}nav a:hover{text-decoration:underline}
+main{max-width:860px;margin:auto;padding:32px 18px 60px}h1,h2{font-family:var(--head);font-weight:400;line-height:1.12}h1{font-size:clamp(32px,6vw,44px);margin:0 0 10px}h2{font-size:26px;margin:36px 0 12px;padding-bottom:8px;border-bottom:2px solid #A65A2A}
+.note,.arch-row .t,.arch-row .p{color:var(--soft);font-size:14px}
+.arch-search{width:100%;font:inherit;min-height:50px;padding:0 16px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+.arch-row{display:grid;grid-template-columns:6.5rem minmax(0,1fr);gap:4px 16px;padding:16px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}.arch-row:hover .s{text-decoration:underline}
+.arch-row .d{font:400 18px/1.25 var(--head);color:var(--link)}.arch-row .t,.arch-row .p{grid-column:2}@media(max-width:520px){.arch-row{grid-template-columns:1fr}.arch-row .t,.arch-row .p{grid-column:1}}
+.arch-empty{display:none;color:var(--soft)}footer{margin-top:44px;font-size:14px;color:var(--soft)}
+</style>
+</head>
 """
-
-
-def head_from(h):
-    head = h[:h.index("</head>") + len("</head>")]
-    head = re.sub(r"<!-- archive-robots -->.*?>\n?", "", head)
-    head = re.sub(r"<!--.*?-->", "", head, flags=re.S)
-    head = re.sub(r"<title>.*?</title>", "<title>Bourbon Report – Past reports</title>", head, flags=re.S)
-    head = head.replace("</style>", INDEX_CSS + "</style>", 1)
-    if not SEARCH_INDEXING:
-        head = head.replace("</head>", ROBOTS + "\n</head>", 1)
-    return head
 
 
 def build_index(m):
     if not m:
         return
-    newest = m[0]["date"]
-    src = open(os.path.join(ARCH, newest, "index.html"), encoding="utf-8").read()
-    head = head_from(src)
+    head = INDEX_HEAD if SEARCH_INDEXING else INDEX_HEAD.replace("</head>", ROBOTS + "\n</head>", 1)
     months, order = {}, []
     for e in m:
         key = e["date"][:7]
@@ -209,7 +210,7 @@ def build_index(m):
         rows = []
         for e in months[key]:
             pdf = pdf_for(e["date"])
-            top = " · ".join((e.get("top") or [])[1:] if e.get("layout") != "v2" else [])
+            top = " · ".join((e.get("top") or [])[1:] if e.get("layout") == "v1" else [])
             rows.append(
                 f'<a class="arch-row" href="/archive/{e["date"]}/" data-k="{html.escape((e["summary"] + " " + " ".join(e.get("top") or []) + " " + e.get("kw", "")).lower(), quote=True)}">'
                 f'<span class="d">{html.escape(pretty(e["date"], True))}</span>'
@@ -220,22 +221,11 @@ def build_index(m):
         blocks.append(f'<section class="arch-month-block"><h2 class="arch-month">{MONTHS[int(mo) - 1]} {y}</h2>'
                       f'<div class="arch-list">\n' + "\n".join(rows) + "\n</div></section>")
     page = f"""{head}<body>
-<div class="shell">
-<header>
-  <div class="wrap">
-    <div class="brand"><h1>Bourbon Report</h1><span class="date">Past reports</span></div>
-    <nav aria-label="Archive">
-      <a href="/">Today&rsquo;s report</a>
-      <a href="/subscribe/">Subscribe</a>
-    </nav>
-    <p class="side-extra">Every daily report since {html.escape(pretty(m[-1]["date"]))}, as it was published.</p>
-  </div>
-</header>
-<main><div class="wrap">
-<div>
-  <div class="sec-head"><h2>Archive</h2><span>{len(m)} reports</span></div>
-  <p class="note">Search by bottle, distillery, store or topic. Prices, stock and dates are as of each report&rsquo;s own day and are not updated.</p>
-</div>
+<header class="top"><a href="/"><img src="/assets/v4/logo.webp" width="960" height="581" alt="Bourbon Report"></a></header>
+<nav aria-label="Archive"><a href="/">Today&rsquo;s report</a><a href="/subscribe/">Subscribe free</a></nav>
+<main>
+<h1>Past reports</h1>
+<p class="note">{len(m)} daily reports since {html.escape(pretty(m[-1]["date"]))}, as they were published. Search by bottle, distillery, store or topic. Prices, stock and dates are as of each report&rsquo;s own day.</p>
 <input id="q" class="arch-search" type="search" placeholder="Search past reports (Weller, Blanton&rsquo;s...)" aria-label="Search past reports" autocomplete="off">
 <p id="none" class="arch-empty">No past report mentions that.</p>
 {chr(10).join(blocks)}
@@ -243,8 +233,7 @@ def build_index(m):
   <p>These reports are hand-crafted every day by Wayne with the help of Grok Bot.</p>
   <p>Know someone who&#39;d like this? <a href="/subscribe/">Subscribe</a> · <a href="/unsubscribe/">Unsubscribe</a></p>
 </footer>
-</div></main>
-</div>
+</main>
 <script>
 (function(){{
   var q=document.getElementById("q"), none=document.getElementById("none");
@@ -288,6 +277,11 @@ def cmd_snapshot(args):
     d = page_date(h)
     m = load_manifest()
     e = add_page(h, d, m)
+    for old in m:                                    # fill in summaries that earlier versions of this script left blank
+        if not old.get("summary"):
+            q = os.path.join(ARCH, old["date"], "index.html")
+            if os.path.exists(q):
+                old.update(extract(open(q, encoding="utf-8").read()))
     save_manifest(m)
     build_index(m)
     print("archived", d, "|", e["layout"], "|", e["summary"][:100])
