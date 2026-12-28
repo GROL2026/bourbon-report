@@ -1,136 +1,13 @@
 {
   "schema": "bourbon-report-data/1",
-  "report_date": "2026-12-27",
-  "generated_et": "2026-12-27T08:29:34-05:00",
+  "report_date": "2026-12-28",
+  "generated_et": "2026-12-28T08:24:00-05:00",
   "sightings": [
     {
-      "store": "Simone's Beverage & Deli",
-      "city": "Lakewood",
-      "region": "Northeast",
-      "seen_at": "2026-12-27T07:54:00-05:00",
-      "bottles": [
-        {
-          "name": "Colonel E.H. Taylor Small Batch",
-          "batch": null
-        },
-        {
-          "name": "Blanton's Single Barrel",
-          "batch": null
-        },
-        {
-          "name": "Old Forester Single Barrel Rye Barrel Proof",
-          "batch": null
-        },
-        {
-          "name": "W.L. Weller Antique 107",
-          "batch": null
-        },
-        {
-          "name": "Eagle Rare 10 Year",
-          "batch": null
-        }
-      ],
-      "source_type": "stock_flag",
-      "source_url": "https://bottlehuntohio.com/stores/d25c2d3c-617a-4c50-9cdd-6da7dd4b5afe",
-      "carried_over": false
-    },
-    {
-      "store": "Giant Eagle",
-      "city": "Broadview Heights",
-      "region": "Northeast",
-      "seen_at": "2026-12-26T10:11:00-05:00",
-      "bottles": [
-        {
-          "name": "Elijah Craig Barrel Proof",
-          "batch": "H-40"
-        }
-      ],
-      "source_type": "post",
-      "source_url": "https://www.reddit.com/r/OhioLiquor/comments/1yty0ks/_/19upl6tfozfep/",
-      "carried_over": false
-    },
-    {
-      "store": "Giant Eagle",
-      "city": "Middleburg Heights",
-      "region": "Northeast",
-      "seen_at": "2026-12-26T10:15:00-05:00",
-      "bottles": [
-        {
-          "name": "Red",
-          "batch": null
-        },
-        {
-          "name": "EHT",
-          "batch": null
-        },
-        {
-          "name": "Blanton's",
-          "batch": null
-        }
-      ],
-      "source_type": "post",
-      "source_url": "https://www.reddit.com/r/OhioLiquor/comments/1yty0ks/_/19upldagspznp/",
-      "carried_over": false
-    },
-    {
-      "store": "Giant Eagle",
-      "city": "Amherst",
-      "region": "Northeast",
-      "seen_at": "2026-12-26T13:39:00-05:00",
-      "bottles": [
-        {
-          "name": "Stagg",
-          "batch": "26E"
-        },
-        {
-          "name": "Colonel E.H. Taylor Small Batch",
-          "batch": null
-        },
-        {
-          "name": "W.L. Weller Antique 107",
-          "batch": null
-        },
-        {
-          "name": "W.L. Weller Special Reserve",
-          "batch": null
-        },
-        {
-          "name": "Eagle Rare 10 Year",
-          "batch": null
-        }
-      ],
-      "source_type": "post",
-      "source_url": "https://www.reddit.com/r/OhioLiquor/comments/1yty0ks/_/19upuh6dpdfic/",
-      "carried_over": false
-    },
-    {
-      "store": "Giant Eagle Market District",
-      "city": "Green",
-      "region": "Northeast",
-      "seen_at": "2026-12-26T20:27:00-05:00",
-      "bottles": [
-        {
-          "name": "Blanton's",
-          "batch": null
-        },
-        {
-          "name": "W.L. Weller Antique 107",
-          "batch": null
-        },
-        {
-          "name": "EHT",
-          "batch": null
-        }
-      ],
-      "source_type": "post",
-      "source_url": "https://x.com/Tom_Lukanski/status/2136997297447637134",
-      "carried_over": false
-    },
-    {
-      "store": "Store not named",
-      "city": "Strongsville",
-      "region": "Northeast",
-      "seen_at": "2026-12-27T07:39:00-05:00",
+      "store": "Kroger",
+      "city": "Pataskala",
+      "region": "Central",
+      "seen_at": "2026-12-27T19:00:00-05:00",
       "bottles": [
         {
           "name": "Penelope American light whiskey 18 year",
@@ -138,214 +15,22 @@
         }
       ],
       "source_type": "post",
-      "source_url": "https://www.reddit.com/r/OhioLiquor/comments/1yurcve/_/19ur6n5sx9aps/",
-      "carried_over": false
-    },
-    {
-      "store": "Kroger on Rome Rd",
-      "city": "Hilliard",
-      "region": "Central",
-      "seen_at": "2026-12-26T08:34:00-05:00",
-      "bottles": [
-        {
-          "name": "Stagg",
-          "batch": null
-        }
-      ],
-      "source_type": "post",
-      "source_url": "https://www.reddit.com/r/OhioLiquor/comments/1yty0ks/_/19upgvi9cqrb4/",
-      "carried_over": false
-    },
-    {
-      "store": "Giant Eagle \"Stetlzer\"",
-      "city": null,
-      "region": "Central",
-      "seen_at": "2026-12-26T09:31:00-05:00",
-      "bottles": [
-        {
-          "name": "Stagg",
-          "batch": null
-        }
-      ],
-      "source_type": "post",
-      "source_url": "https://www.reddit.com/r/OhioLiquor/comments/1yty0ks/_/19upjfjcoolvm/",
-      "carried_over": false
-    },
-    {
-      "store": "Kroger Sawmill",
-      "city": null,
-      "region": "Central",
-      "seen_at": "2026-12-26T10:00:00-05:00",
-      "bottles": [
-        {
-          "name": "Stagg",
-          "batch": null
-        }
-      ],
-      "source_type": "post",
-      "source_url": "https://www.reddit.com/r/OhioLiquor/comments/1yty0ks/_/19upkp3ch90ow/",
-      "carried_over": false
-    },
-    {
-      "store": "Giant Eagle at Perimeter",
-      "city": null,
-      "region": "Central",
-      "seen_at": "2026-12-26T10:28:00-05:00",
-      "bottles": [
-        {
-          "name": "Michter's 10 Year Rye",
-          "batch": null
-        }
-      ],
-      "source_type": "post",
-      "source_url": "https://www.reddit.com/r/OhioLiquor/comments/1yty0ks/_/19uplz01gqdvl/",
-      "carried_over": false
-    },
-    {
-      "store": "Store not named",
-      "city": "Columbus",
-      "region": "Central",
-      "seen_at": "2026-12-27T08:09:00-05:00",
-      "bottles": [
-        {
-          "name": "Penelope 18 year",
-          "batch": null
-        }
-      ],
-      "source_type": "post",
-      "source_url": "https://www.reddit.com/r/OhioLiquor/comments/1yurcve/_/19ur7z4arqo3l/",
-      "carried_over": false
-    },
-    {
-      "store": "Arrow Wine",
-      "city": "Oakwood",
-      "region": "Southwest",
-      "seen_at": "2026-12-26T11:24:00-05:00",
-      "bottles": [
-        {
-          "name": "Old Forester Tribute",
-          "batch": null
-        }
-      ],
-      "source_type": "post",
-      "source_url": "https://www.reddit.com/r/OhioLiquor/comments/1yty0ks/_/19upogjbjcptv/",
-      "carried_over": false
-    },
-    {
-      "store": "Kroger Holland",
-      "city": "Holland",
-      "region": "Northwest",
-      "seen_at": "2026-12-26T10:20:00-05:00",
-      "bottles": [
-        {
-          "name": "Stagg",
-          "batch": "26E"
-        }
-      ],
-      "source_type": "post",
-      "source_url": "https://www.reddit.com/r/OhioLiquor/comments/1yty0ks/_/19uplmm8plsjp/",
-      "carried_over": false
-    },
-    {
-      "store": "Kroger Jackman",
-      "city": null,
-      "region": "Northwest",
-      "seen_at": "2026-12-26T10:49:00-05:00",
-      "bottles": [
-        {
-          "name": "Stagg",
-          "batch": "26E"
-        }
-      ],
-      "source_type": "post",
-      "source_url": "https://www.reddit.com/r/OhioLiquor/comments/1yty0ks/_/19upmx7kurwsj/",
-      "carried_over": false
-    },
-    {
-      "store": "Kroger",
-      "city": "Athens",
-      "region": "Southeast",
-      "seen_at": "2026-12-26T09:16:00-05:00",
-      "bottles": [
-        {
-          "name": "Stagg",
-          "batch": null
-        },
-        {
-          "name": "Colonel E.H. Taylor Small Batch",
-          "batch": null
-        },
-        {
-          "name": "Blanton's",
-          "batch": null
-        },
-        {
-          "name": "W.L. Weller Antique 107",
-          "batch": null
-        }
-      ],
-      "source_type": "post",
-      "source_url": "https://www.reddit.com/r/OhioLiquor/comments/1yty0ks/_/19upir2lx1mf9/",
-      "carried_over": false
-    },
-    {
-      "store": "Store not named",
-      "city": null,
-      "region": "Statewide",
-      "seen_at": "2026-12-26T09:14:00-05:00",
-      "bottles": [
-        {
-          "name": "Stagg",
-          "batch": null
-        }
-      ],
-      "source_type": "post",
-      "source_url": "https://x.com/ohiowhiskey/status/2136828036141957363",
+      "source_url": "https://www.reddit.com/r/OhioLiquor/comments/1yurcve/daily_discussion_sunday_122726/19us102poqvsw/",
       "carried_over": false
     }
   ],
   "events": [
     {
       "type": "lottery",
-      "title": "OHLQ Winter 2026 Bottle Lottery (closed)",
+      "title": "OHLQ bottle lottery (closed)",
       "date": null,
       "time_et": null,
       "deadline": "2026-12-14T23:59:00-05:00",
-      "bottles": [
-        "Colonel E.H. Taylor Bottled in Bond",
-        "Eagle Rare 17-Year-Old",
-        "George T. Stagg",
-        "Sazerac Rye 18-Year-Old",
-        "Thomas H. Handy",
-        "William Larue Weller",
-        "Old Rip Van Winkle 10 Year",
-        "Van Winkle Special Reserve 12 Year",
-        "Van Winkle Family Reserve Rye 13 Year",
-        "Pappy Van Winkle Family Reserve 15 Year",
-        "Pappy Van Winkle Family Reserve 20 Year",
-        "Pappy Van Winkle Family Reserve 23 Year"
-      ],
-      "limit": "One entry per person per lottery; can win only one",
+      "bottles": [],
+      "limit": null,
       "ohio_eligible": "yes",
       "status": "official",
-      "source_url": "https://www.ohlq.com/ohio-bottle-lotteries/winter-bottle-lottery"
-    },
-    {
-      "type": "raffle",
-      "title": "Carroll County Habitat bourbon raffle",
-      "date": "2026-12-30",
-      "time_et": "16:00",
-      "deadline": "2026-12-27T23:59:00-05:00",
-      "bottles": [
-        "Pappy Van Winkle 12 Year",
-        "Maker's Mark Private Selection",
-        "Bardstown Single Barrel",
-        "Weller"
-      ],
-      "limit": "No per-person limit",
-      "ohio_eligible": "unknown",
-      "status": "official",
-      "source_url": "https://cchabitat.org/about/events/top-shelf-bourbon-raffle/"
+      "source_url": "https://www.ohlq.com/ohio-bottle-lotteries"
     },
     {
       "type": "lottery",
@@ -354,53 +39,56 @@
       "time_et": null,
       "deadline": null,
       "bottles": [
-        "Nashville Barrel Company 20-year single-barrel bourbon"
+        "Nashville Barrel Company 20-year bourbon"
       ],
-      "limit": "At most one bottle per person",
+      "limit": "One entry per person; at most one bottle",
       "ohio_eligible": "yes",
       "status": "official",
       "source_url": "https://nashvillebarrelco.com/20-year-lottery/rules"
     },
     {
       "type": "lottery",
-      "title": "Total Wine Pappy and BTAC sign-up",
+      "title": "High Cotton Warehouse 2026 annual bourbon lottery",
+      "date": "2026-12-29",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [],
+      "limit": null,
+      "ohio_eligible": "unknown",
+      "status": "official",
+      "source_url": "https://www.highcottonwarehouse.com/annual-bourbon-lottery"
+    },
+    {
+      "type": "lottery",
+      "title": "Total Wine & More Priority Access",
       "date": null,
       "time_et": null,
       "deadline": "2026-12-31T23:59:00-05:00",
-      "bottles": [
-        "Pappy",
-        "BTAC"
-      ],
-      "limit": "One bottle per selected member",
+      "bottles": [],
+      "limit": "Selected members limited to one bottle",
       "ohio_eligible": "no",
       "status": "official",
-      "source_url": "https://www.totalwine.com/and-more-rewards/priority-access/pappy-event-rewards"
+      "source_url": "https://www.totalwine.com/and-more-rewards/priority-access"
     },
     {
       "type": "raffle",
       "title": "St. Romuald School bourbon raffle",
       "date": "2027-01-30",
-      "time_et": "20:00",
-      "deadline": "2027-01-30T20:00:00-05:00",
+      "time_et": null,
+      "deadline": null,
       "bottles": [],
-      "limit": "No limit per person",
+      "limit": null,
       "ohio_eligible": "yes",
       "status": "official",
       "source_url": "https://srisbourbon.com/rules/"
     },
     {
       "type": "raffle",
-      "title": "Commonwealth Causes January bourbon raffle",
+      "title": "Commonwealth Causes January 2027 Ultimate Bourbon Collection raffle",
       "date": "2027-01-04",
-      "time_et": "09:00",
+      "time_et": null,
       "deadline": null,
-      "bottles": [
-        "Van Winkle",
-        "Weller",
-        "Blanton's",
-        "Four Roses 16-Year Kentucky Strong",
-        "Elmer T. Lee"
-      ],
+      "bottles": [],
       "limit": null,
       "ohio_eligible": "yes",
       "status": "official",
@@ -408,62 +96,12 @@
     },
     {
       "type": "raffle",
-      "title": "Got Your 6 Foundation bourbon raffle",
-      "date": "2027-01-09",
-      "time_et": null,
-      "deadline": null,
-      "bottles": [
-        "Pappy Van Winkle's Family Reserve 15 Year",
-        "Van Winkle Special Reserve 12 Year",
-        "Old Rip Van Winkle 10 Year",
-        "George T. Stagg",
-        "Jack Daniel's 12",
-        "Blanton's Gold",
-        "W.L. Weller 12 Year",
-        "W.L. Weller Antique 107"
-      ],
-      "limit": null,
-      "ohio_eligible": "unknown",
-      "status": "official",
-      "source_url": "https://got-your-6-foundation.myshopify.com/products.json"
-    },
-    {
-      "type": "raffle",
-      "title": "United Fund of Surry Bourbon Bonanza",
-      "date": "2027-01-16",
-      "time_et": null,
-      "deadline": null,
-      "bottles": [
-        "Pappy Van Winkle's Family Reserve 15 Year",
-        "Van Winkle Special Reserve 12 Year",
-        "Old Rip Van Winkle 10 Year",
-        "W.L. Weller C.Y.P.B.",
-        "W.L. Weller Antique 107",
-        "W.L. Weller Single Barrel",
-        "Blanton's Gold",
-        "Blanton's Straight From The Barrel",
-        "Blanton's Original Single Barrel",
-        "George T. Stagg"
-      ],
-      "limit": null,
-      "ohio_eligible": "unknown",
-      "status": "official",
-      "source_url": "https://www.unitedfundofsurry.org/bourbon-bonanza"
-    },
-    {
-      "type": "raffle",
       "title": "Liquor Junction whiskey raffle",
-      "date": null,
+      "date": "2027-01-24",
       "time_et": null,
-      "deadline": "2027-01-24T21:00:00-05:00",
-      "bottles": [
-        "Michter's 25 Year",
-        "Van Winkle",
-        "BTAC",
-        "W.L. Weller Single Barrel",
-        "Old Forester"
-      ],
-      "limit": "One free paper entry per customer; additional entries cost 3 punches each, with no limit",
+      "deadline": null,
+      "bottles": [],
+      "limit": null,
       "ohio_eligible": "unknown",
       "status": "official",
       "source_url": "https://www.ljwhiskeyfamily.com/raffle.html"
@@ -471,776 +109,70 @@
     {
       "type": "lottery",
       "title": "Wake County ABC holiday lottery",
-      "date": null,
-      "time_et": null,
-      "deadline": "2027-01-15T10:00:00-05:00",
-      "bottles": [
-        "Blanton's",
-        "George T. Stagg",
-        "William Larue Weller",
-        "Pappy Van Winkle 10 Year",
-        "Pappy Van Winkle 20 Year",
-        "Blade & Bow 30 Year"
-      ],
-      "limit": "One entry per person; one bottle per winner",
-      "ohio_eligible": "no",
-      "status": "official",
-      "source_url": "https://www.wakeabc.com/lottery"
-    },
-    {
-      "type": "raffle",
-      "title": "kidsPACK Bourbon Draw 2027",
-      "date": "2027-02-20",
-      "time_et": null,
-      "deadline": null,
-      "bottles": [],
-      "limit": null,
-      "ohio_eligible": "unknown",
-      "status": "official",
-      "source_url": "https://secure.qgiv.com/for/thereserve/event/bourbondraw2027/"
-    },
-    {
-      "type": "raffle",
-      "title": "Fayette County Habitat 2027 bourbon raffle",
-      "date": "2027-03-27",
-      "time_et": "19:00",
-      "deadline": null,
-      "bottles": [],
-      "limit": "No per-person limit",
-      "ohio_eligible": "unknown",
-      "status": "official",
-      "source_url": "https://www.fchfh.org/bourbonrafflerules"
-    },
-    {
-      "type": "distillery_release",
-      "title": "Last day for general public sales of Mellwood Bottled-in-Bond",
-      "date": "2026-12-31",
-      "time_et": null,
-      "deadline": null,
-      "bottles": [
-        "Mellwood Bottled-in-Bond"
-      ],
-      "limit": null,
-      "ohio_eligible": "unknown",
-      "status": "unconfirmed",
-      "source_url": "https://chasingtheunicornpodcast.com/bourbon-release-calendar/"
-    },
-    {
-      "type": "distillery_release",
-      "title": "Remaining Mellwood reserved for P. Club members",
-      "date": "2027-01-01",
-      "time_et": null,
-      "deadline": null,
-      "bottles": [
-        "Mellwood Bottled-in-Bond"
-      ],
-      "limit": null,
-      "ohio_eligible": "unknown",
-      "status": "unconfirmed",
-      "source_url": "https://chasingtheunicornpodcast.com/bourbon-release-calendar/"
-    },
-    {
-      "type": "distillery_release",
-      "title": "Heaven Hill Connoisseur Circle: Old Fitzgerald Fall '26 Decanter Series",
       "date": "2027-01-15",
       "time_et": null,
       "deadline": null,
-      "bottles": [
-        "Old Fitzgerald Fall '26 Decanter Series"
-      ],
-      "limit": "Membership allocation; invitation-based; 2026–27 enrollment is full",
-      "ohio_eligible": "unknown",
+      "bottles": [],
+      "limit": "One bottle per winner",
+      "ohio_eligible": "no",
       "status": "official",
-      "source_url": "https://connoisseurcircle.vip/"
+      "source_url": "https://wakeabc.com/lottery/"
     },
     {
-      "type": "distillery_release",
-      "title": "Kentucky Peerless releases Henry Kraver's Reserve 10-Year Rye",
-      "date": "2027-02-04",
+      "type": "lottery",
+      "title": "Orange County ABC 2027 specialty lottery",
+      "date": "2027-01-01",
       "time_et": null,
       "deadline": null,
-      "bottles": [
-        "Henry Kraver's Reserve 10-Year Rye"
-      ],
+      "bottles": [],
       "limit": null,
-      "ohio_eligible": "unknown",
-      "status": "unconfirmed",
-      "source_url": "https://bourbondaybook.com/releases"
-    },
-    {
-      "type": "ohlq_release",
-      "title": "OHLQ Old Forester Special Release",
-      "date": "2026-12-19",
-      "time_et": null,
-      "deadline": null,
-      "bottles": [
-        "Old Forester Tribute Decanter"
-      ],
-      "limit": null,
-      "ohio_eligible": "yes",
+      "ohio_eligible": "no",
       "status": "official",
-      "source_url": "https://www.ohlq.com/events-calendar/old-forester-special-release-december-2026"
-    },
-    {
-      "type": "ohlq_release",
-      "title": "OHLQ Holiday Bonus Release",
-      "date": "2026-12-07",
-      "time_et": null,
-      "deadline": null,
-      "bottles": [
-        "Stagg",
-        "Michter's 10 Year Rye"
-      ],
-      "limit": null,
-      "ohio_eligible": "yes",
-      "status": "official",
-      "source_url": "https://www.ohlq.com/events-calendar/december-2026-bonus-release"
-    },
-    {
-      "type": "ohlq_release",
-      "title": "OHLQ Horse Soldier Barrel Select exclusive release",
-      "date": "2026-11-09",
-      "time_et": null,
-      "deadline": null,
-      "bottles": [
-        "Horse Soldier Barrel Select"
-      ],
-      "limit": null,
-      "ohio_eligible": "yes",
-      "status": "official",
-      "source_url": "https://www.ohlq.com/ohlq-hub/news-and-lifestyle"
+      "source_url": "https://orangeabc.com/specialty-lottery/"
     }
   ],
   "new_releases": [
     {
-      "producer": "Watershed Distillery",
-      "name": "Watershed Fall Finishing Series 2026 Port",
-      "proof": null,
+      "producer": "Archer Eland Whiskey",
+      "name": "Pamodzi x Teaghlach",
+      "proof": 102.0,
       "age_years": null,
-      "size_ml": null,
-      "batch": "003",
-      "style": "Barrel strength; Ruby Port finish",
+      "size_ml": 750,
+      "batch": null,
+      "style": "Blended whiskey",
       "price": null,
       "price_type": null,
       "release_date": null,
       "in_ohio": "on_shelves",
-      "source_url": "https://www.watersheddistillery.com/fall-finishing-series-26-port"
+      "source_url": "https://breakingbourbon.com/bourbon-whiskey-press-releases/archer-eland-and-talnua-distillery-unite-american-rye-american-pot-still-and-irish-whiskey-in-limited-edition-collaboration"
     },
     {
       "producer": "Watershed Distillery",
-      "name": "Watershed Great Lakes Christmas Ale barrel bourbon",
+      "name": "Watershed Bourbon Finished in Great Lakes Christmas Ale Barrels",
       "proof": null,
       "age_years": null,
       "size_ml": null,
       "batch": "002",
-      "style": "High-rye",
-      "price": null,
-      "price_type": null,
-      "release_date": null,
-      "in_ohio": "ohio_exclusive",
-      "source_url": "https://www.watersheddistillery.com/watershed-great-lakes-26"
-    },
-    {
-      "producer": "High Bank Distillery",
-      "name": "High Bank Distillery Double Double Oaked",
-      "proof": 114.78,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": "#08",
-      "style": null,
-      "price": null,
-      "price_type": null,
-      "release_date": "2026-12-12",
-      "in_ohio": "on_shelves",
-      "source_url": "https://www.highbankdistillery.com/news/do-do-do-ho-ho-ho-2026"
-    },
-    {
-      "producer": "High Bank Distillery",
-      "name": "High Bank Distillery Barrel Select Double Double Double Oaked",
-      "proof": 116.32,
-      "age_years": 7.5,
-      "size_ml": 750,
-      "batch": "#40",
-      "style": null,
-      "price": null,
-      "price_type": null,
-      "release_date": "2026-12-12",
-      "in_ohio": "on_shelves",
-      "source_url": "https://www.highbankdistillery.com/news/do-do-do-ho-ho-ho-2026"
-    },
-    {
-      "producer": "High Bank Distillery",
-      "name": "High Bank Distillery 24-Month Aged Stave",
-      "proof": 116.22,
-      "age_years": 7.5,
-      "size_ml": 750,
-      "batch": "#41",
-      "style": null,
-      "price": null,
-      "price_type": null,
-      "release_date": "2026-12-12",
-      "in_ohio": "on_shelves",
-      "source_url": "https://www.highbankdistillery.com/news/do-do-do-ho-ho-ho-2026"
-    },
-    {
-      "producer": "Archer Eland and Talnua",
-      "name": "Pamodzi x Teaghlach",
-      "proof": 102,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": null,
-      "price": null,
-      "price_type": null,
-      "release_date": null,
-      "in_ohio": "on_shelves",
-      "source_url": "https://bourbonobsessed.com/new-bourbon-releases-distillery-news-for-december-26-2026/"
-    },
-    {
-      "producer": null,
-      "name": "Signed Boom Boom Bourbon Reserve Edition",
-      "proof": null,
-      "age_years": null,
-      "size_ml": null,
-      "batch": null,
-      "style": null,
-      "price": null,
-      "price_type": null,
-      "release_date": null,
-      "in_ohio": "on_shelves",
-      "source_url": "https://www.instagram.com/reel/DhQijVltrOA/"
-    },
-    {
-      "producer": null,
-      "name": "Remus Repeal Reserve X Bourbon",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": "Bourbon",
-      "price": 79.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "unknown",
-      "source_url": "https://www.ohlq.com/liquor/new-products-in-ohio?dir=desc&sort=newest"
-    },
-    {
-      "producer": null,
-      "name": "Remus Repeal Reserve Rye",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": "Rye",
-      "price": 79.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "unknown",
-      "source_url": "https://www.ohlq.com/liquor/new-products-in-ohio?dir=desc&sort=newest"
-    },
-    {
-      "producer": null,
-      "name": "Calumet Farm 12 Year Old Bourbon",
-      "proof": null,
-      "age_years": 12,
-      "size_ml": 750,
-      "batch": null,
-      "style": "Bourbon",
-      "price": 119.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "unknown",
-      "source_url": "https://www.ohlq.com/liquor/new-products-in-ohio?dir=desc&sort=newest"
-    },
-    {
-      "producer": null,
-      "name": "Willett Pot Still Reserve Cask Strength",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": "Cask Strength",
-      "price": 66.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "unknown",
-      "source_url": "https://www.ohlq.com/liquor/new-products-in-ohio?dir=desc&sort=newest"
-    },
-    {
-      "producer": null,
-      "name": "Old Charter Century Oak 200yr",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": null,
-      "price": 99.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "unknown",
-      "source_url": "https://www.ohlq.com/liquor/new-products-in-ohio?dir=desc&sort=newest"
-    },
-    {
-      "producer": "Middle West Spirits",
-      "name": "Old Elk Port Cask Finish",
-      "proof": 108.1,
-      "age_years": null,
-      "size_ml": null,
-      "batch": null,
-      "style": "Straight bourbon; Port cask finish",
-      "price": null,
-      "price_type": null,
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.instagram.com/p/DhankJsG7uL/"
-    },
-    {
-      "producer": "Five 4's Distillery",
-      "name": "Five 4's Distillery barrel-aged corn whiskey",
-      "proof": 100,
-      "age_years": 2,
-      "size_ml": null,
-      "batch": null,
-      "style": "Barrel-aged corn whiskey",
-      "price": null,
-      "price_type": null,
+      "style": "Finished in Great Lakes Christmas Ale barrels",
+      "price": 64.99,
+      "price_type": "Distillery shop",
       "release_date": null,
       "in_ohio": "ohio_distillery",
-      "source_url": "https://www.instagram.com/p/Dha4vX8G9-b/"
+      "source_url": "https://www.watersheddistillery.com/limited-releases"
     },
     {
-      "producer": "Antwerp Distillery",
-      "name": "Antwerp Bourbon Tawny Port Barrel Finished 13 Year Cask",
-      "proof": null,
-      "age_years": 13,
-      "size_ml": 750,
-      "batch": null,
-      "style": null,
-      "price": 105.0,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": "Antwerp Distillery",
-      "name": "Antwerp Bourbon Finished in Port Wine Barrel 107",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": null,
-      "price": 89.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": "Antwerp Distillery",
-      "name": "Antwerp Distillery Rye Whiskey Cask Strength",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": "Rye; Cask Strength",
-      "price": 79.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": "Antwerp Distillery",
-      "name": "Antwerp Distillery Single Barrel Cask Bourbon",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": "Bourbon",
-      "price": 79.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": "Black Diamond",
-      "name": "Black Diamond Bourbon Whiskey Premium Release",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": "Bourbon",
-      "price": 95.0,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": "Black Diamond",
-      "name": "Black Diamond Nelsonville No. 9",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": null,
-      "price": 44.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": "High Bank Distillery",
-      "name": "High Bank Distillery Double Oaked Bourbon",
-      "proof": null,
-      "age_years": null,
+      "producer": "Casey Jones Distillery",
+      "name": "Total Eclipse Six Year Bourbon",
+      "proof": 100.0,
+      "age_years": 6,
       "size_ml": 750,
       "batch": null,
       "style": "Bourbon",
       "price": 69.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": "Middle West Spirits",
-      "name": "Middle West Spirit Service Bar Private Blend",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": null,
-      "price": 99.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": "Middle West Spirits",
-      "name": "Middle West Spirits Akron Athletics Bourbon",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": "Bourbon",
-      "price": 49.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": null,
-      "name": "Hayner Infinity Whiskey",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": null,
-      "price": 99.95,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": "Adventure Spirits",
-      "name": "Adventure Spirits Honey Maltster",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": null,
-      "price": 38.0,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": "River Roots",
-      "name": "River Roots Founder's Reserve Bourbon Honey",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": null,
-      "price": 53.07,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": null,
-      "name": "Blade and Bow 30 Year Cask Strength",
-      "proof": null,
-      "age_years": 30,
-      "size_ml": 750,
-      "batch": null,
-      "style": "Cask Strength",
-      "price": 2499.98,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": "Rare Character",
-      "name": "Rare Character Fortuna 17 Year Kentucky Straight Bourbon",
-      "proof": null,
-      "age_years": 17,
-      "size_ml": 750,
-      "batch": null,
-      "style": "Kentucky Straight Bourbon",
-      "price": 699.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": "Rare Character",
-      "name": "Rare Character Whiskey Co 5 Year Anniversary",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": null,
-      "price": 699.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": null,
-      "name": "Pres. Dist. Rare Perfection 10 Year Kentucky Straight Bourbon",
-      "proof": null,
-      "age_years": 10,
-      "size_ml": 750,
-      "batch": null,
-      "style": "Kentucky Straight Bourbon",
-      "price": 219.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": "Rare Character",
-      "name": "Rare Character Black Maple Hill Small Batch 11 Year Rye",
-      "proof": null,
-      "age_years": 11,
-      "size_ml": 700,
-      "batch": null,
-      "style": "Rye",
-      "price": 199.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": null,
-      "name": "Chicken Cock Legacy Ceramic",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": null,
-      "price": 199.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": null,
-      "name": "Chicken Cock Legacy 170th Anniversary Edition",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": null,
-      "price": 99.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": "Heaven Hill",
-      "name": "Heaven Hill Grain to Glass Wheated Specialty Edition",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 700,
-      "batch": null,
-      "style": "Wheated",
-      "price": 129.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": null,
-      "name": "Peerless Toasted Rye",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": "Rye",
-      "price": 104.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": "Jack Daniel's",
-      "name": "Jack Daniel's Single Barrel Coy Hill Rye",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 700,
-      "batch": null,
-      "style": "Rye",
-      "price": 89.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": "Castle & Key",
-      "name": "Castle & Key 2026 Experimental Release",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": null,
-      "price": 64.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": null,
-      "name": "Eagle Rare Barrel Select",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 375,
-      "batch": null,
-      "style": null,
-      "price": 27.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": null,
-      "name": "1792 Wheated Full Proof",
-      "proof": null,
-      "age_years": null,
-      "size_ml": 375,
-      "batch": null,
-      "style": "Wheated",
-      "price": 39.99,
-      "price_type": "OHLQ",
-      "release_date": null,
-      "in_ohio": "coming_soon",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "producer": "Buffalo Trace",
-      "name": "Buffalo Trace Single Oak Rye Bourbon",
-      "proof": null,
-      "age_years": null,
-      "size_ml": null,
-      "batch": null,
-      "style": null,
-      "price": null,
-      "price_type": null,
-      "release_date": null,
-      "in_ohio": "unknown",
-      "source_url": "https://www.buffalotracedistillery.com/visit-us/product-availability/"
-    },
-    {
-      "producer": "Seelbach's",
-      "name": "Seelbach's Private Reserve Christmas Rye",
-      "proof": 101,
-      "age_years": null,
-      "size_ml": null,
-      "batch": "002",
-      "style": "Rye",
-      "price": null,
-      "price_type": null,
-      "release_date": null,
-      "in_ohio": "unknown",
-      "source_url": "https://www.instagram.com/p/DhZVJdkm4I3/"
-    },
-    {
-      "producer": "Buffalo Trace",
-      "name": "Buffalo Trace Old Fashioned Mountain Corn",
-      "proof": 100,
-      "age_years": 10,
-      "size_ml": 750,
-      "batch": null,
-      "style": "Kentucky straight corn whiskey; Bottled in bond",
-      "price": 34.99,
       "price_type": "Distillery shop",
-      "release_date": null,
+      "release_date": "2026-12-26",
       "in_ohio": "unknown",
-      "source_url": "https://www.buffalotracedistillery.com/visit-us/product-availability/"
-    },
-    {
-      "producer": "Buffalo Trace",
-      "name": "Buffalo Trace Three Feathers 2026",
-      "proof": 100,
-      "age_years": null,
-      "size_ml": null,
-      "batch": null,
-      "style": "Blend of bourbons and rye",
-      "price": 49.99,
-      "price_type": "Distillery shop",
-      "release_date": null,
-      "in_ohio": "unknown",
-      "source_url": "https://bourbonobsessed.com/new-bourbon-releases-distillery-news-for-december-26-2026/"
-    },
-    {
-      "producer": "Booker's",
-      "name": "Booker's The Roundtable Batch",
-      "proof": 124.0,
-      "age_years": null,
-      "size_ml": null,
-      "batch": "2026-04",
-      "style": null,
-      "price": 99.99,
-      "price_type": "MSRP",
-      "release_date": null,
-      "in_ohio": "unknown",
-      "source_url": "https://bourbonobsessed.com/new-bourbon-releases-distillery-news-for-december-26-2026/"
-    },
-    {
-      "producer": "Neeley Family Distillery",
-      "name": "Hidden Barn The Best of Both Worlds",
-      "proof": 114.6,
-      "age_years": null,
-      "size_ml": 750,
-      "batch": null,
-      "style": "Blend of bourbons",
-      "price": 89.99,
-      "price_type": "Distillery shop",
-      "release_date": null,
-      "in_ohio": "unknown",
-      "source_url": "https://bourbonobsessed.com/new-bourbon-releases-distillery-news-for-december-26-2026/"
+      "source_url": "https://www.caseyjonesdistillery.com/total-eclipse-bourbon"
     },
     {
       "producer": "Never Say Die",
@@ -1249,442 +181,87 @@
       "age_years": 8,
       "size_ml": null,
       "batch": null,
-      "style": "Barrel Strength Bourbon",
+      "style": "Barrel strength",
       "price": null,
       "price_type": null,
       "release_date": null,
       "in_ohio": "unknown",
-      "source_url": "https://bourbonobsessed.com/new-bourbon-releases-distillery-news-for-december-26-2026/"
+      "source_url": "https://breakingbourbon.com/bourbon-whiskey-press-releases/the-long-shot-comes-home"
     },
     {
-      "producer": "Public Barrel x Marianne Eaves",
-      "name": "Public Barrel Tall Tales Vol. 1: S. J. McCord Cigar Blend",
-      "proof": 119.4,
-      "age_years": null,
-      "size_ml": null,
-      "batch": null,
-      "style": "Kentucky bourbon",
-      "price": null,
-      "price_type": null,
-      "release_date": null,
-      "in_ohio": "unknown",
-      "source_url": "https://bourbonobsessed.com/new-bourbon-releases-distillery-news-for-december-26-2026/"
-    },
-    {
-      "producer": "15 STARS",
-      "name": "15 STARS Triple Cask III",
-      "proof": 110,
-      "age_years": null,
+      "producer": "Buffalo Trace Distillery",
+      "name": "Old Fashioned Mountain Corn",
+      "proof": 100.0,
+      "age_years": 10,
       "size_ml": 750,
       "batch": null,
-      "style": "Kentucky straight bourbon finished in sherry, Cognac, and rum casks",
-      "price": null,
-      "price_type": null,
+      "style": "Bottled-in-bond corn whiskey",
+      "price": 34.99,
+      "price_type": "Distillery shop",
       "release_date": null,
       "in_ohio": "unknown",
-      "source_url": "https://bourbonobsessed.com/new-bourbon-releases-distillery-news-for-december-26-2026/"
+      "source_url": "https://breakingbourbon.com/bourbon-whiskey-press-releases/buffalo-trace-distillery-expands-its-historic-whiskey-portfolio-with-old-fashioned-mountain-corn-and-three-feathers"
+    },
+    {
+      "producer": "Buffalo Trace Distillery",
+      "name": "Three Feathers 2026",
+      "proof": null,
+      "age_years": null,
+      "size_ml": 375,
+      "batch": null,
+      "style": "Blended whiskey",
+      "price": 49.99,
+      "price_type": "Distillery shop",
+      "release_date": null,
+      "in_ohio": "unknown",
+      "source_url": "https://breakingbourbon.com/bourbon-whiskey-press-releases/buffalo-trace-distillery-expands-its-historic-whiskey-portfolio-with-old-fashioned-mountain-corn-and-three-feathers"
     }
   ],
   "label_filings": [
     {
-      "brand": "Early Times",
-      "name": "Early Times Full Proof",
+      "brand": "Rented Acres",
+      "name": "Rented Acres 10 Year Bourbon Whiskey",
       "approved_date": null,
-      "ttb_id": "26336001000365",
-      "ohio_related": false,
-      "source_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicDisplaySearchBasic&ttbid=26336001000365"
-    },
-    {
-      "brand": "Low Gap",
-      "name": "Low Gap Old and Rare",
-      "approved_date": null,
-      "ttb_id": "26335001000590",
-      "ohio_related": false,
-      "source_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicDisplaySearchBasic&ttbid=26335001000590"
-    },
-    {
-      "brand": "Low Gap",
-      "name": "Low Gap Gold Medal Perfection",
-      "approved_date": null,
-      "ttb_id": "26335001000581",
-      "ohio_related": false,
-      "source_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicDisplaySearchBasic&ttbid=26335001000581"
-    },
-    {
-      "brand": "Pottinger Creek",
-      "name": "Pottinger Creek Estate",
-      "approved_date": null,
-      "ttb_id": "26338001000502",
-      "ohio_related": false,
-      "source_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicDisplaySearchBasic&ttbid=26338001000502"
-    },
-    {
-      "brand": "William Heavenhill",
-      "name": "William Heavenhill Connoisseur Circle Legacy",
-      "approved_date": "2026-12-22",
-      "ttb_id": "26350001000473",
-      "ohio_related": false,
-      "source_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicDisplaySearchBasic&ttbid=26350001000473"
-    },
-    {
-      "brand": "Madison County Distillery",
-      "name": "Madison County Distillery First Salute",
-      "approved_date": "2026-12-22",
-      "ttb_id": "26350001000904",
-      "ohio_related": false,
-      "source_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicDisplaySearchBasic&ttbid=26350001000904"
+      "ttb_id": "26346001000014",
+      "ohio_related": true,
+      "source_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicDisplaySearchBasic&ttbid=26346001000014"
     }
   ],
   "prices": [
     {
-      "bottle": "Remus Repeal Reserve X Bourbon",
-      "price": 79.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/liquor/new-products-in-ohio?dir=desc&sort=newest"
-    },
-    {
-      "bottle": "Remus Repeal Reserve Rye",
-      "price": 79.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/liquor/new-products-in-ohio?dir=desc&sort=newest"
-    },
-    {
-      "bottle": "Calumet Farm 12 Year Old Bourbon",
-      "price": 119.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/liquor/new-products-in-ohio?dir=desc&sort=newest"
-    },
-    {
-      "bottle": "Willett Pot Still Reserve Cask Strength",
-      "price": 66.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/liquor/new-products-in-ohio?dir=desc&sort=newest"
-    },
-    {
-      "bottle": "Old Charter Century Oak 200yr",
-      "price": 99.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/liquor/new-products-in-ohio?dir=desc&sort=newest"
-    },
-    {
-      "bottle": "Antwerp Bourbon Tawny Port Barrel Finished 13 Year Cask",
-      "price": 105.0,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Antwerp Bourbon Finished in Port Wine Barrel 107",
-      "price": 89.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Antwerp Distillery Rye Whiskey Cask Strength",
-      "price": 79.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Antwerp Distillery Single Barrel Cask Bourbon",
-      "price": 79.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Black Diamond Bourbon Whiskey Premium Release",
-      "price": 95.0,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Black Diamond Nelsonville No. 9",
-      "price": 44.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "High Bank Distillery Double Oaked Bourbon",
-      "price": 69.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Middle West Spirit Service Bar Private Blend",
-      "price": 99.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Middle West Spirits Akron Athletics Bourbon",
-      "price": 49.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Hayner Infinity Whiskey",
-      "price": 99.95,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Adventure Spirits Honey Maltster",
-      "price": 38.0,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "River Roots Founder's Reserve Bourbon Honey",
-      "price": 53.07,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Blade and Bow 30 Year Cask Strength",
-      "price": 2499.98,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Rare Character Fortuna 17 Year Kentucky Straight Bourbon",
-      "price": 699.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Rare Character Whiskey Co 5 Year Anniversary",
-      "price": 699.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Pres. Dist. Rare Perfection 10 Year Kentucky Straight Bourbon",
-      "price": 219.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Rare Character Black Maple Hill Small Batch 11 Year Rye",
-      "price": 199.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Chicken Cock Legacy Ceramic",
-      "price": 199.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Chicken Cock Legacy 170th Anniversary Edition",
-      "price": 99.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Heaven Hill Grain to Glass Wheated Specialty Edition",
-      "price": 129.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Peerless Toasted Rye",
-      "price": 104.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Jack Daniel's Single Barrel Coy Hill Rye",
-      "price": 89.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
-      "bottle": "Castle & Key 2026 Experimental Release",
-      "price": 64.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
-    },
-    {
       "bottle": "Eagle Rare Barrel Select",
       "price": 27.99,
       "kind": "ohlq_list",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
     },
     {
       "bottle": "1792 Wheated Full Proof",
       "price": 39.99,
       "kind": "ohlq_list",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
     },
     {
-      "bottle": "Booker's The Roundtable Batch",
-      "price": 99.99,
-      "kind": "msrp",
-      "date": "2026-12-27",
-      "source_url": "https://bourbonobsessed.com/new-bourbon-releases-distillery-news-for-december-26-2026/"
-    },
-    {
-      "bottle": "Colonel E.H. Taylor Bottled in Bond",
-      "price": 154.99,
+      "bottle": "Jack Daniel's Single Barrel Coy Hill Rye",
+      "price": 89.99,
       "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohio-bottle-lotteries/winter-bottle-lottery"
+      "date": "2026-12-28",
+      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
     },
     {
-      "bottle": "Eagle Rare 17-Year-Old",
-      "price": 154.99,
+      "bottle": "Blade and Bow 30YR Cask Strength",
+      "price": 2499.98,
       "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohio-bottle-lotteries/winter-bottle-lottery"
+      "date": "2026-12-28",
+      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
     },
     {
-      "bottle": "George T. Stagg",
-      "price": 154.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohio-bottle-lotteries/winter-bottle-lottery"
-    },
-    {
-      "bottle": "Sazerac Rye 18-Year-Old",
-      "price": 154.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohio-bottle-lotteries/winter-bottle-lottery"
-    },
-    {
-      "bottle": "Thomas H. Handy",
-      "price": 154.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohio-bottle-lotteries/winter-bottle-lottery"
-    },
-    {
-      "bottle": "William Larue Weller",
-      "price": 154.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohio-bottle-lotteries/winter-bottle-lottery"
-    },
-    {
-      "bottle": "Old Rip Van Winkle 10 Year",
-      "price": 169.96,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohio-bottle-lotteries/winter-bottle-lottery"
-    },
-    {
-      "bottle": "Van Winkle Special Reserve 12 Year",
-      "price": 199.98,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohio-bottle-lotteries/winter-bottle-lottery"
-    },
-    {
-      "bottle": "Van Winkle Family Reserve Rye 13 Year",
-      "price": 299.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohio-bottle-lotteries/winter-bottle-lottery"
-    },
-    {
-      "bottle": "Pappy Van Winkle Family Reserve 15 Year",
-      "price": 299.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohio-bottle-lotteries/winter-bottle-lottery"
-    },
-    {
-      "bottle": "Pappy Van Winkle Family Reserve 20 Year",
-      "price": 399.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohio-bottle-lotteries/winter-bottle-lottery"
-    },
-    {
-      "bottle": "Pappy Van Winkle Family Reserve 23 Year",
-      "price": 499.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/ohio-bottle-lotteries/winter-bottle-lottery"
-    },
-    {
-      "bottle": "Mellwood Bottled-in-Bond",
-      "price": 29.99,
-      "kind": "msrp",
-      "date": "2026-12-27",
-      "source_url": "https://chasingtheunicornpodcast.com/bourbon-release-calendar/"
-    },
-    {
-      "bottle": "Old Forester Tribute Decanter",
-      "price": 299.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-19",
-      "source_url": "https://www.ohlq.com/events-calendar/old-forester-special-release-december-2026"
-    },
-    {
-      "bottle": "Woodinville Private Select Single Barrel",
-      "price": 64.99,
-      "kind": "ohlq_markdown",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/liquor/whiskey"
-    },
-    {
-      "bottle": "Dark Arts Whiskey House Sbw Small Batch Blend Cs",
-      "price": 159.99,
-      "kind": "ohlq_markdown",
-      "date": "2026-12-27",
-      "source_url": "https://www.ohlq.com/liquor/exclusives?dir=desc&sort=newest"
-    },
-    {
-      "bottle": "Michter's 10 Year Rye",
-      "price": 199.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-07",
-      "source_url": "https://www.ohlq.com/events-calendar/december-2026-bonus-release"
-    },
-    {
-      "bottle": "Stagg",
-      "price": 64.99,
-      "kind": "ohlq_list",
-      "date": "2026-12-07",
-      "source_url": "https://www.ohlq.com/events-calendar/december-2026-bonus-release"
-    },
-    {
-      "bottle": "Elijah Craig Barrel Proof 2015",
-      "price": 435,
+      "bottle": "Willett Family Estate 27 Year Bourbon",
+      "price": 102400.0,
       "kind": "secondary_sale",
-      "date": "2026-12-27",
-      "source_url": "https://chasingtheunicornpodcast.com/awib/awib-2026-12-27-buffalo-trace-holidays-at-the-trace-last-spirited-night/"
+      "date": "2026-12-20",
+      "source_url": "https://bourbonobsessed.com/new-bourbon-releases-distillery-news-for-december-26-2026/"
     }
   ],
   "rumors": [

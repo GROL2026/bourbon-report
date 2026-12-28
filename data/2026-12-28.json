@@ -1,0 +1,433 @@
+{
+  "schema": "bourbon-report-data/1",
+  "report_date": "2026-12-28",
+  "generated_et": "2026-12-28T08:24:00-05:00",
+  "sightings": [
+    {
+      "store": "Kroger",
+      "city": "Pataskala",
+      "region": "Central",
+      "seen_at": "2026-12-27T19:00:00-05:00",
+      "bottles": [
+        {
+          "name": "Penelope American light whiskey 18 year",
+          "batch": null
+        }
+      ],
+      "source_type": "post",
+      "source_url": "https://www.reddit.com/r/OhioLiquor/comments/1yurcve/daily_discussion_sunday_122726/19us102poqvsw/",
+      "carried_over": false
+    }
+  ],
+  "events": [
+    {
+      "type": "lottery",
+      "title": "OHLQ bottle lottery (closed)",
+      "date": null,
+      "time_et": null,
+      "deadline": "2026-12-14T23:59:00-05:00",
+      "bottles": [],
+      "limit": null,
+      "ohio_eligible": "yes",
+      "status": "official",
+      "source_url": "https://www.ohlq.com/ohio-bottle-lotteries"
+    },
+    {
+      "type": "lottery",
+      "title": "Nashville Barrel Company 20-year bourbon drawing",
+      "date": "2026-12-12",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [
+        "Nashville Barrel Company 20-year bourbon"
+      ],
+      "limit": "One entry per person; at most one bottle",
+      "ohio_eligible": "yes",
+      "status": "official",
+      "source_url": "https://nashvillebarrelco.com/20-year-lottery/rules"
+    },
+    {
+      "type": "lottery",
+      "title": "High Cotton Warehouse 2026 annual bourbon lottery",
+      "date": "2026-12-29",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [],
+      "limit": null,
+      "ohio_eligible": "unknown",
+      "status": "official",
+      "source_url": "https://www.highcottonwarehouse.com/annual-bourbon-lottery"
+    },
+    {
+      "type": "lottery",
+      "title": "Total Wine & More Priority Access",
+      "date": null,
+      "time_et": null,
+      "deadline": "2026-12-31T23:59:00-05:00",
+      "bottles": [],
+      "limit": "Selected members limited to one bottle",
+      "ohio_eligible": "no",
+      "status": "official",
+      "source_url": "https://www.totalwine.com/and-more-rewards/priority-access"
+    },
+    {
+      "type": "raffle",
+      "title": "St. Romuald School bourbon raffle",
+      "date": "2027-01-30",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [],
+      "limit": null,
+      "ohio_eligible": "yes",
+      "status": "official",
+      "source_url": "https://srisbourbon.com/rules/"
+    },
+    {
+      "type": "raffle",
+      "title": "Commonwealth Causes January 2027 Ultimate Bourbon Collection raffle",
+      "date": "2027-01-04",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [],
+      "limit": null,
+      "ohio_eligible": "yes",
+      "status": "official",
+      "source_url": "https://commonwealthcauses.org/bourbon/"
+    },
+    {
+      "type": "raffle",
+      "title": "Liquor Junction whiskey raffle",
+      "date": "2027-01-24",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [],
+      "limit": null,
+      "ohio_eligible": "unknown",
+      "status": "official",
+      "source_url": "https://www.ljwhiskeyfamily.com/raffle.html"
+    },
+    {
+      "type": "lottery",
+      "title": "Wake County ABC holiday lottery",
+      "date": "2027-01-15",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [],
+      "limit": "One bottle per winner",
+      "ohio_eligible": "no",
+      "status": "official",
+      "source_url": "https://wakeabc.com/lottery/"
+    },
+    {
+      "type": "lottery",
+      "title": "Orange County ABC 2027 specialty lottery",
+      "date": "2027-01-01",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [],
+      "limit": null,
+      "ohio_eligible": "no",
+      "status": "official",
+      "source_url": "https://orangeabc.com/specialty-lottery/"
+    }
+  ],
+  "new_releases": [
+    {
+      "producer": "Archer Eland Whiskey",
+      "name": "Pamodzi x Teaghlach",
+      "proof": 102.0,
+      "age_years": null,
+      "size_ml": 750,
+      "batch": null,
+      "style": "Blended whiskey",
+      "price": null,
+      "price_type": null,
+      "release_date": null,
+      "in_ohio": "on_shelves",
+      "source_url": "https://breakingbourbon.com/bourbon-whiskey-press-releases/archer-eland-and-talnua-distillery-unite-american-rye-american-pot-still-and-irish-whiskey-in-limited-edition-collaboration"
+    },
+    {
+      "producer": "Watershed Distillery",
+      "name": "Watershed Bourbon Finished in Great Lakes Christmas Ale Barrels",
+      "proof": null,
+      "age_years": null,
+      "size_ml": null,
+      "batch": "002",
+      "style": "Finished in Great Lakes Christmas Ale barrels",
+      "price": 64.99,
+      "price_type": "Distillery shop",
+      "release_date": null,
+      "in_ohio": "ohio_distillery",
+      "source_url": "https://www.watersheddistillery.com/limited-releases"
+    },
+    {
+      "producer": "Casey Jones Distillery",
+      "name": "Total Eclipse Six Year Bourbon",
+      "proof": 100.0,
+      "age_years": 6,
+      "size_ml": 750,
+      "batch": null,
+      "style": "Bourbon",
+      "price": 69.99,
+      "price_type": "Distillery shop",
+      "release_date": "2026-12-26",
+      "in_ohio": "unknown",
+      "source_url": "https://www.caseyjonesdistillery.com/total-eclipse-bourbon"
+    },
+    {
+      "producer": "Never Say Die",
+      "name": "Never Say Die Barrel Strength Bourbon",
+      "proof": null,
+      "age_years": 8,
+      "size_ml": null,
+      "batch": null,
+      "style": "Barrel strength",
+      "price": null,
+      "price_type": null,
+      "release_date": null,
+      "in_ohio": "unknown",
+      "source_url": "https://breakingbourbon.com/bourbon-whiskey-press-releases/the-long-shot-comes-home"
+    },
+    {
+      "producer": "Buffalo Trace Distillery",
+      "name": "Old Fashioned Mountain Corn",
+      "proof": 100.0,
+      "age_years": 10,
+      "size_ml": 750,
+      "batch": null,
+      "style": "Bottled-in-bond corn whiskey",
+      "price": 34.99,
+      "price_type": "Distillery shop",
+      "release_date": null,
+      "in_ohio": "unknown",
+      "source_url": "https://breakingbourbon.com/bourbon-whiskey-press-releases/buffalo-trace-distillery-expands-its-historic-whiskey-portfolio-with-old-fashioned-mountain-corn-and-three-feathers"
+    },
+    {
+      "producer": "Buffalo Trace Distillery",
+      "name": "Three Feathers 2026",
+      "proof": null,
+      "age_years": null,
+      "size_ml": 375,
+      "batch": null,
+      "style": "Blended whiskey",
+      "price": 49.99,
+      "price_type": "Distillery shop",
+      "release_date": null,
+      "in_ohio": "unknown",
+      "source_url": "https://breakingbourbon.com/bourbon-whiskey-press-releases/buffalo-trace-distillery-expands-its-historic-whiskey-portfolio-with-old-fashioned-mountain-corn-and-three-feathers"
+    }
+  ],
+  "label_filings": [
+    {
+      "brand": "Rented Acres",
+      "name": "Rented Acres 10 Year Bourbon Whiskey",
+      "approved_date": null,
+      "ttb_id": "26346001000014",
+      "ohio_related": true,
+      "source_url": "https://www.ttbonline.gov/colasonline/viewColaDetails.do?action=publicDisplaySearchBasic&ttbid=26346001000014"
+    }
+  ],
+  "prices": [
+    {
+      "bottle": "Eagle Rare Barrel Select",
+      "price": 27.99,
+      "kind": "ohlq_list",
+      "date": "2026-12-28",
+      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
+    },
+    {
+      "bottle": "1792 Wheated Full Proof",
+      "price": 39.99,
+      "kind": "ohlq_list",
+      "date": "2026-12-28",
+      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
+    },
+    {
+      "bottle": "Jack Daniel's Single Barrel Coy Hill Rye",
+      "price": 89.99,
+      "kind": "ohlq_list",
+      "date": "2026-12-28",
+      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
+    },
+    {
+      "bottle": "Blade and Bow 30YR Cask Strength",
+      "price": 2499.98,
+      "kind": "ohlq_list",
+      "date": "2026-12-28",
+      "source_url": "https://www.ohlq.com/ohlq-hub/coming-soon-to-ohio"
+    },
+    {
+      "bottle": "Willett Family Estate 27 Year Bourbon",
+      "price": 102400.0,
+      "kind": "secondary_sale",
+      "date": "2026-12-20",
+      "source_url": "https://bourbonobsessed.com/new-bourbon-releases-distillery-news-for-december-26-2026/"
+    }
+  ],
+  "rumors": [
+    {
+      "id": "r3",
+      "claim": "An OHLQ QR-code entry for Weller Millennium, from one shopper",
+      "first_printed": "2026-12-02",
+      "status": "open"
+    },
+    {
+      "id": "r5",
+      "claim": "Jack Daniel's Tanyard Hill Rye sold in Monday's bonus drop at some stores, one bottle each, though not on OHLQ's list",
+      "first_printed": "2026-12-08",
+      "status": "open"
+    },
+    {
+      "id": "r6",
+      "claim": "About 67,000 bottles went out in the Dec 7 bonus release",
+      "first_printed": "2026-12-08",
+      "status": "open"
+    },
+    {
+      "id": "r7",
+      "claim": "Eagle Rare 12 is coming to Ohio 'sooner than you think'",
+      "first_printed": "2026-12-10",
+      "status": "open"
+    },
+    {
+      "id": "r8",
+      "claim": "OHLQ pulled Old Charter Oak Finest Oak from its app Wednesday morning",
+      "first_printed": "2026-12-10",
+      "status": "open"
+    },
+    {
+      "id": "r9",
+      "claim": "This week's OHLQ drops include Buckner's 13, New Riff Winter Whiskey, Barrell Seagrass and Cigar Blend, Willett Wheated 8 and Rare Hare 30",
+      "first_printed": "2026-12-10",
+      "status": "open"
+    },
+    {
+      "id": "r11",
+      "claim": "Russell's Reserve Single Rickhouse rye (Camp Nelson F, floor 5) as a 2027 limited release",
+      "first_printed": "2026-12-14",
+      "status": "open"
+    },
+    {
+      "id": "r12",
+      "claim": "New Riff distillery-exclusive American single malts, including an 11-year sherry-then-new-oak malt",
+      "first_printed": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "r13",
+      "claim": "Nothing notable from OHLQ other than Stagg until in-person raffle events around February",
+      "first_printed": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "r14",
+      "claim": "Old Forester Tribute Decanter shows 'unavailable from supplier' in OHLQ's listings",
+      "first_printed": "2026-12-16",
+      "status": "open"
+    },
+    {
+      "id": "r15",
+      "claim": "Highland Park 13 Year Old single malt (108 proof filed)",
+      "first_printed": "2026-12-16",
+      "status": "open"
+    },
+    {
+      "id": "r16",
+      "claim": "Middle West Spirits Winter Wheat, a 95% wheat straight wheat whiskey (Columbus, Ohio)",
+      "first_printed": "2026-12-17",
+      "status": "open"
+    },
+    {
+      "id": "r17",
+      "claim": "Stores got two cases of President's Choice (bourbon or rye) in an earlier drop and one case of Birthday Bourbon last December",
+      "first_printed": "2026-12-17",
+      "status": "open"
+    },
+    {
+      "id": "r18",
+      "claim": "Some Ohio stores could pair Stagg (batch 26E) with Saturday's Old Forester special release",
+      "first_printed": "2026-12-18",
+      "status": "open"
+    },
+    {
+      "id": "r20",
+      "claim": "Dragon's Milk Origin Mox Jet (fernet-barrel, 100 pf) and Mox Sapphire (Madeira, 100 pf) Magic: The Gathering editions, plus club-only Solstice and XXO",
+      "first_printed": "2026-12-18",
+      "status": "open"
+    },
+    {
+      "id": "r21",
+      "claim": "Gentleman's Cut 'Eighteen' (Steph Curry) 18-year Tennessee straight bourbon (103.2 pf, 4 barrels / 800 bottles)",
+      "first_printed": "2026-12-18",
+      "status": "open"
+    },
+    {
+      "id": "r22",
+      "claim": "Fortuna Wheated Straight Bourbon 10 Years Old (114 pf, bottled by Rare Character)",
+      "first_printed": "2026-12-18",
+      "status": "open"
+    },
+    {
+      "id": "r23",
+      "claim": "About 36 bottles at each participating location for OHLQ's Dec 19 Old Forester Special Release",
+      "first_printed": "2026-12-19",
+      "status": "open"
+    },
+    {
+      "id": "r24",
+      "claim": "Saturday OHLQ allocated-drop agencies have Stagg, Weller Antique, Weller SR, Eagle Rare 10, Blanton's, E.H. Taylor Small Batch, Penelope Estate, and Old Fitzgerald BiB 7 Year",
+      "first_printed": "2026-12-19",
+      "status": "open"
+    },
+    {
+      "id": "r25",
+      "claim": "TTB COLA label approvals: Hardin's Creek Base of the Warehouse 11 Year Bourbon, Overholt Monongahela Rye, Knob Creek Blender's Edition 9 Year, Black Maple Hill 15 Year Small Batch 3L, and Old Forester 117 Series Vintage Oak Finish",
+      "first_printed": "2026-12-19",
+      "status": "open"
+    },
+    {
+      "id": "r26",
+      "claim": "TTB COLA label approvals (Dec 14): Buffalo Trace Experimental Collection (45% ABV / 90 proof) and Belle Meade Bourbon (50.0% ABV / 100 proof)",
+      "first_printed": "2026-12-20",
+      "status": "open"
+    },
+    {
+      "id": "r27",
+      "claim": "Ohio TTB COLA label filings: Rented Acres Bourbon and Cincinnati Distilling Root Beer Rye",
+      "first_printed": "2026-12-22",
+      "status": "open"
+    },
+    {
+      "id": "r28",
+      "claim": "National TTB COLA filings (Dec 16-18): Still Austin Distillery Exclusive Double Oaked Bourbon, Woodford Reserve Holiday 2026, Joseph Magnus Single Barrel Straight Rye, Rare Character Tennessee Walker, Jim Gaffigan 'A 35 Year Career' Single Barrel Bourbon, and Dark Arts Whiskey House Cask Strength & Straight Rye",
+      "first_printed": "2026-12-22",
+      "status": "open"
+    },
+    {
+      "id": "r29",
+      "claim": "January 2027 national releases: Bulleit 95 Rye 20 Year, E.H. Taylor Cured Oak, Heaven Hill Phoenix member allocation, and Jack Daniel's Twice Barreled Heritage Rye",
+      "first_printed": "2026-12-22",
+      "status": "open"
+    },
+    {
+      "id": "r31",
+      "claim": "Stagg 26E Tuesday Dec 22 drop at Chalet Premier, North Lima: 3 cases Stagg, 1 case ER, 2 cases Old Fitz 7, 4 cases EHT SmB, 4 cases Blanton's",
+      "first_printed": "2026-12-23",
+      "status": "open"
+    },
+    {
+      "id": "r32",
+      "claim": "TTB COLA approvals Dec 19-23 include Jack Daniel's 14 Years Old Batch 3 (barrel proof, filed at 125 proof), Journey Continuum cask-strength bourbon finished in cabernet and port barrels, Stranahan's Caribbean rum cask experimental series (450 bottles), Single Oak Wheated Bourbon (90 proof) and New Riff Silver Grove 6 Year Malted Rye",
+      "first_printed": "2026-12-23",
+      "status": "open"
+    },
+    {
+      "id": "r34",
+      "claim": "Stagg seen at Beverage Barn, Findlay on Wed Dec 23",
+      "first_printed": "2026-12-24",
+      "status": "open"
+    }
+  ],
+  "featured_expression": null,
+  "missing": []
+}
