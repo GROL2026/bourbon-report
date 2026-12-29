@@ -1,24 +1,22 @@
 {
-  "date": "2026-12-28",
-  "generated_et": "2026-12-28T06:42:02-05:00",
-  "items": [
-    {"id": "x-buffalo-trace-single-oak-rye-bourbon-gift-shop-2026", "topic": "release", "section": "releases", "first_seen": "2026-12-27", "title": "Single Oak Rye Bourbon at the Buffalo Trace gift shop", "facts": ["Single Oak Rye Bourbon is listed as available, while supplies last, at the Buffalo Trace Distillery gift shop in Frankfort, Kentucky.", "The limit is one bottle per person, per day.", "The distillery's page gives its last availability update as December 27, 2026, 10:15 am, and says some products may sell out before the gift shop closes on any given day.", "The page lists Sunday gift shop hours as 11:00 am to 5:00 pm ET."], "not_stated": ["price", "proof", "age", "bottle size", "number of bottles", "when it first went on sale", "any sale in Ohio"], "sources": [{"label": "Buffalo Trace Distillery: Product Availability", "url": "https://www.buffalotracedistillery.com/visit-us/product-availability/", "type": "official"}]}
-  ],
+  "date": "2026-12-29",
+  "generated_et": "2026-12-29T06:47:04-05:00",
+  "items": [],
   "source_log": [
-    {"source": "Whisky Advocate new releases", "url": "https://whiskyadvocate.com/Tag/New-Releases", "interval_days": 1, "last_ok": "2026-12-28", "result": "ok; nothing new since the last check (newest article is dated Dec 17)"},
-    {"source": "Whisky Advocate auctions", "url": "https://whiskyadvocate.com/tag/auctions", "interval_days": 7, "last_ok": "2026-12-22", "result": "ok"},
-    {"source": "Bourbon Culture release calendar", "url": "https://thebourbonculture.com/bourbon-release-calendar/", "interval_days": 7, "last_ok": "2026-12-22", "result": "ok; December entries already printed in past reports"},
-    {"source": "Bourbon Brown Book", "url": "https://thebourbonculture.com/the-bourbon-brown-book/", "interval_days": 7, "last_ok": "2026-12-22", "result": "ok; 32 bottles free to read"},
-    {"source": "Watershed Distillery", "url": "https://www.watersheddistillery.com/limited-releases", "interval_days": 7, "last_ok": "2026-12-22", "result": "ok"},
-    {"source": "Cleveland Whiskey", "url": "https://clevelandwhiskey.com/our-whiskey/", "interval_days": 7, "last_ok": "2026-12-22", "result": "ok; no prices on page, nothing marked new"},
+    {"source": "Whisky Advocate new releases", "url": "https://whiskyadvocate.com/Tag/New-Releases", "interval_days": 1, "last_ok": "2026-12-28", "result": "not read on 2026-12-29: the page reader needed an approval that was not given in time; last good check (2026-12-28): ok; nothing new since the last check (newest article is dated Dec 17)"},
+    {"source": "Whisky Advocate auctions", "url": "https://whiskyadvocate.com/tag/auctions", "interval_days": 7, "last_ok": "2026-12-22", "result": "not read on 2026-12-29: the page reader needed an approval that was not given in time; last good check (2026-12-22): ok"},
+    {"source": "Bourbon Culture release calendar", "url": "https://thebourbonculture.com/bourbon-release-calendar/", "interval_days": 7, "last_ok": "2026-12-22", "result": "not read on 2026-12-29: the page reader needed an approval that was not given in time; last good check (2026-12-22): ok; December entries already printed in past reports"},
+    {"source": "Bourbon Brown Book", "url": "https://thebourbonculture.com/the-bourbon-brown-book/", "interval_days": 7, "last_ok": "2026-12-22", "result": "not read on 2026-12-29: the page reader needed an approval that was not given in time; last good check (2026-12-22): ok; 32 bottles free to read"},
+    {"source": "Watershed Distillery", "url": "https://www.watersheddistillery.com/limited-releases", "interval_days": 7, "last_ok": "2026-12-22", "result": "not read on 2026-12-29: the page reader needed an approval that was not given in time; last good check (2026-12-22): ok"},
+    {"source": "Cleveland Whiskey", "url": "https://clevelandwhiskey.com/our-whiskey/", "interval_days": 7, "last_ok": "2026-12-22", "result": "not read on 2026-12-29: the page reader needed an approval that was not given in time; last good check (2026-12-22): ok; no prices on page, nothing marked new"},
     {"source": "Middle West Spirits", "url": "https://middlewestspirits.com/", "interval_days": 7, "last_ok": "2026-12-27", "result": "ok; age question answered Yes at the user's request; 13 products on the whiskey page, none marked new or limited; newest press release is dated August 6, 2024"},
-    {"source": "Buffalo Trace gift shop", "url": "https://www.buffalotracedistillery.com/visit-us/product-availability/", "interval_days": 1, "last_ok": "2026-12-28", "result": "ok; same bottles as the last check; page updated 12.27.2026, 10:15 am; while supplies last: Single Oak Rye Bourbon (no price shown), Old Fashioned Mountain Corn ($34.99, 750ml)"},
+    {"source": "Buffalo Trace gift shop", "url": "https://www.buffalotracedistillery.com/visit-us/product-availability/", "interval_days": 1, "last_ok": "2026-12-29", "result": "ok; page updated 12.28.2026, 7:30 am; while supplies last: Three Feathers ($49.99, 375ml), Old Fashioned Mountain Corn ($34.99, 750ml); Three Feathers was not on the list at the last check, but past reports (Dec 26, 27 and 28) already printed it at the gift shop at the same price, so no item; Single Oak Rye Bourbon is no longer listed, so its earlier item was removed"},
     {"source": "High Bank Distillery", "url": "https://www.highbankdistillery.com/news", "interval_days": 7, "last_ok": "2026-12-27", "result": "ok; first check; newest item is dated 12/3/26"},
     {"source": "Heaven Hill", "url": "https://heavenhill.com/news-and-notes/category/press-releases/", "interval_days": 7, "last_ok": "2026-12-27", "result": "ok; first check; newest item is dated November 23, 2026"},
     {"source": "New Riff Distilling", "url": "https://newriffdistilling.com/spirits/", "interval_days": 7, "last_ok": "2026-12-27", "result": "ok; first check; 52 results on the page"},
     {"source": "Ohio Legislature HB 160", "url": "https://www.legislature.ohio.gov/legislation/136/hb160", "interval_days": 28, "last_ok": "2026-12-22", "result": "ok; in House committee"}
   ],
-  "previous_report_check": {"report_date": "2026-12-27", "status": "Grok live: used 1 of 1; the item's source link is in the report"},
+  "previous_report_check": {"report_date": "2026-12-28", "status": "Grok live: used 0 of 1; Grok left out the Single Oak Rye Bourbon item as already printed Dec 27 and unchanged; its source link is not in the report"},
   "seen": {
     "x-watershed-great-lakes-christmas-ale-b002": "2026-12-22",
     "x-watershed-fall-finishing-port-b003": "2026-12-22",
