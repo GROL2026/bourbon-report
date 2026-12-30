@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-30",
+  "window": "published within 48h of 2026-12-30T07:10 ET",
+  "channels": [
+    {"rank":1,"name":"SLB Drinks","handle":"@slbdrinks","url":"https://www.youtube.com/@slbdrinks","subs":"202K","category":"bourbon","hosts":["Trent","co-host unconfirmed"],"crawlTargets":["https://patreon.com/slbdrinks","https://instagram.com/slbdrinks","https://www.facebook.com/slbdrinks","https://slbdrinks.com","https://slbcares.org/"]},
+    {"rank":3,"name":"Bourbon Kingdom","handle":"@bourbonkingdom","url":"https://www.youtube.com/@bourbonkingdom","subs":"31.8K","category":"bourbon","hosts":["David","Zach"],"crawlTargets":["https://www.instagram.com/bourbon_kingdom/","https://www.tiktok.com/@bourbon_kingdom","https://patreon.com/BourbonKingdom369","https://bourbonoutfitter.com/collections/bourbon-kingdom"]},
+    {"rank":6,"name":"The Bourbon Note","handle":"@TheBourbonNote","url":"https://www.youtube.com/@TheBourbonNote","subs":"8.26K","category":"bourbon","hosts":["Ben"],"crawlTargets":["https://www.patreon.com/theBourbonNote","https://thebourbonnote.creator-spring.com/","https://www.instagram.com/theBourbonNote/"]},
+    {"rank":8,"name":"Bourbon Bill","handle":"@BourbonBill","url":"https://www.youtube.com/@BourbonBill","subs":"6.13K","category":"bourbon","hosts":["Bill"],"crawlTargets":["https://www.patreon.com/BourbonBill"]},
+    {"rank":14,"name":"Zbar Bourbon Club","handle":"@ZbarBourbonClub","url":"https://www.youtube.com/@ZbarBourbonClub","subs":"3.15K","category":"bourbon","hosts":["Steve"],"crawlTargets":["https://linktr.ee/zbarbourbon","https://www.patreon.com/zbarbourbonclub","https://fortwaynebourbonfest.com"]},
+    {"rank":17,"name":"Bourbon Barkeep","handle":"@BourbonBarkeep","url":"https://www.youtube.com/@BourbonBarkeep","subs":"2.19K","category":"bourbon","hosts":["Curtis"],"crawlTargets":["https://patreon.com/BourbonBarkeep","https://www.instagram.com/bourbonbarkeep/"]},
+    {"rank":33,"name":"Learning Bourbon Out Loud","handle":"@LearningBourbonOutLoud","url":"https://www.youtube.com/@LearningBourbonOutLoud","subs":"89","category":"bourbon","hosts":["unconfirmed couple"],"crawlTargets":["https://learning-bourbon-out-loud.printify.me/"]},
+    {"rank":55,"name":"Pass or Pour Bourbon Reviews","handle":"@passorpour","url":"https://www.youtube.com/@passorpour","subs":"8","category":"bourbon","hosts":[],"crawlTargets":["https://passorpour.com"]}
+  ],
+  "videos": [
+    {"id":"OOhaxh4oRcI","url":"https://www.youtube.com/watch?v=OOhaxh4oRcI","channel":"@slbdrinks","publishDate":"2026-12-28T05:00:12-08:00","titles":["A New Whiskey Company Just Hit Our Radar","There's a New Player in the Whiskey World"],"results":"Grimoire (spelling unconfirmed), blend of straight American single malts, 86 proof, $69.99; loved it"},
+    {"id":"oOaBbi_AOWc","url":"https://www.youtube.com/watch?v=oOaBbi_AOWc","channel":"@bourbonkingdom","publishDate":"2026-12-28T11:00:00-08:00","titles":["Is Everything Clear? More KBF Talk"],"results":"Kentucky Bourbon Festival format discussion; no bottle results"},
+    {"id":"BFpAVx7M2co","url":"https://www.youtube.com/watch?v=BFpAVx7M2co","channel":"@TheBourbonNote","publishDate":"2026-12-28T04:16:57-08:00","titles":["Rittenhouse 10 year rye: REVIEW! #bourbon #whiskey #bourbonhunting #whisky"],"results":"Rittenhouse 10yr rye BiB, 100 proof, ~$100; good, mid-palate dropoff, price steep"},
+    {"id":"OrC9pJglsTk","url":"https://www.youtube.com/watch?v=OrC9pJglsTk","channel":"@BourbonBill","publishDate":"2026-12-29T07:00:27-08:00","titles":["Silver Spring Sweet Rye 8yr 2026 Release. Was it really Straight Rye all Along?"],"results":"Silver Spring Sweet Rye 8yr; likely straight rye all along; recommends buying"},
+    {"id":"qCn2coxDly4","url":"https://www.youtube.com/watch?v=qCn2coxDly4","channel":"@ZbarBourbonClub","publishDate":"2026-12-28T15:45:29-08:00","titles":["WE FOUND SOME INCREDIBLE BOURBON! | Kahn's Fine Wine & Spirits"],"results":"Store hunt, Kahn's, Indianapolis; no bottle results"},
+    {"id":"hCUu39JLjFk","url":"https://www.youtube.com/watch?v=hCUu39JLjFk","channel":"@BourbonBarkeep","publishDate":"2026-12-28T14:00:09-08:00","titles":["One Bottle Beat Them All | Whiskey of the Year 2026"],"results":"Winner Wild Turkey Gold Foil (~$400); Russell's 15 close; MGP Chapter One honorable mention"},
+    {"id":"dasSazMFNYM","url":"https://www.youtube.com/watch?v=dasSazMFNYM","channel":"@LearningBourbonOutLoud","publishDate":"2026-12-29T12:04:13-08:00","titles":["Old Forester Tribute Series 2026 Review: Worth $300? (12 Year, 115 Proof)"],"results":"Old Forester Tribute 2026, 12yr, 115 proof, $299.99; nose 9; overall 7.32, their highest ever"},
+    {"id":"-YrcoCASMlk","url":"https://www.youtube.com/watch?v=-YrcoCASMlk","channel":"@passorpour","publishDate":"2026-12-29T17:56:23-08:00","titles":["Elijah Craig: The $35 Bourbon That Fixes Tuesday"],"results":"13 s short, Elijah Craig Small Batch ~$35"},
+    {"id":"GHRnnfRsZJs","url":"https://www.youtube.com/watch?v=GHRnnfRsZJs","channel":"@passorpour","publishDate":"2026-12-28T18:12:21-08:00","titles":["Old Grand-Dad and Basil Hayden Are the Same Guy"],"results":"11 s short, Old Grand-Dad vs Basil Hayden same recipe"}
+  ],
+  "broaderWhiskeyInWindow": [
+    {"channel":"@TinyOfTheScotchyBourbonBoys","videos":["8zLeUtSEoZY 2026-12-29T04:36:32-08:00","0KQ2E1PBAHg 2026-12-28T13:58:39-08:00","eq1gPDndQy0 2026-12-28T05:01:35-08:00"]},
+    {"channel":"@WhiskeyVault","videos":["yu7RSvxZbow 2026-12-29T08:00:28-08:00"]},
+    {"channel":"@MixxTankProductions","videos":["p_-ZSOl_Gog 2026-12-29T17:07:32-08:00","FsUXnf20pCg 2026-12-29T09:33:22-08:00"]}
+  ],
+  "unverified": ["@Luxurybottleskenny","@VirginiaBourbonMan"]
+}
