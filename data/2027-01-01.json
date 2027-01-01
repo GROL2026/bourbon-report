@@ -1,0 +1,895 @@
+{
+  "schema": "bourbon-report-data/1",
+  "report_date": "2027-01-01",
+  "generated_et": "2027-01-01T08:25:28-05:00",
+  "sightings": [
+    {
+      "store": "Bottle Stop",
+      "city": "Cleveland",
+      "region": "Northeast",
+      "seen_at": "2027-01-01T08:02:00-05:00",
+      "bottles": [
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Special Reserve",
+          "batch": null
+        },
+        {
+          "name": "Blanton's Single Barrel",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Brimfield Liquor",
+      "city": "Kent",
+      "region": "Northeast",
+      "seen_at": "2027-01-01T07:56:00-05:00",
+      "bottles": [
+        {
+          "name": "W.L. Weller Special Reserve",
+          "batch": null
+        },
+        {
+          "name": "Woodford Reserve Master's Collection Super Seasoned Oak",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Buehler's",
+      "city": "Medina",
+      "region": "Northeast",
+      "seen_at": "2027-01-01T07:48:00-05:00",
+      "bottles": [
+        {
+          "name": "1792 Aged 12 Years",
+          "batch": null
+        },
+        {
+          "name": "Woodford Reserve Master's Collection Super Seasoned Oak",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Minotti's Rocky River Wine Shop",
+      "city": "Rocky River",
+      "region": "Northeast",
+      "seen_at": "2027-01-01T07:59:00-05:00",
+      "bottles": [
+        {
+          "name": "Woodford Reserve Master's Collection Super Seasoned Oak",
+          "batch": null
+        },
+        {
+          "name": "Old Charter Oak Finest Oak",
+          "batch": null
+        },
+        {
+          "name": "1792 Aged 12 Years",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Antique 107",
+          "batch": null
+        },
+        {
+          "name": "Old Forester Single Barrel Rye Barrel Proof",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Middletown Fine Wine & Spirits",
+      "city": "Middletown",
+      "region": "Southwest",
+      "seen_at": "2027-01-01T07:51:00-05:00",
+      "bottles": [
+        {
+          "name": "MGP 10 Year Bourbon Chapter One",
+          "batch": null
+        },
+        {
+          "name": "Old Forester Single Barrel Rye Barrel Proof",
+          "batch": null
+        },
+        {
+          "name": "Woodford Reserve Master's Collection Super Seasoned Oak",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "O'Bryan's Wine & Spirits",
+      "city": "Loveland",
+      "region": "Southwest",
+      "seen_at": "2027-01-01T07:51:00-05:00",
+      "bottles": [
+        {
+          "name": "MGP 10 Year Bourbon Chapter One",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "River's Bend Wine and Spirits",
+      "city": "Maineville",
+      "region": "Southwest",
+      "seen_at": "2027-01-01T07:52:00-05:00",
+      "bottles": [
+        {
+          "name": "MGP 10 Year Bourbon Chapter One",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "The Wine Connection",
+      "city": "Milford",
+      "region": "Southwest",
+      "seen_at": "2027-01-01T07:56:00-05:00",
+      "bottles": [
+        {
+          "name": "Woodford Reserve Master's Collection Super Seasoned Oak",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Special Reserve",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    },
+    {
+      "store": "Dick's Grocery & Carryout",
+      "city": "Sandusky",
+      "region": "Northwest",
+      "seen_at": "2027-01-01T07:47:00-05:00",
+      "bottles": [
+        {
+          "name": "Old Charter Oak Finest Oak",
+          "batch": null
+        },
+        {
+          "name": "W.L. Weller Special Reserve",
+          "batch": null
+        }
+      ],
+      "source_type": "stock_flag",
+      "source_url": "https://www.bottlehuntohio.com/sightings",
+      "carried_over": false
+    }
+  ],
+  "events": [
+    {
+      "type": "raffle",
+      "title": "The Party Source January raffle (closes)",
+      "date": "2027-01-31",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [
+        "William Larue Weller",
+        "George T. Stagg",
+        "Thomas H. Handy Sazerac",
+        "Maker's Mark Cellar Aged 2026",
+        "Heaven Hill Phoenix",
+        "Kentucky Boy straight bourbon",
+        "Elmer T. Lee Single Barrel"
+      ],
+      "limit": "One entry per person; one winning bottle per person per monthly raffle.",
+      "ohio_eligible": "unknown",
+      "status": "official",
+      "source_url": "https://thepartysource.com/pages/raffles"
+    },
+    {
+      "type": "other",
+      "title": "Buffalo Trace Distillery closed for New Year's Day",
+      "date": "2027-01-01",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [],
+      "limit": null,
+      "ohio_eligible": "unknown",
+      "status": "official",
+      "source_url": "https://www.buffalotracedistillery.com/draws/"
+    },
+    {
+      "type": "lottery",
+      "title": "Orange County, North Carolina 2027 lottery (opens)",
+      "date": "2027-01-01",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [],
+      "limit": null,
+      "ohio_eligible": "no",
+      "status": "official",
+      "source_url": "https://orangeabc.com/specialty-lottery/"
+    },
+    {
+      "type": "raffle",
+      "title": "Commonwealth Causes January Ultimate Bourbon Collection Raffle (opens)",
+      "date": "2027-01-04",
+      "time_et": "09:00",
+      "deadline": null,
+      "bottles": [
+        "Old Rip Van Winkle 10 Year",
+        "Van Winkle Special Reserve Lot B 12 Year",
+        "Van Winkle Family Reserve Rye 13 Year",
+        "Pappy Van Winkle's Family Reserve 15 Year",
+        "Pappy Van Winkle's Family Reserve 20 Year",
+        "Pappy Van Winkle's Family Reserve 23 Year",
+        "W.L. Weller Special Reserve",
+        "W.L. Weller 12 Year",
+        "W.L. Weller Single Barrel",
+        "W.L. Weller C.Y.P.B.",
+        "W.L. Weller Full Proof",
+        "W.L. Weller Antique 107",
+        "Blanton's",
+        "Four Roses 16-Year Kentucky Strong",
+        "Elmer T. Lee"
+      ],
+      "limit": null,
+      "ohio_eligible": "yes",
+      "status": "official",
+      "source_url": "https://commonwealthcauses.org/bourbon/"
+    },
+    {
+      "type": "raffle",
+      "title": "Give 270 Whiskey Wednesdays Round 22 first drawing",
+      "date": "2027-01-06",
+      "time_et": "20:00",
+      "deadline": null,
+      "bottles": [
+        "W.L. Weller \"Rainbow\" Vertical",
+        "Buffalo Trace Antique Collection William Larue Weller",
+        "W.L. Weller 12 Year",
+        "Colonel E.H. Taylor Single Barrel",
+        "Heartland Heirloom Collection Vol. 1 The Brown-Pusey House",
+        "Pursuit Spirit Private Select Single Barrel #1 The Provance Pick"
+      ],
+      "limit": null,
+      "ohio_eligible": "unknown",
+      "status": "official",
+      "source_url": "https://give270.org/WhiskeyWednesdays"
+    },
+    {
+      "type": "store_event",
+      "title": "NEO Bourbon Community private January Bourbon Bar Night Out at Vinifera",
+      "date": "2027-01-13",
+      "time_et": "18:00",
+      "deadline": null,
+      "bottles": [],
+      "limit": null,
+      "ohio_eligible": "unknown",
+      "status": "official",
+      "source_url": "https://www.facebook.com/groups/neobc/posts/3418064535068333/"
+    },
+    {
+      "type": "lottery",
+      "title": "Wake County, North Carolina lottery (closes)",
+      "date": "2027-01-15",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [],
+      "limit": "One entry per person; one bottle per winner.",
+      "ohio_eligible": "no",
+      "status": "official",
+      "source_url": "https://wakeabc.com/lottery/"
+    },
+    {
+      "type": "distillery_release",
+      "title": "Heaven Hill Connoisseur Circle Old Fitzgerald Fall '26 Decanter Series",
+      "date": "2027-01-15",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [
+        "Old Fitzgerald Fall '26 Decanter Series"
+      ],
+      "limit": null,
+      "ohio_eligible": "unknown",
+      "status": "official",
+      "source_url": "https://www.connoisseurcircle.vip/"
+    },
+    {
+      "type": "raffle",
+      "title": "United Fund of Surry Bourbon Bonanza",
+      "date": "2027-01-16",
+      "time_et": "18:00",
+      "deadline": null,
+      "bottles": [
+        "Pappy Van Winkle's Family Reserve 15 Year",
+        "George T. Stagg",
+        "Thomas H. Handy Sazerac Rye",
+        "W.L. Weller 12 Year",
+        "Blanton's Gold",
+        "Blanton's Red",
+        "Heaven Hill 19 Year",
+        "Angel's Envy Cask Strength",
+        "1792 Sweet Wheat",
+        "1792 Full Proof"
+      ],
+      "limit": null,
+      "ohio_eligible": "unknown",
+      "status": "official",
+      "source_url": "https://www.unitedfundofsurry.org/bourbon-bonanza"
+    },
+    {
+      "type": "other",
+      "title": "Sotheby's auction of the Richardson American whiskey collection",
+      "date": "2027-01-23",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [],
+      "limit": null,
+      "ohio_eligible": "unknown",
+      "status": "official",
+      "source_url": "https://galeriemagazine.com/the-william-a-richardson-collection-could-set-a-new-auction-record-for-american-whiskey/"
+    },
+    {
+      "type": "raffle",
+      "title": "Liquor Junction Massachusetts raffle (closes)",
+      "date": "2027-01-24",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [
+        "Michter's 25 Year",
+        "Van Winkle",
+        "Buffalo Trace Antique Collection",
+        "Bulleit 20 Year Rye",
+        "Jack Daniel's 14 Year",
+        "Four Roses Small Batch 2026"
+      ],
+      "limit": null,
+      "ohio_eligible": "unknown",
+      "status": "official",
+      "source_url": "https://www.ljwhiskeyfamily.com/raffle.html"
+    },
+    {
+      "type": "distillery_release",
+      "title": "Larrikin Deep Purple 11-year release and Bourbon Birthday Brunch",
+      "date": "2027-01-26",
+      "time_et": "10:00",
+      "deadline": null,
+      "bottles": [
+        "Larrikin Deep Purple 11-Year-Old"
+      ],
+      "limit": "One bottle per person.",
+      "ohio_eligible": "no",
+      "status": "official",
+      "source_url": "https://www.thebourbonflight.com/larrikin-deep-purple-11-year-bourbon-2027/"
+    },
+    {
+      "type": "raffle",
+      "title": "Burlington Wine & Spirits raffle (closes)",
+      "date": "2027-01-26",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [],
+      "limit": "Each customer can win only once.",
+      "ohio_eligible": "unknown",
+      "status": "official",
+      "source_url": "https://www.burlingtonwineandspirits.com/rare-whiskey-raffle"
+    },
+    {
+      "type": "raffle",
+      "title": "St. Romuald School bourbon raffle (closes and drawing)",
+      "date": "2027-01-30",
+      "time_et": "20:00",
+      "deadline": "2027-01-30T20:00:00-05:00",
+      "bottles": [
+        "Pappy Van Winkle"
+      ],
+      "limit": "Maximum 1,500 tickets in total.",
+      "ohio_eligible": "unknown",
+      "status": "official",
+      "source_url": "https://srisbourbon.com/rules/"
+    },
+    {
+      "type": "raffle",
+      "title": "kidsPACK Florida bourbon draw",
+      "date": "2027-02-20",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [],
+      "limit": "Limited to 400 entries.",
+      "ohio_eligible": "unknown",
+      "status": "official",
+      "source_url": "https://secure.qgiv.com/for/thereserve/event/bourbondraw2027/"
+    },
+    {
+      "type": "raffle",
+      "title": "Fayette County Habitat for Humanity Texas bourbon raffle",
+      "date": "2027-03-19",
+      "time_et": null,
+      "deadline": null,
+      "bottles": [],
+      "limit": null,
+      "ohio_eligible": "unknown",
+      "status": "unconfirmed",
+      "source_url": "https://www.fchfh.org/bourbonrafflerules"
+    }
+  ],
+  "new_releases": [
+    {
+      "producer": "MGP",
+      "name": "MGP 10 Year Bourbon Chapter One",
+      "proof": 111,
+      "age_years": 10,
+      "size_ml": 750,
+      "batch": null,
+      "style": "Bourbon",
+      "price": 69.99,
+      "price_type": "OHLQ",
+      "release_date": null,
+      "in_ohio": "on_shelves",
+      "source_url": "https://www.bottlehuntohio.com/products/d2a3615c-271d-4891-9dbc-cda7d47679ec"
+    },
+    {
+      "producer": "Woodford Reserve",
+      "name": "Woodford Reserve Master's Collection Super Seasoned Oak",
+      "proof": 100.4,
+      "age_years": null,
+      "size_ml": 700,
+      "batch": null,
+      "style": null,
+      "price": 179.99,
+      "price_type": "OHLQ",
+      "release_date": null,
+      "in_ohio": "on_shelves",
+      "source_url": "https://www.bottlehuntohio.com/products/5d727eda-c3c8-425e-81fb-70b38161eb05"
+    },
+    {
+      "producer": "Whiskey Thief Distilling Co.",
+      "name": "Whiskey Thief Hannah's Pick Release Two",
+      "proof": 121,
+      "age_years": 7,
+      "size_ml": 750,
+      "batch": null,
+      "style": "Kentucky straight bourbon",
+      "price": null,
+      "price_type": null,
+      "release_date": null,
+      "in_ohio": "unknown",
+      "source_url": "https://www.thebourbonflight.com/whiskey-thief-hannahs-pick-release-two/"
+    },
+    {
+      "producer": "Larrikin Distilling Co.",
+      "name": "Larrikin Deep Purple 11-Year-Old",
+      "proof": 141.1,
+      "age_years": 11,
+      "size_ml": 750,
+      "batch": null,
+      "style": "Bourbon",
+      "price": 399,
+      "price_type": "MSRP",
+      "release_date": "2027-01-26",
+      "in_ohio": "no",
+      "source_url": "https://www.thebourbonflight.com/larrikin-deep-purple-11-year-bourbon-2027/"
+    },
+    {
+      "producer": "Never Say Die",
+      "name": "Never Say Die The Trifecta",
+      "proof": null,
+      "age_years": null,
+      "size_ml": null,
+      "batch": null,
+      "style": "Three-bottle set",
+      "price": 244.99,
+      "price_type": "Distillery shop",
+      "release_date": null,
+      "in_ohio": "unknown",
+      "source_url": "https://neversaydiebourbon.com/whiskey/trifecta"
+    },
+    {
+      "producer": "Willett Distillery",
+      "name": "Old Bardstown Bottled-in-Bond",
+      "proof": 100,
+      "age_years": null,
+      "size_ml": null,
+      "batch": null,
+      "style": "Bottled-in-Bond",
+      "price": null,
+      "price_type": null,
+      "release_date": null,
+      "in_ohio": "unknown",
+      "source_url": "https://whiskeyreviewer.com/2026/12/old-bardstown-bottled-in-bond-bourbon-soon-available-coast-to-coast/"
+    },
+    {
+      "producer": "Barrell Craft Spirits",
+      "name": "Barrell Bourbon New Year 2027",
+      "proof": null,
+      "age_years": null,
+      "size_ml": null,
+      "batch": null,
+      "style": "Cask-strength bourbon blend",
+      "price": null,
+      "price_type": null,
+      "release_date": null,
+      "in_ohio": "unknown",
+      "source_url": "https://www.tridge.com/news/barrell-craft-spirits-announces-barrell-bour-vtmlbuve"
+    }
+  ],
+  "label_filings": [
+    {
+      "brand": "MGP",
+      "name": "MGP Chapter Two: Standing Up",
+      "approved_date": null,
+      "ttb_id": null,
+      "ohio_related": false,
+      "source_url": "https://x.com/TheBourbonNews/status/2138659322234310795"
+    },
+    {
+      "brand": "MGP",
+      "name": "MGP Single Barrel Selection Bourbon, 10 Year, Multiple Proofs",
+      "approved_date": null,
+      "ttb_id": null,
+      "ohio_related": false,
+      "source_url": "https://x.com/TheBourbonNews/status/2138660828589031738"
+    }
+  ],
+  "prices": [
+    {
+      "bottle": "W.L. Weller Antique 107",
+      "price": 59.99,
+      "kind": "ohlq_list",
+      "date": "2027-01-01",
+      "source_url": "https://www.bottlehuntohio.com/products/92c8a1d2-4509-426f-aba2-adaa22dc206c"
+    },
+    {
+      "bottle": "Blanton's Single Barrel",
+      "price": 82.99,
+      "kind": "ohlq_list",
+      "date": "2027-01-01",
+      "source_url": "https://www.bottlehuntohio.com/products/d2704099-9d64-43aa-979c-438b931a6cd3"
+    },
+    {
+      "bottle": "1792 Aged 12 Years",
+      "price": 52.99,
+      "kind": "ohlq_list",
+      "date": "2027-01-01",
+      "source_url": "https://www.bottlehuntohio.com/products/98b14fdc-e061-4ae7-868a-27ee06fa6ff7"
+    },
+    {
+      "bottle": "W.L. Weller Special Reserve",
+      "price": 27.99,
+      "kind": "ohlq_list",
+      "date": "2027-01-01",
+      "source_url": "https://www.bottlehuntohio.com/products/4f62499e-929a-4ef0-bd2a-e6a1c08f3f1e"
+    },
+    {
+      "bottle": "Old Charter Oak Finest Oak",
+      "price": 79.99,
+      "kind": "ohlq_list",
+      "date": "2027-01-01",
+      "source_url": "https://www.bottlehuntohio.com/products/b1939abb-b54b-497a-a144-10e897d6050d"
+    },
+    {
+      "bottle": "Old Forester Single Barrel Rye Barrel Proof",
+      "price": 79.99,
+      "kind": "ohlq_list",
+      "date": "2027-01-01",
+      "source_url": "https://www.bottlehuntohio.com/products/8fc6aae1-53fb-475c-9db6-c5a879cdf3da"
+    },
+    {
+      "bottle": "MGP 10 Year Bourbon Chapter One",
+      "price": 69.99,
+      "kind": "ohlq_list",
+      "date": "2027-01-01",
+      "source_url": "https://www.bottlehuntohio.com/products/d2a3615c-271d-4891-9dbc-cda7d47679ec"
+    },
+    {
+      "bottle": "Woodford Reserve Master's Collection Super Seasoned Oak",
+      "price": 179.99,
+      "kind": "ohlq_list",
+      "date": "2027-01-01",
+      "source_url": "https://www.bottlehuntohio.com/products/5d727eda-c3c8-425e-81fb-70b38161eb05"
+    },
+    {
+      "bottle": "Larrikin Deep Purple 11-Year-Old",
+      "price": 399,
+      "kind": "msrp",
+      "date": "2027-01-01",
+      "source_url": "https://www.thebourbonflight.com/larrikin-deep-purple-11-year-bourbon-2027/"
+    },
+    {
+      "bottle": "Never Say Die The Trifecta (three-bottle set)",
+      "price": 244.99,
+      "kind": "retail",
+      "date": "2027-01-01",
+      "source_url": "https://neversaydiebourbon.com/whiskey/trifecta"
+    },
+    {
+      "bottle": "William Larue Weller",
+      "price": 179.99,
+      "kind": "retail",
+      "date": "2027-01-01",
+      "source_url": "https://thepartysource.com/pages/raffles"
+    },
+    {
+      "bottle": "George T. Stagg",
+      "price": 179.99,
+      "kind": "retail",
+      "date": "2027-01-01",
+      "source_url": "https://thepartysource.com/pages/raffles"
+    },
+    {
+      "bottle": "Thomas H. Handy Sazerac",
+      "price": 179.99,
+      "kind": "retail",
+      "date": "2027-01-01",
+      "source_url": "https://thepartysource.com/pages/raffles"
+    },
+    {
+      "bottle": "Maker's Mark Cellar Aged 2026",
+      "price": 209.99,
+      "kind": "retail",
+      "date": "2027-01-01",
+      "source_url": "https://thepartysource.com/pages/raffles"
+    },
+    {
+      "bottle": "Heaven Hill Phoenix",
+      "price": 329.99,
+      "kind": "retail",
+      "date": "2027-01-01",
+      "source_url": "https://thepartysource.com/pages/raffles"
+    },
+    {
+      "bottle": "Kentucky Boy straight bourbon",
+      "price": 109.99,
+      "kind": "retail",
+      "date": "2027-01-01",
+      "source_url": "https://thepartysource.com/pages/raffles"
+    },
+    {
+      "bottle": "Elmer T. Lee Single Barrel",
+      "price": 99.99,
+      "kind": "retail",
+      "date": "2027-01-01",
+      "source_url": "https://thepartysource.com/pages/raffles"
+    },
+    {
+      "bottle": "Shortbarrel Four Grain Bourbon",
+      "price": 39.99,
+      "kind": "msrp",
+      "date": "2027-01-01",
+      "source_url": "https://www.thebourbonflight.com/shortbarrel-bourbon-distribution-expansion-costco/"
+    },
+    {
+      "bottle": "Shortbarrel Bees Knees VI",
+      "price": 109.99,
+      "kind": "msrp",
+      "date": "2027-01-01",
+      "source_url": "https://www.thebourbonflight.com/shortbarrel-bourbon-distribution-expansion-costco/"
+    },
+    {
+      "bottle": "Mugen Spirit Date Masamune",
+      "price": 639.99,
+      "kind": "retail",
+      "date": "2027-01-01",
+      "source_url": "https://www.thebourbonflight.com/mugen-spirit-date-masamune-shogun-series-whiskey/"
+    }
+  ],
+  "rumors": [
+    {
+      "id": "r38",
+      "claim": "A Tanager drop took place in Ohio on Dec 31",
+      "first_printed": "2027-01-01",
+      "status": "open"
+    },
+    {
+      "id": "r39",
+      "claim": "MGP Chapter Two: Standing Up and MGP Single Barrel Selection Bourbon 10 Year may be upcoming releases",
+      "first_printed": "2027-01-01",
+      "status": "open"
+    },
+    {
+      "id": "r3",
+      "claim": "An OHLQ QR-code entry for Weller Millennium, from one shopper",
+      "first_printed": "2026-12-02",
+      "status": "open"
+    },
+    {
+      "id": "r5",
+      "claim": "Jack Daniel's Tanyard Hill Rye sold in the Dec 7 bonus drop at some stores, one bottle each, though not on OHLQ's list",
+      "first_printed": "2026-12-08",
+      "status": "open"
+    },
+    {
+      "id": "r6",
+      "claim": "About 67,000 bottles went out in the Dec 7 bonus release",
+      "first_printed": "2026-12-08",
+      "status": "open"
+    },
+    {
+      "id": "r7",
+      "claim": "Eagle Rare 12 is coming to Ohio 'sooner than you think'",
+      "first_printed": "2026-12-10",
+      "status": "open"
+    },
+    {
+      "id": "r8",
+      "claim": "OHLQ pulled Old Charter Oak Finest Oak from its app on the morning of Dec 9",
+      "first_printed": "2026-12-10",
+      "status": "open"
+    },
+    {
+      "id": "r9",
+      "claim": "OHLQ drops the week of Dec 7 included Buckner's 13, New Riff Winter Whiskey, Barrell Seagrass and Cigar Blend, Willett Wheated 8 and Rare Hare 30",
+      "first_printed": "2026-12-10",
+      "status": "open"
+    },
+    {
+      "id": "r11",
+      "claim": "Russell's Reserve Single Rickhouse rye (Camp Nelson F, floor 5) as a 2027 limited release",
+      "first_printed": "2026-12-14",
+      "status": "open"
+    },
+    {
+      "id": "r12",
+      "claim": "New Riff distillery-exclusive American single malts, including an 11-year sherry-then-new-oak malt",
+      "first_printed": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "r13",
+      "claim": "Nothing notable from OHLQ other than Stagg until in-person raffle events around February",
+      "first_printed": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "r14",
+      "claim": "Old Forester Tribute Decanter shows 'unavailable from supplier' in OHLQ's listings",
+      "first_printed": "2026-12-16",
+      "status": "open"
+    },
+    {
+      "id": "r15",
+      "claim": "Highland Park 13 Year Old single malt (108 proof filed)",
+      "first_printed": "2026-12-16",
+      "status": "open"
+    },
+    {
+      "id": "r16",
+      "claim": "Middle West Spirits Winter Wheat, a 95% wheat straight wheat whiskey (Columbus, Ohio)",
+      "first_printed": "2026-12-17",
+      "status": "open"
+    },
+    {
+      "id": "r17",
+      "claim": "Stores got two cases of President's Choice (bourbon or rye) in an earlier drop and one case of Birthday Bourbon the previous December",
+      "first_printed": "2026-12-17",
+      "status": "open"
+    },
+    {
+      "id": "r18",
+      "claim": "Some Ohio stores could pair Stagg (batch 26E) with the Dec 19 Old Forester special release",
+      "first_printed": "2026-12-18",
+      "status": "open"
+    },
+    {
+      "id": "r20",
+      "claim": "Dragon's Milk Origin Mox Jet (fernet-barrel, 100 pf) and Mox Sapphire (Madeira, 100 pf) Magic: The Gathering editions, plus club-only Solstice and XXO",
+      "first_printed": "2026-12-18",
+      "status": "open"
+    },
+    {
+      "id": "r21",
+      "claim": "Gentleman's Cut 'Eighteen' (Steph Curry) 18-year Tennessee straight bourbon (103.2 pf, 4 barrels / 800 bottles)",
+      "first_printed": "2026-12-18",
+      "status": "open"
+    },
+    {
+      "id": "r22",
+      "claim": "Fortuna Wheated Straight Bourbon 10 Years Old (114 pf, bottled by Rare Character)",
+      "first_printed": "2026-12-18",
+      "status": "open"
+    },
+    {
+      "id": "r23",
+      "claim": "About 36 bottles at each participating location for OHLQ's Dec 19 Old Forester Special Release",
+      "first_printed": "2026-12-19",
+      "status": "open"
+    },
+    {
+      "id": "r24",
+      "claim": "Dec 19 OHLQ allocated-drop agencies had Stagg, Weller Antique, Weller SR, Eagle Rare 10, Blanton's, E.H. Taylor Small Batch, Penelope Estate, and Old Fitzgerald BiB 7 Year",
+      "first_printed": "2026-12-19",
+      "status": "open"
+    },
+    {
+      "id": "r25",
+      "claim": "TTB COLA label approvals: Hardin's Creek Base of the Warehouse 11 Year Bourbon, Overholt Monongahela Rye, Knob Creek Blender's Edition 9 Year, Black Maple Hill 15 Year Small Batch 3L, and Old Forester 117 Series Vintage Oak Finish",
+      "first_printed": "2026-12-19",
+      "status": "open"
+    },
+    {
+      "id": "r26",
+      "claim": "TTB COLA label approvals (Dec 14): Buffalo Trace Experimental Collection (45% ABV / 90 proof) and Belle Meade Bourbon (50.0% ABV / 100 proof)",
+      "first_printed": "2026-12-20",
+      "status": "open"
+    },
+    {
+      "id": "r27",
+      "claim": "Ohio TTB COLA label filings: Rented Acres Bourbon and Cincinnati Distilling Root Beer Rye",
+      "first_printed": "2026-12-22",
+      "status": "open"
+    },
+    {
+      "id": "r28",
+      "claim": "National TTB COLA filings (Dec 16-18): Still Austin Distillery Exclusive Double Oaked Bourbon, Woodford Reserve Holiday 2026, Joseph Magnus Single Barrel Straight Rye, Rare Character Tennessee Walker, Jim Gaffigan 'A 35 Year Career' Single Barrel Bourbon, and Dark Arts Whiskey House Cask Strength & Straight Rye",
+      "first_printed": "2026-12-22",
+      "status": "open"
+    },
+    {
+      "id": "r29",
+      "claim": "January 2027 national releases: Bulleit 95 Rye 20 Year, E.H. Taylor Cured Oak, Heaven Hill Phoenix member allocation, and Jack Daniel's Twice Barreled Heritage Rye",
+      "first_printed": "2026-12-22",
+      "status": "open"
+    },
+    {
+      "id": "r31",
+      "claim": "Stagg 26E Tuesday Dec 22 drop at Chalet Premier, North Lima: 3 cases Stagg, 1 case ER, 2 cases Old Fitz 7, 4 cases EHT SmB, 4 cases Blanton's",
+      "first_printed": "2026-12-23",
+      "status": "open"
+    },
+    {
+      "id": "r32",
+      "claim": "TTB COLA approvals Dec 19-23 include Jack Daniel's 14 Years Old Batch 3 (barrel proof, filed at 125 proof), Journey Continuum cask-strength bourbon finished in cabernet and port barrels, Stranahan's Caribbean rum cask experimental series (450 bottles), Single Oak Wheated Bourbon (90 proof) and New Riff Silver Grove 6 Year Malted Rye",
+      "first_printed": "2026-12-23",
+      "status": "open"
+    },
+    {
+      "id": "r34",
+      "claim": "Stagg seen at Beverage Barn, Findlay on Wed Dec 23",
+      "first_printed": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "r35",
+      "claim": "Old Elk Port Cask Finish, bottled by Middle West Spirits, is coming soon",
+      "first_printed": "2026-12-27",
+      "status": "open"
+    },
+    {
+      "id": "r36",
+      "claim": "Ohio store drop days may change for the New Year holiday; the Stagg drop is over in Ohio for now",
+      "first_printed": "2026-12-29",
+      "status": "open"
+    },
+    {
+      "id": "r37",
+      "claim": "Penelope American Light Whiskey 18 year, Penelope Crème Brûlée, MGP 10 year and Still Austin Cask Strength Ceramic are worth looking for at OHLQ the week of Dec 28",
+      "first_printed": "2026-12-29",
+      "status": "open"
+    }
+  ],
+  "featured_expression": null,
+  "missing": []
+}
