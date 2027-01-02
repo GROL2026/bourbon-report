@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-02",
+  "channels": [
+    {"name": "SLB Drinks", "handle": "@slbdrinks", "url": "https://www.youtube.com/@slbdrinks", "subs": "202K", "rank": 1, "category": "bourbon"},
+    {"name": "The Scotchy Bourbon Boys", "handle": "@TinyOfTheScotchyBourbonBoys", "url": "https://www.youtube.com/@TinyOfTheScotchyBourbonBoys", "subs": "77.4K", "rank": 3, "category": "bourbon"},
+    {"name": "The Bourbon Note", "handle": "@TheBourbonNote", "url": "https://www.youtube.com/@TheBourbonNote", "subs": "8.27K", "rank": 8, "category": "bourbon"},
+    {"name": "Rocks Bourbon Review", "handle": "@RocksBourbonReview", "url": "https://www.youtube.com/@RocksBourbonReview", "subs": "6.39K", "rank": 9, "category": "bourbon"},
+    {"name": "Whiskey Vault", "handle": "@WhiskeyVault", "url": "https://www.youtube.com/@WhiskeyVault", "subs": "445K", "rank": null, "category": "broader whiskey"}
+  ],
+  "videos": [
+    {"id": "X5LNObJTKJ0", "url": "https://www.youtube.com/watch?v=X5LNObJTKJ0", "channel": "@slbdrinks", "publishDate": "2027-01-01T05:00:29-08:00", "titles": ["The Absolute WORST Whiskeys of 2026", "The Biggest Whiskey Disappointments of 2026"], "results": "Most disappointing 2026: Traveler Foolproof; Coors whiskey/bourbon pair (names garbled); Blue Note 17 yr (~$250); Remus Repeal Reserve Rye ($80-90); #1 Early Times Bottled-in-Bond new 750 ml."},
+    {"id": "0dY9IpcySWQ", "url": "https://www.youtube.com/watch?v=0dY9IpcySWQ", "channel": "@TinyOfTheScotchyBourbonBoys", "publishDate": "2027-01-01T11:50:03-08:00", "titles": ["The Scotchy Bourbon Boys BLIND! Bourbon Of The Year Showdown Who Will Take The 2026 Honors?"], "results": "Not blind. Winner Old Carter Hawaii Batch; runner-up Bardstown 'Lox of Jura' (garbled). Others: Knob Creek 12 CS, Elijah Craig 15, Little Book Infinite Chapter 3. Partial transcript read."},
+    {"id": "BAt4YeCs4YM", "url": "https://www.youtube.com/watch?v=BAt4YeCs4YM", "channel": "@TheBourbonNote", "publishDate": "2026-12-31T04:23:55-08:00", "titles": ["A TOP TIER BOURBON FLIGHT! Some of the BEST BOURBONS I had in 2026!"], "results": "1 Knob Creek 21 (100pf); 2 Jim Beam Lineage (111); 3 Russell's Reserve 15 (117.2); 4 Murray Hill Club SR4 (111); 5 Elijah Craig 15 (108). Host guessed 2 of 5."},
+    {"id": "1VzJ9__qEqk", "url": "https://www.youtube.com/watch?v=1VzJ9__qEqk", "channel": "@RocksBourbonReview", "publishDate": "2027-01-01T10:00:16-08:00", "titles": ["George T Stagg 2026 vs William Larue Weller 2026"], "results": "WLW 2026 ~121.9 proof, 12/14/15 yr; GTS 2026 ~130.9 proof, 15+ yr. Both excellent; slight edge to WLW for a last sip."}
+  ],
+  "hosts": {"@RocksBourbonReview": ["Shane", "James (Big Black Barbecue and Bourbon)"], "@slbdrinks": ["Trenton", "father (name unconfirmed)"], "@TinyOfTheScotchyBourbonBoys": ["unconfirmed (heard: Clark, Steve, Chris, John, Scott)"], "@TheBourbonNote": ["Ben"]},
+  "socials_crawl_targets": {
+    "@slbdrinks": ["https://patreon.com/slbdrinks", "https://instagram.com/slbdrinks", "https://slbdrinks.com", "https://slbcares.org/", "https://www.facebook.com/pages/category/Bar/SLB-Basement-Bourbon-Bar-102040117870299/"],
+    "@TinyOfTheScotchyBourbonBoys": ["https://www.scotchybourbonboys.com", "https://www.facebook.com/SSBwhiskey", "https://www.stillory.com/sbb"],
+    "@TheBourbonNote": ["https://www.patreon.com/theBourbonNote", "https://thebourbonnote.creator-spring.com/", "https://www.instagram.com/theBourbonNote/"],
+    "@RocksBourbonReview": ["https://rocksbourbonbar.com"]
+  }
+}
